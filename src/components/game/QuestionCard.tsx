@@ -1,8 +1,9 @@
-import { BookOpen, Clock, Crown, Divide, Square, Volume2 } from 'lucide-react';
+import { BookOpen, Clock, Crown, Square, Volume2, X } from 'lucide-react';
 import crownImg from '../../assets/brand/crown-3d.webp';
 import { CHARACTER_MAP } from '../../data/characters';
 import type { Question, ShuffledOption } from '../../types/quiz';
 import { ClayCard } from '../ui/ClayCard';
+import { LifelineBar } from './LifelineBar';
 
 interface QuestionCardProps {
   question: Question;
@@ -67,6 +68,7 @@ export function QuestionCard({
             <img
               src={charMeta.imageSrc}
               alt={charMeta.shortName}
+              decoding="async"
               className="h-11 w-11 shrink-0 object-contain"
             />
             <div className="min-w-0">
@@ -79,7 +81,12 @@ export function QuestionCard({
                 </span>
                 {isCrownChallenge && (
                   <span className="inline-flex items-center gap-1 rounded-full bg-[#FEF3C7] px-2.5 py-0.5 text-xs font-extrabold text-[#92400E] border border-[#F59E0B]/40">
-                    <img src={crownImg} alt="" className="h-3.5 w-3.5 object-contain" />
+                    <img
+                      src={crownImg}
+                      alt=""
+                      decoding="async"
+                      className="h-3.5 w-3.5 object-contain"
+                    />
                     Corona
                   </span>
                 )}
@@ -160,52 +167,31 @@ export function QuestionCard({
           {question.question}
         </h2>
 
-        {/* Bible Hint Banner */}
+        {/* Highlighted Bible Hint Card when activated */}
         {hintRevealed && (
-          <div className="mt-3 flex items-center gap-2 rounded-[16px] bg-[#DBEAFE] px-3.5 py-2.5 text-sm font-bold text-[#1E3A8A] border border-[#93C5FD]">
-            <BookOpen className="h-4 w-4 shrink-0" />
-            <span>Pista bíblica: {question.bibleHint}</span>
-          </div>
-        )}
-
-        {/* Lifelines */}
-        {lifelines && (onUseFiftyFifty || onUseBibleHint) && (
-          <div className="mt-4 flex flex-wrap gap-2">
-            {onUseFiftyFifty && (
-              <button
-                type="button"
-                disabled={disabled || !lifelines.fiftyFifty}
-                onClick={onUseFiftyFifty}
-                className={[
-                  'clay-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-full px-3.5 text-xs font-extrabold border-2 cursor-pointer',
-                  lifelines.fiftyFifty && !disabled
-                    ? 'bg-[#EDE9FE] text-[#5B21B6] border-[#C4B5FD]'
-                    : 'bg-[#F1F5F9] text-[#94A3B8] border-[#E2E8F0] opacity-60 cursor-not-allowed',
-                ].join(' ')}
-              >
-                <Divide className="h-4 w-4" />
-                50/50
-              </button>
-            )}
-            {onUseBibleHint && (
-              <button
-                type="button"
-                disabled={disabled || !lifelines.bibleHint || hintRevealed}
-                onClick={onUseBibleHint}
-                className={[
-                  'clay-interactive inline-flex min-h-[44px] items-center gap-1.5 rounded-full px-3.5 text-xs font-extrabold border-2 cursor-pointer',
-                  lifelines.bibleHint && !hintRevealed && !disabled
-                    ? 'bg-[#DBEAFE] text-[#1E3A8A] border-[#93C5FD]'
-                    : 'bg-[#F1F5F9] text-[#94A3B8] border-[#E2E8F0] opacity-60 cursor-not-allowed',
-                ].join(' ')}
-              >
-                <BookOpen className="h-4 w-4" />
-                Pista bíblica
-              </button>
-            )}
+          <div className="animate-modal-in mt-4 flex items-center gap-3 rounded-[18px] bg-[#FEF3C7] px-4 py-3 text-[#451A03] border-2 border-[#F59E0B]">
+            <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F59E0B] text-[#451A03]">
+              <BookOpen className="h-5 w-5" />
+            </span>
+            <div className="min-w-0 leading-snug">
+              <p className="text-xs font-extrabold text-[#92400E]">Pista bíblica</p>
+              <p className="text-sm sm:text-base font-bold">{question.bibleHint}</p>
+            </div>
           </div>
         )}
       </ClayCard>
+
+      {/* Dedicated 3D Clay Power-Up Dock */}
+      {lifelines && (onUseFiftyFifty || onUseBibleHint) && (
+        <LifelineBar
+          disabled={disabled}
+          lifelines={lifelines}
+          usedFiftyFiftyHere={eliminatedOptionIds.length > 0}
+          usedHintHere={hintRevealed}
+          onUseFiftyFifty={onUseFiftyFifty}
+          onUseBibleHint={onUseBibleHint}
+        />
+      )}
 
       {/* Options */}
       <div className="grid grid-cols-1 gap-3">
@@ -220,7 +206,13 @@ export function QuestionCard({
           let badgeBg = charMeta.colors.soft;
           let badgeFg = charMeta.colors.textOnSoft;
 
-          if (disabled && isSelected) {
+          if (isEliminated) {
+            bg = '#F1F5F9';
+            border = '#CBD5E1';
+            fg = '#64748B';
+            badgeBg = '#FEE2E2';
+            badgeFg = '#991B1B';
+          } else if (disabled && isSelected) {
             if (opt.isCorrect) {
               bg = '#D1FAE5';
               border = '#059669';
@@ -254,9 +246,11 @@ export function QuestionCard({
                 color: fg,
               }}
               className={[
-                'clay-interactive clay-btn-shadow-light flex min-h-[60px] w-full items-center gap-3 rounded-[20px] border-2 px-4 py-3 text-left font-semibold cursor-pointer',
-                isEliminated ? 'opacity-30 line-through cursor-not-allowed' : '',
-                disabled && !isSelected && !opt.isCorrect ? 'opacity-70' : '',
+                'clay-interactive flex min-h-[60px] w-full items-center gap-3 rounded-[20px] border-2 px-4 py-3 text-left font-semibold cursor-pointer',
+                isEliminated
+                  ? 'border-dashed opacity-65 cursor-not-allowed'
+                  : 'clay-btn-shadow-light',
+                disabled && !isSelected && !opt.isCorrect && !isEliminated ? 'opacity-70' : '',
               ]
                 .filter(Boolean)
                 .join(' ')}
@@ -265,9 +259,23 @@ export function QuestionCard({
                 style={{ backgroundColor: badgeBg, color: badgeFg }}
                 className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl font-display text-base font-bold"
               >
-                {opt.label}
+                {isEliminated ? <X className="h-5 w-5" strokeWidth={2.8} /> : opt.label}
               </span>
-              <span className="scalable-body flex-1 leading-snug">{opt.text}</span>
+              <span
+                className={[
+                  'scalable-body flex-1 leading-snug',
+                  isEliminated ? 'line-through' : '',
+                ]
+                  .filter(Boolean)
+                  .join(' ')}
+              >
+                {opt.text}
+              </span>
+              {isEliminated && (
+                <span className="shrink-0 rounded-full bg-[#FEE2E2] px-2.5 py-0.5 text-[11px] font-extrabold text-[#991B1B]">
+                  Descartada
+                </span>
+              )}
               {isCrownChallenge && disabled && opt.isCorrect && (
                 <Crown className="h-5 w-5 shrink-0 text-[#D97706] fill-[#F59E0B]" />
               )}

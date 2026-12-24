@@ -32,6 +32,7 @@ export function VersusPodium({
         <img
           src={trophyImg}
           alt="Trofeo de victoria"
+          decoding="async"
           className="mx-auto h-28 w-28 object-contain"
         />
         <h2 className="font-display text-3xl font-bold text-[#1E293B]">

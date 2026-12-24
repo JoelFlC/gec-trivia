@@ -152,7 +152,12 @@ export function DocumentPage() {
                   }}
                   className="clay-interactive inline-flex shrink-0 min-h-[48px] items-center gap-2 rounded-full border-2 px-3.5 text-sm font-bold cursor-pointer"
                 >
-                  <img src={char.imageSrc} alt="" className="h-7 w-7 object-contain" />
+              <img
+                src={char.imageSrc}
+                alt=""
+                decoding="async"
+                className="h-7 w-7 object-contain"
+              />
                   <span>{char.shortName}</span>
                 </button>
               );
@@ -187,6 +192,7 @@ export function DocumentPage() {
               <img
                 src={activeCharMeta.imageSrc}
                 alt={activeCharMeta.name}
+                decoding="async"
                 className="h-14 w-14 shrink-0 object-contain"
               />
               <div className="min-w-0">

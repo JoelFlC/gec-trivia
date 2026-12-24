@@ -22,7 +22,7 @@ export function CrownPickerModal({
     <ClayModal open={open} title={title} hideCloseButton maxWidthClass="max-w-lg">
       <div className="space-y-4">
         <div className="flex items-center gap-3 rounded-[20px] bg-[#FEF3C7] p-3 border border-[#F59E0B]/30">
-          <img src={crownImg} alt="Corona" className="h-12 w-12 shrink-0 object-contain" />
+          <img src={crownImg} alt="Corona" decoding="async" className="h-12 w-12 shrink-0 object-contain" />
           <p className="text-sm font-bold text-[#78350F] leading-snug">
             Responde correctamente para conquistar una nueva corona.
           </p>
@@ -48,6 +48,7 @@ export function CrownPickerModal({
                 <img
                   src={char.imageSrc}
                   alt={char.shortName}
+                  decoding="async"
                   className="h-14 w-14 object-contain"
                 />
                 <span

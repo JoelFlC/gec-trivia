@@ -146,6 +146,7 @@ export function ProfileSelectorPage() {
           <img
             src={logoGec}
             alt="GEC — Guerreros Escogidos por Cristo"
+            decoding="async"
             className="h-28 w-28 sm:h-32 sm:w-32 object-contain"
           />
           <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#1E3A8A]">

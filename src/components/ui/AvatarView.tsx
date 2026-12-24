@@ -134,7 +134,7 @@ export function AvatarView({
         style={baseStyle}
         className={['shrink-0 overflow-hidden rounded-full bg-[#FFF8EE]', className].filter(Boolean).join(' ')}
       >
-        <img src={avatar.dataUrl} alt={name} className="h-full w-full object-cover" />
+        <img src={avatar.dataUrl} alt={name} decoding="async" className="h-full w-full object-cover" />
       </div>
     );
   }
@@ -156,6 +156,7 @@ export function AvatarView({
         <img
           src={charMeta.imageSrc}
           alt={charMeta.shortName}
+          decoding="async"
           className="h-[88%] w-[88%] object-contain"
         />
       ) : (

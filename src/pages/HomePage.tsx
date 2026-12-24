@@ -1,13 +1,4 @@
-import {
-  BookOpen,
-  BookText,
-  Crown,
-  Download,
-  Flame,
-  GraduationCap,
-  Users,
-  UserCircle2,
-} from 'lucide-react';
+import { BookOpen, Download, Crown, UserCircle2, X } from 'lucide-react';
 import { Link, Navigate } from 'react-router-dom';
 import crownImg from '../assets/brand/crown-3d.webp';
 import logoGec from '../assets/brand/logo-gec.webp';
@@ -15,6 +6,12 @@ import { AppShell } from '../components/layout/AppShell';
 import { AvatarView } from '../components/ui/AvatarView';
 import { ClayButton } from '../components/ui/ClayButton';
 import { ClayCard } from '../components/ui/ClayCard';
+import {
+  ModeCareerIcon,
+  ModeDocumentIcon,
+  ModeStudyIcon,
+  ModeVersusIcon,
+} from '../components/ui/ClayModeIcons';
 import { InstallPwaModal } from '../components/ui/InstallPwaModal';
 import { ProgressBar } from '../components/ui/ProgressBar';
 import { getTotalQuestionCount } from '../data/questionRepository';
@@ -45,6 +42,7 @@ export function HomePage() {
               <img
                 src={logoGec}
                 alt="GEC"
+                decoding="async"
                 className="h-16 w-16 sm:h-20 sm:w-20 shrink-0 object-contain"
               />
               <div className="min-w-0">
@@ -89,6 +87,42 @@ export function HomePage() {
           </div>
         </ClayCard>
 
+        {/* Mobile-only Web Install Banner (hidden on desktop & standalone mode) */}
+        {pwa.canShowInstallBanner && (
+          <div className="clay-surface relative flex items-center gap-3 rounded-[22px] bg-[#FEF3C7] p-3.5 border-2 border-[#F59E0B]/60">
+            <img
+              src={logoGec}
+              alt="GEC"
+              decoding="async"
+              className="h-12 w-12 shrink-0 object-contain"
+            />
+            <div className="min-w-0 flex-1 pr-6">
+              <p className="font-display text-sm font-bold text-[#451A03] leading-tight">
+                Instala GEC en tu celular
+              </p>
+              <p className="text-xs font-semibold text-[#78350F] leading-snug mt-0.5">
+                Juega más rápido y 100% sin internet.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => void pwa.triggerInstall()}
+              className="clay-interactive inline-flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-[16px] bg-[#F59E0B] px-3.5 text-xs font-extrabold text-[#451A03] border border-[#B45309]/40 cursor-pointer"
+            >
+              <Download className="h-4 w-4" />
+              Instalar app
+            </button>
+            <button
+              type="button"
+              onClick={pwa.dismissBanner}
+              aria-label="Cerrar sugerencia de instalación"
+              className="absolute right-1.5 top-1.5 inline-flex h-7 w-7 items-center justify-center rounded-full text-[#78350F] cursor-pointer"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          </div>
+        )}
+
         {/* Primary CTA: Aventura de Coronas */}
         <Link
           to="/aventura"
@@ -109,22 +143,23 @@ export function HomePage() {
           <img
             src={crownImg}
             alt="Corona dorada"
+            decoding="async"
             className="h-20 w-20 sm:h-24 sm:w-24 shrink-0 object-contain"
           />
         </Link>
 
-        {/* Secondary Game & Study Modes */}
+        {/* Secondary Game & Study Modes with 3D Clay Icons */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           <Link
             to="/carrera"
-            className="clay-interactive clay-surface flex items-start gap-3.5 rounded-[24px] p-4 min-h-[104px]"
+            className="clay-interactive clay-surface flex items-center gap-3.5 rounded-[24px] p-4 min-h-[104px]"
           >
-            <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#FFEDD5] text-[#C2410C]">
-              <Flame className="h-6 w-6" />
+            <span className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#FFEDD5] border border-[#FED7AA]">
+              <ModeCareerIcon className="h-14 w-14" />
             </span>
             <div className="min-w-0">
               <h3 className="font-display text-xl font-bold text-[#1E293B]">Modo Carrera</h3>
-              <p className="mt-0.5 text-sm font-semibold text-[#475569]">
+              <p className="mt-0.5 text-sm font-semibold text-[#475569] leading-snug">
                 Supervivencia aleatoria sin límite por pregunta, cronómetro global y splits.
               </p>
             </div>
@@ -132,14 +167,14 @@ export function HomePage() {
 
           <Link
             to="/versus"
-            className="clay-interactive clay-surface flex items-start gap-3.5 rounded-[24px] p-4 min-h-[104px]"
+            className="clay-interactive clay-surface flex items-center gap-3.5 rounded-[24px] p-4 min-h-[104px]"
           >
-            <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#FEE2E2] text-[#B91C1C]">
-              <Users className="h-6 w-6" />
+            <span className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#FEE2E2] border border-[#FECACA]">
+              <ModeVersusIcon className="h-14 w-14" />
             </span>
             <div className="min-w-0">
               <h3 className="font-display text-xl font-bold text-[#1E293B]">Versus Local</h3>
-              <p className="mt-0.5 text-sm font-semibold text-[#475569]">
+              <p className="mt-0.5 text-sm font-semibold text-[#475569] leading-snug">
                 Pasa el celular con 2 a 6 jugadores o equipos sin afectar tu perfil.
               </p>
             </div>
@@ -147,14 +182,14 @@ export function HomePage() {
 
           <Link
             to="/estudio"
-            className="clay-interactive clay-surface flex items-start gap-3.5 rounded-[24px] p-4 min-h-[104px]"
+            className="clay-interactive clay-surface flex items-center gap-3.5 rounded-[24px] p-4 min-h-[104px]"
           >
-            <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#D1FAE5] text-[#047857]">
-              <GraduationCap className="h-6 w-6" />
+            <span className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#D1FAE5] border border-[#A7F3D0]">
+              <ModeStudyIcon className="h-14 w-14" />
             </span>
             <div className="min-w-0">
               <h3 className="font-display text-xl font-bold text-[#1E293B]">Modo Estudio</h3>
-              <p className="mt-0.5 text-sm font-semibold text-[#475569]">
+              <p className="mt-0.5 text-sm font-semibold text-[#475569] leading-snug">
                 Repaso cronológico por personaje, flashcards y tus fallos.
               </p>
             </div>
@@ -162,14 +197,14 @@ export function HomePage() {
 
           <Link
             to="/documento"
-            className="clay-interactive clay-surface flex items-start gap-3.5 rounded-[24px] p-4 min-h-[104px]"
+            className="clay-interactive clay-surface flex items-center gap-3.5 rounded-[24px] p-4 min-h-[104px]"
           >
-            <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#EDE9FE] text-[#5B21B6]">
-              <BookText className="h-6 w-6" />
+            <span className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#EDE9FE] border border-[#DDD6FE]">
+              <ModeDocumentIcon className="h-14 w-14" />
             </span>
             <div className="min-w-0">
               <h3 className="font-display text-xl font-bold text-[#1E293B]">Modo Documento</h3>
-              <p className="mt-0.5 text-sm font-semibold text-[#475569]">
+              <p className="mt-0.5 text-sm font-semibold text-[#475569] leading-snug">
                 Lectura fiel del cuestionario completo con buscador y texto A- / A+.
               </p>
             </div>
@@ -186,20 +221,18 @@ export function HomePage() {
           </Link>
           <Link to="/estudio/fallos">
             <ClayButton variant="secondary">
-              <BookOpen className="h-5 w-5 text-[#059669]" />
+              <BookOpen className="h-5 w-5 text-[#047857]" />
               Mis fallos ({failedCount})
             </ClayButton>
           </Link>
-          {pwa.canShowInstallButton && (
-            <ClayButton variant="gold" onClick={() => void pwa.triggerInstall()}>
-              <Download className="h-5 w-5" />
-              Instalar app
-            </ClayButton>
-          )}
         </div>
       </div>
 
-      <InstallPwaModal open={pwa.showIosGuide} onClose={pwa.closeIosGuide} />
+      <InstallPwaModal
+        open={pwa.showGuideModal}
+        platform={pwa.platform}
+        onClose={pwa.closeGuideModal}
+      />
     </AppShell>
   );
 }

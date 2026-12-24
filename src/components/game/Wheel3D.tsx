@@ -257,6 +257,7 @@ export function Wheel3D({
                     src={visual.imageSrc}
                     alt={visual.label}
                     draggable={false}
+                    decoding="async"
                     className="h-full w-full object-contain"
                   />
                 </div>

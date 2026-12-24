@@ -364,7 +364,7 @@ export function AdventurePage() {
           <LivesHearts lives={game.lives} maxLives={3} />
           <StreakBar streak={game.streak} target={3} />
           <div className="clay-pill inline-flex items-center gap-1.5 rounded-full bg-[#FEF3C7] px-3 py-1.5 border border-[#F59E0B]/40">
-            <img src={crownImg} alt="" className="h-5 w-5 object-contain" />
+            <img src={crownImg} alt="" decoding="async" className="h-5 w-5 object-contain" />
             <span className="tabular-nums text-xs font-extrabold text-[#78350F]">
               {game.crowns.length}/6
             </span>
@@ -393,6 +393,7 @@ export function AdventurePage() {
                     <img
                       src={char.imageSrc}
                       alt={char.shortName}
+                      decoding="async"
                       className="h-8 w-8 object-contain"
                     />
                     {owned && (
@@ -443,6 +444,7 @@ export function AdventurePage() {
             <img
               src={game.phase === 'victory' ? trophyImg : crownImg}
               alt={game.phase === 'victory' ? 'Trofeo de victoria' : 'Corona'}
+              decoding="async"
               className="mx-auto h-28 w-28 object-contain"
             />
             <div className="space-y-1">

@@ -1,5 +1,5 @@
 import { Square, Volume2 } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { tts, type RankedVoice } from '../../audio/tts';
 import type { TtsRateMode } from '../../types/profile';
 
@@ -21,6 +21,11 @@ export function VoiceSettingsField({
   const [voices, setVoices] = useState<RankedVoice[]>(() => tts.getRankedSpanishVoices());
   const [testing, setTesting] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const testingRef = useRef(false);
+
+  useEffect(() => {
+    testingRef.current = testing;
+  }, [testing]);
 
   useEffect(() => {
     const unsub = tts.subscribeVoices(() => {
@@ -28,7 +33,9 @@ export function VoiceSettingsField({
     });
     return () => {
       unsub();
-      tts.stop();
+      if (testingRef.current) {
+        tts.stop();
+      }
     };
   }, []);
 
@@ -39,6 +46,8 @@ export function VoiceSettingsField({
       return;
     }
     setErrorMsg(null);
+    // Intencionalmente no reproducimos SFX aquí para no competir con el foco de audio móvil
+    // y asegurar que "Probar voz" siempre suene aunque SFX esté silenciado.
     tts.speak(
       TEST_PHRASE,
       {
@@ -83,8 +92,8 @@ export function VoiceSettingsField({
           ))}
         </select>
         {voices.length === 0 && (
-          <p className="mt-1 text-xs font-semibold text-[#64748B]">
-            No se detectaron voces en español adicionales; se usará la predeterminada del sistema.
+          <p className="mt-1.5 rounded-xl bg-[#FEF3C7] px-3 py-2 text-xs font-semibold text-[#78350F]">
+            Tu navegador móvil no reporta voces instaladas; se intentará usar la voz predeterminada en español del sistema.
           </p>
         )}
       </div>
@@ -125,7 +134,7 @@ export function VoiceSettingsField({
           {testing ? (
             <>
               <Square className="h-4 w-4 fill-current" />
-              Detener
+              Reproduciendo...
             </>
           ) : (
             <>

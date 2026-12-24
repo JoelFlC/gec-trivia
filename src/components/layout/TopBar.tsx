@@ -35,7 +35,7 @@ export function TopBar({ title, backTo, showProfile = true, rightSlot }: TopBarP
               className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl"
               aria-label="Inicio GEC"
             >
-              <img src={logoGec} alt="GEC" className="h-10 w-10 object-contain" />
+              <img src={logoGec} alt="GEC" decoding="async" className="h-10 w-10 object-contain" />
             </Link>
           )}
           {title ? (

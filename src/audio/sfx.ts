@@ -67,6 +67,12 @@ class SoundEffectsEngine {
     this.playTone(520, 0.045, 'triangle', 0.06, 0, 380);
   }
 
+  public playPowerup(): void {
+    // Crisp ascending sparkle when activating a lifeline power-up
+    this.playTone(587.33, 0.1, 'triangle', 0.1, 0, 783.99);
+    this.playTone(880, 0.18, 'sine', 0.1, 0.06, 1174.66);
+  }
+
   public playTick(step = 0): void {
     const freq = 660 + (step % 7) * 28;
     this.playTone(freq, 0.032, 'triangle', 0.075, 0, 420);

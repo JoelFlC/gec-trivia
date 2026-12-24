@@ -5,6 +5,10 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
 }
 
+export type InstallPlatform = 'ios' | 'android' | 'other';
+
+const DISMISS_KEY = 'gec-install-banner-dismissed';
+
 function isStandaloneMode(): boolean {
   if (typeof window === 'undefined') return false;
   const mq = window.matchMedia?.('(display-mode: standalone)').matches;
@@ -12,21 +16,38 @@ function isStandaloneMode(): boolean {
   return Boolean(mq || iosStandalone);
 }
 
-function detectIosSafari(): boolean {
+function detectPlatform(): InstallPlatform {
+  if (typeof window === 'undefined') return 'other';
+  const ua = window.navigator.userAgent;
+  if (/iPhone|iPad|iPod/i.test(ua)) return 'ios';
+  if (/Android/i.test(ua)) return 'android';
+  return 'other';
+}
+
+function detectMobileDevice(): boolean {
   if (typeof window === 'undefined') return false;
   const ua = window.navigator.userAgent;
-  const isIos = /iPhone|iPad|iPod/i.test(ua);
-  const isWebkit = /WebKit/i.test(ua);
-  const isOtherIosBrowser = /CriOS|FxiOS|EdgiOS|OPiOS/i.test(ua);
-  return isIos && isWebkit && !isOtherIosBrowser;
+  if (/Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return true;
+  const coarse = window.matchMedia?.('(pointer: coarse)').matches ?? false;
+  return coarse && window.innerWidth <= 900;
+}
+
+function readDismissed(): boolean {
+  try {
+    return window.sessionStorage.getItem(DISMISS_KEY) === '1';
+  } catch {
+    return false;
+  }
 }
 
 export function usePwaInstall() {
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [installed, setInstalled] = useState<boolean>(() => isStandaloneMode());
-  const [showIosGuide, setShowIosGuide] = useState(false);
+  const [isMobile, setIsMobile] = useState<boolean>(() => detectMobileDevice());
+  const [dismissed, setDismissed] = useState<boolean>(() => readDismissed());
+  const [showGuideModal, setShowGuideModal] = useState(false);
 
-  const isIosSafari = detectIosSafari();
+  const platform = detectPlatform();
 
   useEffect(() => {
     const handleBeforeInstall = (event: Event) => {
@@ -37,19 +58,35 @@ export function usePwaInstall() {
     const handleInstalled = () => {
       setInstalled(true);
       setDeferredPrompt(null);
-      setShowIosGuide(false);
+      setShowGuideModal(false);
+    };
+
+    const handleResize = () => {
+      setIsMobile(detectMobileDevice());
     };
 
     window.addEventListener('beforeinstallprompt', handleBeforeInstall);
     window.addEventListener('appinstalled', handleInstalled);
+    window.addEventListener('resize', handleResize);
 
     return () => {
       window.removeEventListener('beforeinstallprompt', handleBeforeInstall);
       window.removeEventListener('appinstalled', handleInstalled);
+      window.removeEventListener('resize', handleResize);
     };
   }, []);
 
-  const canShowInstallButton = !installed && (Boolean(deferredPrompt) || isIosSafari);
+  // Exclusivo para móviles en navegador web (nunca en escritorio ni cuando ya está instalada)
+  const canShowInstallBanner = isMobile && !installed && !dismissed;
+
+  const dismissBanner = useCallback(() => {
+    setDismissed(true);
+    try {
+      window.sessionStorage.setItem(DISMISS_KEY, '1');
+    } catch {
+      // noop
+    }
+  }, []);
 
   const triggerInstall = useCallback(async () => {
     if (installed) return;
@@ -62,18 +99,16 @@ export function usePwaInstall() {
       setDeferredPrompt(null);
       return;
     }
-    if (isIosSafari) {
-      setShowIosGuide(true);
-    }
-  }, [deferredPrompt, installed, isIosSafari]);
+    setShowGuideModal(true);
+  }, [deferredPrompt, installed]);
 
   return {
     installed,
-    isIosSafari,
-    canShowInstallButton,
-    showIosGuide,
-    openIosGuide: () => setShowIosGuide(true),
-    closeIosGuide: () => setShowIosGuide(false),
+    platform,
+    canShowInstallBanner,
+    showGuideModal,
+    closeGuideModal: () => setShowGuideModal(false),
+    dismissBanner,
     triggerInstall,
   };
 }

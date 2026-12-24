@@ -31,7 +31,7 @@ export default defineConfig({
         scope: '/gec-trivia/',
         display: 'standalone',
         orientation: 'portrait',
-        theme_color: '#1D4ED8',
+        theme_color: '#FFF8EE',
         background_color: '#FFF8EE',
         lang: 'es',
         icons: [

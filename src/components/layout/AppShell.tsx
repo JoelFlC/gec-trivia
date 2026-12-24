@@ -27,7 +27,14 @@ export function AppShell({
   const clearStorageError = useAppStore((s) => s.clearStorageError);
 
   return (
-    <div className="min-h-dvh flex flex-col">
+    <div
+      className={[
+        'min-h-dvh flex flex-col bg-[#FFF8EE]',
+        hideTopBar ? 'pt-[env(safe-area-inset-top)]' : '',
+      ]
+        .filter(Boolean)
+        .join(' ')}
+    >
       {!hideTopBar && (
         <TopBar
           title={title}
@@ -37,7 +44,12 @@ export function AppShell({
         />
       )}
 
-      <main className={['scroll-surface mx-auto w-full flex-1 px-4 pb-10 pt-2', maxWidthClass].join(' ')}>
+      <main
+        className={[
+          'scroll-surface mx-auto w-full flex-1 px-4 pt-2 pb-[max(2.5rem,calc(1.5rem+env(safe-area-inset-bottom)))]',
+          maxWidthClass,
+        ].join(' ')}
+      >
         <OfflineBanner />
 
         {storageError && (

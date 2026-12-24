@@ -363,7 +363,7 @@ export function StudySessionPage() {
               <ClayCard className="p-5 sm:p-7 space-y-5 min-h-[260px] flex flex-col justify-between">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2.5">
-                    <img src={charMeta.imageSrc} alt="" className="h-10 w-10 object-contain" />
+                    <img src={charMeta.imageSrc} alt="" decoding="async" className="h-10 w-10 object-contain" />
                     <span
                       className="font-display text-base font-bold"
                       style={{ color: charMeta.colors.textOnSoft }}

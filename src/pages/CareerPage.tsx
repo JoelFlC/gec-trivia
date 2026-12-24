@@ -337,7 +337,7 @@ export function CareerPage() {
 
         {phase === 'finished' && (
           <ClayCard className="p-6 sm:p-8 text-center space-y-5">
-            <img src={trophyImg} alt="Resumen de carrera" className="mx-auto h-24 w-24 object-contain" />
+            <img src={trophyImg} alt="Resumen de carrera" decoding="async" className="mx-auto h-24 w-24 object-contain" />
             <div className="space-y-1">
               <h2 className="font-display text-3xl font-bold text-[#1E293B]">
                 {completedAll ? '¡Completaste toda la carrera!' : 'Carrera finalizada'}

@@ -207,7 +207,7 @@ export function ProfileDetailPage() {
                 <div key={char.id} className="space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2.5 min-w-0">
-                      <img src={char.imageSrc} alt="" className="h-9 w-9 shrink-0 object-contain" />
+                      <img src={char.imageSrc} alt="" decoding="async" className="h-9 w-9 shrink-0 object-contain" />
                       <span className="truncate font-display text-base font-bold text-[#1E293B]">
                         {char.shortName}
                       </span>
