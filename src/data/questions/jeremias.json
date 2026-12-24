@@ -1,0 +1,707 @@
+[
+  {
+    "id": "jeremias-01",
+    "characterId": "jeremias",
+    "order": 1,
+    "question": "¿De dónde era Jeremías y quién fue su padre?",
+    "officialAnswer": "Era de Anatot, en tierra de Benjamín, y su padre se llamaba Hilcías.",
+    "citation": "Jeremías 1:1",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "De Anatot, en Benjamín; su padre fue Hilcías",
+    "distractors": [
+      "De Silo, en Efraín; su padre fue Elcana",
+      "De Betel, en Judá; su padre fue Safán",
+      "De Hebrón, en Judá; su padre fue Amasías"
+    ]
+  },
+  {
+    "id": "jeremias-02",
+    "characterId": "jeremias",
+    "order": 2,
+    "question": "¿De qué familia provenía Jeremías?",
+    "officialAnswer": "De una familia sacerdotal.",
+    "citation": "Jeremías 1:1",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "De una familia sacerdotal",
+    "distractors": [
+      "De una familia de escribas",
+      "De una familia de pastores",
+      "De una familia de la realeza"
+    ]
+  },
+  {
+    "id": "jeremias-03",
+    "characterId": "jeremias",
+    "order": 3,
+    "question": "¿Durante el reinado de qué rey recibió Jeremías su llamado profético?",
+    "officialAnswer": "Durante el reinado de Josías, rey de Judá.",
+    "citation": "Jeremías 1:2",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "Josías, rey de Judá",
+    "distractors": [
+      "Ezequías, rey de Judá",
+      "Manasés, rey de Judá",
+      "Sedequías, rey de Judá"
+    ]
+  },
+  {
+    "id": "jeremias-04",
+    "characterId": "jeremias",
+    "order": 4,
+    "question": "¿Qué le dijo Dios a Jeremías acerca de su elección antes de que naciera?",
+    "officialAnswer": "Que antes de formarlo en el vientre ya lo conocía, y antes de que naciera lo había santificado y establecido como profeta a las naciones.",
+    "citation": "Jeremías 1:4-5",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "Que ya lo conocía y lo apartó como profeta a las naciones",
+    "distractors": [
+      "Que sería sumo sacerdote del templo en Jerusalén",
+      "Que gobernaría a Judá durante cuarenta años de paz",
+      "Que escribiría los salmos para el culto del templo"
+    ]
+  },
+  {
+    "id": "jeremias-05",
+    "characterId": "jeremias",
+    "order": 5,
+    "question": "¿Qué excusa presentó Jeremías cuando Dios lo llamó?",
+    "officialAnswer": "Dijo que no sabía hablar porque era un muchacho.",
+    "citation": "Jeremías 1:6",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "Que no sabía hablar porque era un muchacho",
+    "distractors": [
+      "Que tenía miedo de salir de su tierra natal",
+      "Que el pueblo ya tenía muchos profetas fieles",
+      "Que era tardo de lengua y de habla torpe"
+    ]
+  },
+  {
+    "id": "jeremias-06",
+    "characterId": "jeremias",
+    "order": 6,
+    "question": "¿Qué respuesta le dio Dios a Jeremías cuando expresó que era joven?",
+    "officialAnswer": "Le dijo que no tuviera miedo, que fuera donde lo enviara y que hablara todo lo que Dios le mandara.",
+    "citation": "Jeremías 1:7-8",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "Que no temiera y hablara todo lo que le mandara",
+    "distractors": [
+      "Que esperara diez años antes de ir a Jerusalén",
+      "Que pidiera a su padre hablar en su lugar",
+      "Que buscara un escriba para anunciar el mensaje"
+    ]
+  },
+  {
+    "id": "jeremias-07",
+    "characterId": "jeremias",
+    "order": 7,
+    "question": "¿Qué hizo Dios cuando tocó la boca de Jeremías?",
+    "officialAnswer": "Puso sus palabras en su boca y le dio autoridad para hablar a las naciones y reinos.",
+    "citation": "Jeremías 1:9-10",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "Puso sus palabras en él y le dio autoridad sobre naciones",
+    "distractors": [
+      "Sanó su tartamudez y lo envió solo a las tribus del sur",
+      "Le dio un rollo de miel para profetizar al ejército",
+      "Ungió sus labios con carbón encendido del altar"
+    ]
+  },
+  {
+    "id": "jeremias-08",
+    "characterId": "jeremias",
+    "order": 8,
+    "question": "¿Qué representaba la visión de la vara de almendro?",
+    "officialAnswer": "Que Dios estaba atento para cumplir su palabra.",
+    "citation": "Jeremías 1:11-12",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "Que Dios estaba atento para cumplir su palabra",
+    "distractors": [
+      "Que el reino de Judá florecería en gran prosperidad",
+      "Que los sacerdotes recibirían una nueva autoridad",
+      "Que la sequía duraría hasta el tiempo de la cosecha"
+    ]
+  },
+  {
+    "id": "jeremias-09",
+    "characterId": "jeremias",
+    "order": 9,
+    "question": "¿Qué representaba la visión de la olla hirviendo que se derramaba desde el norte?",
+    "officialAnswer": "La calamidad que vendría desde el norte sobre Judá por causa de su idolatría.",
+    "citation": "Jeremías 1:13-16",
+    "bibleHint": "Jeremías 1",
+    "correctOption": "La calamidad que vendría del norte sobre Judá por su idolatría",
+    "distractors": [
+      "La abundancia de alimento que llegaría desde Samaria a Judá",
+      "El fuego sagrado que consumiría los altares de los enemigos",
+      "La rebelión interna que dividiría a las doce tribus del sur"
+    ]
+  },
+  {
+    "id": "jeremias-10",
+    "characterId": "jeremias",
+    "order": 10,
+    "question": "¿Qué mensaje transmitió Jeremías al pueblo de Judá sobre su abandono de Dios?",
+    "officialAnswer": "Denunció que el pueblo había abandonado a Jehová, fuente de agua viva, y había cavado cisternas rotas que no retenían agua.",
+    "citation": "Jeremías 2:1-13",
+    "bibleHint": "Jeremías 2",
+    "correctOption": "Que dejaron la fuente de agua viva por cisternas rotas",
+    "distractors": [
+      "Que cerraron las puertas del templo durante las fiestas",
+      "Que olvidaron ofrecer el diezmo de sus primeras cosechas",
+      "Que vendieron las vasijas sagradas a reyes extranjeros"
+    ]
+  },
+  {
+    "id": "jeremias-11",
+    "characterId": "jeremias",
+    "order": 11,
+    "question": "¿Qué denunció Jeremías sobre la idolatría y la infidelidad espiritual de Israel?",
+    "officialAnswer": "Denunció que el pueblo había sido infiel a Dios y había seguido a dioses falsos.",
+    "citation": "Jeremías 3:1-13",
+    "bibleHint": "Jeremías 3",
+    "correctOption": "Que el pueblo fue infiel a Dios y siguió a dioses falsos",
+    "distractors": [
+      "Que el pueblo dejó de leer la ley en las plazas públicas",
+      "Que los levitas abandonaron sus turnos de guardia nocturna",
+      "Que las tribus prohibieron celebrar la Pascua en Jerusalén"
+    ]
+  },
+  {
+    "id": "jeremias-12",
+    "characterId": "jeremias",
+    "order": 12,
+    "question": "¿Qué mensaje anunció Jeremías sobre el arrepentimiento?",
+    "officialAnswer": "Llamó al pueblo a regresar a Dios con sinceridad y abandonar su maldad.",
+    "citation": "Jeremías 4:1-4",
+    "bibleHint": "Jeremías 4",
+    "correctOption": "Llamó a volver a Dios con sinceridad y dejar la maldad",
+    "distractors": [
+      "Ordenó ayunar siete días y rasgar las vestiduras reales",
+      "Pidió ofrecer el doble de sacrificios en el altar mayor",
+      "Exigió abandonar la ciudad y peregrinar hacia el Sinaí"
+    ]
+  },
+  {
+    "id": "jeremias-13",
+    "characterId": "jeremias",
+    "order": 13,
+    "question": "¿Qué hizo Jeremías para denunciar la falsa confianza del pueblo en el templo de Jerusalén?",
+    "officialAnswer": "Predicó en la entrada del templo, advirtiendo que no debían confiar en el edificio mientras practicaban la injusticia y la idolatría.",
+    "citation": "Jeremías 7:1-15",
+    "bibleHint": "Jeremías 7",
+    "correctOption": "Predicó en la entrada del templo contra su injusticia e idolatría",
+    "distractors": [
+      "Cerró el atrio exterior para impedir que ofrecieran sacrificios",
+      "Derramó aceite en los pilares pidiendo protección contra Egipto",
+      "Escribió cartas al rey exigiendo ampliar los muros del santuario"
+    ]
+  },
+  {
+    "id": "jeremias-14",
+    "characterId": "jeremias",
+    "order": 14,
+    "question": "¿Qué denunció Jeremías sobre la adoración a otros dioses?",
+    "officialAnswer": "Denunció que los habitantes de Judá habían abandonado a Jehová para ofrecer sacrificios a dioses ajenos.",
+    "citation": "Jeremías 7:16-34",
+    "bibleHint": "Jeremías 7",
+    "correctOption": "Que dejaron a Jehová para sacrificar a dioses ajenos",
+    "distractors": [
+      "Que trasladaron el arca del pacto hacia tierras vecinas",
+      "Que descuidaron la limpieza de los atrios del templo",
+      "Que mezclaron los cantos de adoración con himnos egipcios"
+    ]
+  },
+  {
+    "id": "jeremias-15",
+    "characterId": "jeremias",
+    "order": 15,
+    "question": "¿Qué lección enseñó Dios a Jeremías mediante la visita a la casa del alfarero?",
+    "officialAnswer": "Que Dios tiene autoridad sobre las naciones y puede moldearlas o juzgarlas según su conducta.",
+    "citation": "Jeremías 18:1-10",
+    "bibleHint": "Jeremías 18",
+    "correctOption": "Que Dios tiene autoridad para moldear o juzgar a las naciones",
+    "distractors": [
+      "Que Israel sería destruido sin ninguna opción de arrepentirse",
+      "Que los profetas deben trabajar con sus manos para subsistir",
+      "Que los tesoros del templo serían guardados en vasijas nuevas"
+    ]
+  },
+  {
+    "id": "jeremias-16",
+    "characterId": "jeremias",
+    "order": 16,
+    "question": "¿Qué hizo Jeremías cuando Dios le ordenó romper una vasija de barro?",
+    "officialAnswer": "Rompió una vasija delante de los ancianos y sacerdotes para anunciar que Jerusalén sería quebrantada por causa de sus pecados.",
+    "citation": "Jeremías 19:1-11",
+    "bibleHint": "Jeremías 19",
+    "correctOption": "La rompió ante ancianos y sacerdotes anunciando la ruina de Jerusalén",
+    "distractors": [
+      "La enterró en el campo de Anatot como señal de paz para la ciudad",
+      "La llenó de vino nuevo y la ofreció delante del rey en el palacio",
+      "La entregó a los comerciantes para advertir sobre una gran hambruna"
+    ]
+  },
+  {
+    "id": "jeremias-17",
+    "characterId": "jeremias",
+    "order": 17,
+    "question": "¿Por qué el sacerdote Pasur golpeó y puso en el cepo a Jeremías?",
+    "officialAnswer": "Porque Jeremías profetizó el juicio de Dios contra Jerusalén y Judá.",
+    "citation": "Jeremías 20:1-2",
+    "bibleHint": "Jeremías 20",
+    "correctOption": "Porque profetizó el juicio de Dios contra Jerusalén y Judá",
+    "distractors": [
+      "Porque entró en el Lugar Santísimo durante la fiesta solemne",
+      "Porque se negó a pagar el tributo anual para reparar el templo",
+      "Porque reunió al ejército en la plaza sin el permiso del rey"
+    ]
+  },
+  {
+    "id": "jeremias-18",
+    "characterId": "jeremias",
+    "order": 18,
+    "question": "¿Qué expresó Jeremías acerca de su sufrimiento y de la dificultad de abandonar su misión?",
+    "officialAnswer": "Dijo que la palabra de Dios era como un fuego ardiente encerrado en sus huesos, que no podía contener.",
+    "citation": "Jeremías 20:7-9",
+    "bibleHint": "Jeremías 20",
+    "correctOption": "Que la palabra de Dios era fuego en sus huesos e incontenible",
+    "distractors": [
+      "Que un ángel le impedía guardar silencio durante la noche",
+      "Que el rey le obligaba bajo amenaza a leer las profecías",
+      "Que sus discípulos le rogaban seguir hablando ante la plaza"
+    ]
+  },
+  {
+    "id": "jeremias-19",
+    "characterId": "jeremias",
+    "order": 19,
+    "question": "¿Qué mensaje anunció Jeremías al rey Sedequías respecto al futuro de Jerusalén?",
+    "officialAnswer": "Anunció que Jerusalén sería entregada al rey de Babilonia y que la resistencia no evitaría el juicio.",
+    "citation": "Jeremías 21:1-10",
+    "bibleHint": "Jeremías 21",
+    "correctOption": "Que caería ante Babilonia y resistir no evitaría el juicio",
+    "distractors": [
+      "Que Egipto enviaría tropas para salvar la ciudad del sitio",
+      "Que un ángel derrotaría al ejército enemigo durante la noche",
+      "Que el rey debía entregar el tesoro y seguir en el trono"
+    ]
+  },
+  {
+    "id": "jeremias-20",
+    "characterId": "jeremias",
+    "order": 20,
+    "question": "¿Qué denunció Jeremías sobre los falsos profetas?",
+    "officialAnswer": "Denunció que proclamaban falsas visiones y anunciaban paz cuando Dios no había hablado por medio de ellos.",
+    "citation": "Jeremías 23:9-40",
+    "bibleHint": "Jeremías 23",
+    "correctOption": "Que anunciaban paz y visiones falsas sin orden de Dios",
+    "distractors": [
+      "Que cobraban tributos por entrar al atrio de los levitas",
+      "Que huían de la ciudad cada vez que sonaba la trompeta",
+      "Que alteraban las fechas de las fiestas solemnes del año"
+    ]
+  },
+  {
+    "id": "jeremias-21",
+    "characterId": "jeremias",
+    "order": 21,
+    "question": "¿Qué simbolizaban las dos cestas de higos que Dios mostró a Jeremías?",
+    "officialAnswer": "Los higos buenos representaban a los desterrados que Dios cuidaría, y los malos representaban a los que permanecerían bajo juicio.",
+    "citation": "Jeremías 24:1-10",
+    "bibleHint": "Jeremías 24",
+    "correctOption": "Los buenos: desterrados cuidados; los malos: quienes sufrirían juicio",
+    "distractors": [
+      "Los buenos: reyes fieles de Judá; los malos: sacerdotes rebeldes",
+      "Los buenos: cosechas de verano; los malos: años de grave sequía",
+      "Los buenos: tribus del norte; los malos: naciones vecinas hostiles"
+    ]
+  },
+  {
+    "id": "jeremias-22",
+    "characterId": "jeremias",
+    "order": 22,
+    "question": "¿Cuántos años de cautiverio anunció Jeremías para Judá bajo Babilonia?",
+    "officialAnswer": "Setenta años.",
+    "citation": "Jeremías 25:11-12",
+    "bibleHint": "Jeremías 25",
+    "correctOption": "Setenta años",
+    "distractors": [
+      "Cuarenta años",
+      "Cien años",
+      "Doce años"
+    ]
+  },
+  {
+    "id": "jeremias-23",
+    "characterId": "jeremias",
+    "order": 23,
+    "question": "¿Por qué los sacerdotes, profetas y el pueblo quisieron matar a Jeremías?",
+    "officialAnswer": "Porque profetizó la destrucción de Jerusalén y ellos consideraron ofensivo su mensaje.",
+    "citation": "Jeremías 26:7-11",
+    "bibleHint": "Jeremías 26",
+    "correctOption": "Porque anunció la destrucción de Jerusalén y los ofendió",
+    "distractors": [
+      "Porque derribó los altares de incienso delante del rey",
+      "Porque apoyó abiertamente una alianza militar con Egipto",
+      "Porque prohibió a los sacerdotes tocar las trompetas"
+    ]
+  },
+  {
+    "id": "jeremias-24",
+    "characterId": "jeremias",
+    "order": 24,
+    "question": "¿Qué hizo Jeremías para transmitir el mensaje de Dios mediante un yugo de madera?",
+    "officialAnswer": "Se colocó un yugo sobre el cuello y anunció que las naciones debían someterse al dominio de Nabucodonosor.",
+    "citation": "Jeremías 27:1-11",
+    "bibleHint": "Jeremías 27",
+    "correctOption": "Lo llevó al cuello anunciando sumisión a Nabucodonosor",
+    "distractors": [
+      "Lo quemó en la puerta oriental como señal de libertad",
+      "Lo envió al faraón pidiendo ayuda contra los babilonios",
+      "Lo colgó en el templo para recordar el éxodo de Egipto"
+    ]
+  },
+  {
+    "id": "jeremias-25",
+    "characterId": "jeremias",
+    "order": 25,
+    "question": "¿Qué profeta falso se opuso a Jeremías y rompió el yugo que llevaba?",
+    "officialAnswer": "Hananías, quien anunció falsamente que el cautiverio terminaría pronto.",
+    "citation": "Jeremías 28:1-4, 10-11",
+    "bibleHint": "Jeremías 28",
+    "correctOption": "Hananías, que anunció el fin pronto del cautiverio",
+    "distractors": [
+      "Pasur, que profetizó la victoria del rey sobre Egipto",
+      "Semaías, que prometió riquezas a los nobles del templo",
+      "Acab, que aseguró que las murallas nunca caerían"
+    ]
+  },
+  {
+    "id": "jeremias-26",
+    "characterId": "jeremias",
+    "order": 26,
+    "question": "¿Qué sucedió con Hananías después de contradecir la palabra de Dios?",
+    "officialAnswer": "Jeremías anunció que moriría ese mismo año y murió en el séptimo mes.",
+    "citation": "Jeremías 28:15-17",
+    "bibleHint": "Jeremías 28",
+    "correctOption": "Jeremías anunció su muerte y murió ese año en el séptimo mes",
+    "distractors": [
+      "Fue encarcelado por el rey y enviado al exilio en Babilonia",
+      "Quedó mudo durante un año hasta pedir perdón en el templo",
+      "Fue desterrado a Egipto junto con los sacerdotes del palacio"
+    ]
+  },
+  {
+    "id": "jeremias-27",
+    "characterId": "jeremias",
+    "order": 27,
+    "question": "¿Qué mensaje envió Jeremías a los judíos que estaban cautivos en Babilonia?",
+    "officialAnswer": "Les pidió que construyeran casas, plantaran huertos, formaran familias, buscaran el bienestar de la ciudad y oraran por ella.",
+    "citation": "Jeremías 29:1-7",
+    "bibleHint": "Jeremías 29",
+    "correctOption": "Que edificaran casas, plantaran y oraran por la paz de la ciudad",
+    "distractors": [
+      "Que se negaran a trabajar y prepararan su regreso inmediato",
+      "Que formaran un ejército secreto para rebelarse contra el rey",
+      "Que ayunaran en silencio hasta que cayeran los muros enemigos"
+    ]
+  },
+  {
+    "id": "jeremias-28",
+    "characterId": "jeremias",
+    "order": 28,
+    "question": "¿Qué promesa anunció Jeremías sobre el regreso de los cautivos?",
+    "officialAnswer": "Dios prometió visitarlos después de los setenta años, hacerlos regresar y escuchar sus oraciones cuando lo buscaran de todo corazón.",
+    "citation": "Jeremías 29:10-14",
+    "bibleHint": "Jeremías 29",
+    "correctOption": "Volver tras setenta años y ser oídos al buscar a Dios",
+    "distractors": [
+      "Regresar en diez años cuando cayera el imperio de Egipto",
+      "Ser liberados de inmediato si reconstruían el altar real",
+      "Establecer un reino propio en medio de la tierra caldea"
+    ]
+  },
+  {
+    "id": "jeremias-29",
+    "characterId": "jeremias",
+    "order": 29,
+    "question": "¿Qué promesa anunció Jeremías sobre el nuevo pacto?",
+    "officialAnswer": "Dios establecería un nuevo pacto, escribiría su ley en el corazón de su pueblo y perdonaría sus pecados.",
+    "citation": "Jeremías 31:31-34",
+    "bibleHint": "Jeremías 31",
+    "correctOption": "Escribir la ley en el corazón y perdonar los pecados",
+    "distractors": [
+      "Grabar nuevas tablas de piedra para guardarlas en el arca",
+      "Aumentar los sacrificios diarios en el templo restaurado",
+      "Dar el dominio perpetuo de la ley solo a los sacerdotes"
+    ]
+  },
+  {
+    "id": "jeremias-30",
+    "characterId": "jeremias",
+    "order": 30,
+    "question": "¿Qué hizo Jeremías cuando Dios le ordenó comprar un campo en Anatot durante el sitio de Jerusalén?",
+    "officialAnswer": "Compró el campo de su primo Hanameel, pesó la plata y firmó los documentos de compra.",
+    "citation": "Jeremías 32:6-15",
+    "bibleHint": "Jeremías 32",
+    "correctOption": "Compró el campo a Hanameel, pesó la plata y firmó la escritura",
+    "distractors": [
+      "Rechazó el trato por miedo a perder el dinero durante el sitio",
+      "Donó la tierra a los levitas para construir allí un refugio",
+      "Alquiló el terreno al rey para cultivar trigo en la guerra"
+    ]
+  },
+  {
+    "id": "jeremias-31",
+    "characterId": "jeremias",
+    "order": 31,
+    "question": "¿Qué significado tenía la compra del campo de Anatot?",
+    "officialAnswer": "Era una señal de esperanza de que nuevamente se comprarían casas, campos y viñas en aquella tierra después del juicio.",
+    "citation": "Jeremías 32:15",
+    "bibleHint": "Jeremías 32",
+    "correctOption": "Señal de que volverían a comprarse campos y casas tras el juicio",
+    "distractors": [
+      "Prueba de que Babilonia nunca lograría tomar la tierra de Judá",
+      "Recordatorio de que los sacerdotes debían vivir fuera del templo",
+      "Mandato de dividir todas las heredades antes de ir al exilio"
+    ]
+  },
+  {
+    "id": "jeremias-32",
+    "characterId": "jeremias",
+    "order": 32,
+    "question": "¿Qué hizo el rey Sedequías cuando Jeremías le comunicó las palabras de Dios?",
+    "officialAnswer": "Lo consultó en secreto y recibió la advertencia de que debía rendirse ante los babilonios para salvar su vida.",
+    "citation": "Jeremías 37:16-17; 38:17-23",
+    "bibleHint": "Jeremías 37-38",
+    "correctOption": "Lo consultó en secreto y oyó que debía rendirse para vivir",
+    "distractors": [
+      "Lo nombró consejero real y abrió las puertas al enemigo",
+      "Reunió a los príncipes para proclamar un ayuno nacional",
+      "Quemó la profecía en el fuego y pidió auxilio a Samaria"
+    ]
+  },
+  {
+    "id": "jeremias-33",
+    "characterId": "jeremias",
+    "order": 33,
+    "question": "¿Por qué los oficiales de Judá arrojaron a Jeremías en una cisterna?",
+    "officialAnswer": "Porque consideraban que sus palabras desanimaban a los soldados y al pueblo al anunciar la caída de Jerusalén.",
+    "citation": "Jeremías 38:1-6",
+    "bibleHint": "Jeremías 38",
+    "correctOption": "Porque decían que desanimaba al pueblo al anunciar la caída",
+    "distractors": [
+      "Porque lo acusaron de robar el oro guardado en el palacio",
+      "Porque se negó a acompañar al rey en su huida nocturna",
+      "Porque abrió la muralla norte a los mensajeros de Egipto"
+    ]
+  },
+  {
+    "id": "jeremias-34",
+    "characterId": "jeremias",
+    "order": 34,
+    "question": "¿Quién intervino para rescatar a Jeremías de la cisterna?",
+    "officialAnswer": "Ebed-melec, un etíope que pidió autorización al rey y organizó su rescate.",
+    "citation": "Jeremías 38:7-13",
+    "bibleHint": "Jeremías 38",
+    "correctOption": "Ebed-melec, un etíope del palacio del rey",
+    "distractors": [
+      "Baruc, el escriba fiel de Anatot",
+      "Gedalías, el gobernador de Judá",
+      "Pasur, el sacerdote de la entrada del templo"
+    ]
+  },
+  {
+    "id": "jeremias-35",
+    "characterId": "jeremias",
+    "order": 35,
+    "question": "¿Qué sucedió con Jerusalén cuando fue conquistada por Babilonia?",
+    "officialAnswer": "Sus murallas fueron destruidas, el templo fue incendiado y muchos habitantes fueron llevados cautivos.",
+    "citation": "Jeremías 39:1-10; 52:12-14",
+    "bibleHint": "Jeremías 39",
+    "correctOption": "Cayeron sus murallas, ardió el templo y muchos fueron cautivos",
+    "distractors": [
+      "Se rindió sin batalla y mantuvo intactas todas sus murallas",
+      "Fue incendiada la ciudad, aunque el templo quedó protegido",
+      "El pueblo huyó unido a Galilea y cerró el templo con llaves"
+    ]
+  },
+  {
+    "id": "jeremias-36",
+    "characterId": "jeremias",
+    "order": 36,
+    "question": "¿Qué sucedió con el rey Sedequías después de la conquista de Jerusalén?",
+    "officialAnswer": "Fue capturado, sus hijos fueron ejecutados delante de él, luego le sacaron los ojos y lo llevaron cautivo a Babilonia.",
+    "citation": "Jeremías 39:4-7",
+    "bibleHint": "Jeremías 39",
+    "correctOption": "Mataron a sus hijos, le sacaron los ojos y fue llevado a Babilonia",
+    "distractors": [
+      "Fue perdonado por el rey enemigo y quedó gobernando desde Mizpa",
+      "Murió peleando sobre el muro oriental junto a todos sus nobles",
+      "Logró escapar con sus hijos hacia Egipto a través del desierto"
+    ]
+  },
+  {
+    "id": "jeremias-37",
+    "characterId": "jeremias",
+    "order": 37,
+    "question": "¿Qué trato recibió Jeremías de parte de los babilonios después de la caída de Jerusalén?",
+    "officialAnswer": "Nabucodonosor ordenó que fuera tratado favorablemente y que quedara bajo el cuidado de Gedalías.",
+    "citation": "Jeremías 39:11-14",
+    "bibleHint": "Jeremías 39",
+    "correctOption": "Fue tratado con favor y quedó bajo el cuidado de Gedalías",
+    "distractors": [
+      "Fue encadenado junto con los nobles y llevado hacia Babilonia",
+      "Fue desterrado a Nínive con prohibición de seguir profetizando",
+      "Fue encarcelado en el palacio hasta pagar un rescate en plata"
+    ]
+  },
+  {
+    "id": "jeremias-38",
+    "characterId": "jeremias",
+    "order": 38,
+    "question": "¿Quién fue nombrado gobernador de los habitantes que quedaron en Judá?",
+    "officialAnswer": "Gedalías, hijo de Ahicam.",
+    "citation": "Jeremías 40:5-7",
+    "bibleHint": "Jeremías 40",
+    "correctOption": "Gedalías, hijo de Ahicam",
+    "distractors": [
+      "Johanán, hijo de Carea",
+      "Seraías, hijo de Tanhumet",
+      "Baruc, hijo de Nerías"
+    ]
+  },
+  {
+    "id": "jeremias-39",
+    "characterId": "jeremias",
+    "order": 39,
+    "question": "¿Qué ocurrió con Gedalías?",
+    "officialAnswer": "Fue asesinado por Ismael, hijo de Netanías, junto con otros hombres que estaban con él.",
+    "citation": "Jeremías 41:1-3",
+    "bibleHint": "Jeremías 41",
+    "correctOption": "Fue asesinado por Ismael, hijo de Netanías, y otros hombres",
+    "distractors": [
+      "Fue depuesto por el rey de Babilonia y llevado al exilio",
+      "Huyó hacia Egipto tras recibir amenazas de los caldeos",
+      "Murió anciano en Mizpa tras gobernar en paz muchos años"
+    ]
+  },
+  {
+    "id": "jeremias-40",
+    "characterId": "jeremias",
+    "order": 40,
+    "question": "¿Por qué Jeremías advirtió al pueblo que no huyera a Egipto?",
+    "officialAnswer": "Porque Dios le había ordenado permanecer en Judá y había advertido que quienes huyeran a Egipto también enfrentarían el juicio.",
+    "citation": "Jeremías 42:1-22",
+    "bibleHint": "Jeremías 42",
+    "correctOption": "Porque Dios mandó quedarse en Judá o también habría juicio",
+    "distractors": [
+      "Porque el camino hacia Egipto estaba bloqueado por soldados",
+      "Porque el faraón había hecho pacto para entregarlos a Asiria",
+      "Porque los sacerdotes prohibían salir de la tierra en sábado"
+    ]
+  },
+  {
+    "id": "jeremias-41",
+    "characterId": "jeremias",
+    "order": 41,
+    "question": "¿Qué hizo el pueblo cuando Jeremías comunicó la voluntad de Dios de permanecer en Judá?",
+    "officialAnswer": "Rechazó su mensaje y llevó a Jeremías junto con otros habitantes a Egipto.",
+    "citation": "Jeremías 43:1-7",
+    "bibleHint": "Jeremías 43",
+    "correctOption": "Rechazó su mensaje y llevó a Jeremías con otros a Egipto",
+    "distractors": [
+      "Obedeció con temor y comenzó a reconstruir los muros de Mizpa",
+      "Dejó en libertad al profeta y partió solo hacia el desierto",
+      "Envió emisarios a Babilonia para negociar el retorno del rey"
+    ]
+  },
+  {
+    "id": "jeremias-42",
+    "characterId": "jeremias",
+    "order": 42,
+    "question": "¿Qué señal realizó Jeremías en Egipto respecto al futuro de Nabucodonosor?",
+    "officialAnswer": "Escondió grandes piedras en la entrada de la casa del faraón y anunció que Nabucodonosor establecería allí su trono.",
+    "citation": "Jeremías 43:8-13",
+    "bibleHint": "Jeremías 43",
+    "correctOption": "Escondió piedras en la entrada del faraón para el trono caldeo",
+    "distractors": [
+      "Escribió el nombre de Babilonia en la puerta del río Nilo",
+      "Derramó agua salada frente al templo de los dioses egipcios",
+      "Partió una vara en dos delante de los ancianos de Tafnes"
+    ]
+  },
+  {
+    "id": "jeremias-43",
+    "characterId": "jeremias",
+    "order": 43,
+    "question": "¿Qué denunció Jeremías sobre la adoración de la reina del cielo en Egipto?",
+    "officialAnswer": "Denunció que los judíos continuaban practicando la idolatría y desobedeciendo a Dios.",
+    "citation": "Jeremías 44:15-30",
+    "bibleHint": "Jeremías 44",
+    "correctOption": "Que los judíos seguían en la idolatría y desobedeciendo a Dios",
+    "distractors": [
+      "Que olvidaron ofrecer incienso en las fiestas de la cosecha",
+      "Que copiaron el altar de Jerusalén para usarlo en Tafnes",
+      "Que permitieron a los egipcios leer la ley dentro del templo"
+    ]
+  },
+  {
+    "id": "jeremias-44",
+    "characterId": "jeremias",
+    "order": 44,
+    "question": "¿Qué mensaje transmitió Jeremías sobre la restauración futura de Israel y Judá?",
+    "officialAnswer": "Anunció que Dios restauraría a su pueblo, sanaría sus heridas y establecería nuevamente su relación con él.",
+    "citation": "Jeremías 30–33",
+    "bibleHint": "Jeremías 30-33",
+    "correctOption": "Que Dios restauraría a su pueblo y sanaría sus heridas",
+    "distractors": [
+      "Que solo el reino del norte volvería a su antigua tierra",
+      "Que las naciones vecinas reconstruirían el templo de Judá",
+      "Que el pueblo viviría sin necesidad de reyes ni profetas"
+    ]
+  },
+  {
+    "id": "jeremias-45",
+    "characterId": "jeremias",
+    "order": 45,
+    "question": "¿Qué mensaje de esperanza contiene la promesa de Jeremías 33:3?",
+    "officialAnswer": "Que Dios invita a clamar a él y promete responder y revelar cosas grandes y ocultas que el pueblo no conoce.",
+    "citation": "Jeremías 33:3",
+    "bibleHint": "Libro de Jeremías, promesa de consolación",
+    "correctOption": "Clamar a Dios y él responderá revelando cosas grandes y ocultas",
+    "distractors": [
+      "Guardar silencio en el templo hasta que llegue el día de reposo",
+      "Ofrecer siete sacrificios para obtener prosperidad en el campo",
+      "Construir un nuevo altar de piedra donde cayó el antiguo reino"
+    ]
+  },
+  {
+    "id": "jeremias-46",
+    "characterId": "jeremias",
+    "order": 46,
+    "question": "¿Qué libro de lamentaciones está relacionado tradicionalmente con Jeremías?",
+    "officialAnswer": "El libro de Lamentaciones, que expresa el dolor por la destrucción de Jerusalén. La tradición judía y cristiana lo ha asociado con Jeremías.",
+    "citation": null,
+    "bibleHint": "Lamentaciones (Antiguo Testamento)",
+    "correctOption": "El libro de Lamentaciones",
+    "distractors": [
+      "El libro de Eclesiastés",
+      "El libro de los Salmos",
+      "El libro de Nahúm"
+    ]
+  },
+  {
+    "id": "jeremias-47",
+    "characterId": "jeremias",
+    "order": 47,
+    "question": "¿Cuál fue una de las principales características del ministerio de Jeremías?",
+    "officialAnswer": "Anunciar fielmente el juicio de Dios, llamar al arrepentimiento y transmitir esperanza de restauración, aun cuando enfrentó persecución y rechazo.",
+    "citation": "Jeremías 1:17-19; 29:10-14; 31:31-34",
+    "bibleHint": "Jeremías 1, 29 y 31",
+    "correctOption": "Anunciar juicio, arrepentimiento y esperanza aun ante rechazo",
+    "distractors": [
+      "Dirigir al ejército de Judá en varias victorias contra Asiria",
+      "Reconstruir las murallas de Jerusalén y reabrir el culto anual",
+      "Servir como consejero en la corte real sin sufrir oposición"
+    ]
+  }
+]

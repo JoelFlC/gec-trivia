@@ -1,0 +1,319 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+  /* Base warm clay palette */
+  --color-cream: #fff8ee;
+  --color-cream-surface: #fffdf9;
+  --color-cream-deep: #f4e9d8;
+  --color-ink: #1e293b;
+  --color-ink-soft: #475569;
+  --color-royal: #2563eb;
+  --color-royal-dark: #1e40af;
+  --color-gold: #f59e0b;
+  --color-gold-dark: #b45309;
+  --color-danger: #dc2626;
+  --color-danger-dark: #991b1b;
+  --color-success: #059669;
+  --color-success-dark: #047857;
+
+  /* Character category tokens */
+  --color-jose: #f59e0b;
+  --color-jose-dark: #b45309;
+  --color-jose-soft: #fef3c7;
+
+  --color-moises: #2563eb;
+  --color-moises-dark: #1e40af;
+  --color-moises-soft: #dbeafe;
+
+  --color-josue: #ef4444;
+  --color-josue-dark: #b91c1c;
+  --color-josue-soft: #fee2e2;
+
+  --color-elias: #f97316;
+  --color-elias-dark: #c2410c;
+  --color-elias-soft: #ffedd5;
+
+  --color-eliseo: #10b981;
+  --color-eliseo-dark: #047857;
+  --color-eliseo-soft: #d1fae5;
+
+  --color-jeremias: #8b5cf6;
+  --color-jeremias-dark: #6d28d9;
+  --color-jeremias-soft: #ede9fe;
+}
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --text-scale-factor: 1;
+}
+
+html[data-text-scale="sm"] {
+  --text-scale-factor: 0.92;
+}
+
+html[data-text-scale="md"] {
+  --text-scale-factor: 1;
+}
+
+html[data-text-scale="lg"] {
+  --text-scale-factor: 1.12;
+}
+
+html[data-text-scale="xl"] {
+  --text-scale-factor: 1.24;
+}
+
+html {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--color-cream);
+}
+
+/* Theme native browser surfaces */
+::selection {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+}
+
+:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4e9d8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Display typography */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.scalable-body {
+  font-size: calc(1rem * var(--text-scale-factor));
+  line-height: 1.55;
+}
+
+.scalable-question {
+  font-size: calc(1.2rem * var(--text-scale-factor));
+  line-height: 1.4;
+}
+
+.scalable-doc-text {
+  font-size: calc(1.02rem * var(--text-scale-factor));
+  line-height: 1.62;
+}
+
+/* Claymorphism surface tokens (lightweight 2-layer depth for 60fps mobile scroll) */
+.clay-surface {
+  background-color: var(--color-cream-surface);
+  border: 2px solid #efe4d3;
+  box-shadow:
+    0 4px 0 #e5d6c0,
+    0 8px 14px -8px rgba(30, 41, 59, 0.14);
+}
+
+.clay-surface-flat {
+  background-color: #fffbf5;
+  border: 2px solid #efe4d3;
+  box-shadow: 0 3px 0 #eae0cf;
+}
+
+.clay-interactive {
+  transition: transform 150ms var(--ease-out), opacity 150ms var(--ease-out);
+  will-change: auto;
+}
+
+.clay-interactive:active:not(:disabled) {
+  transform: translateY(2px) scale(0.97);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .clay-interactive:hover:not(:disabled) {
+    transform: translateY(-2px);
+  }
+  .clay-interactive:hover:active:not(:disabled) {
+    transform: translateY(2px) scale(0.97);
+  }
+  .clay-ghost-hover:hover:not(:disabled) {
+    background-color: rgba(244, 233, 216, 0.6);
+  }
+}
+
+.clay-btn-shadow {
+  box-shadow:
+    0 4px 0 rgba(15, 23, 42, 0.22),
+    0 8px 14px -8px rgba(15, 23, 42, 0.22);
+}
+
+.clay-btn-shadow-light {
+  box-shadow:
+    0 4px 0 #e5d6c0,
+    0 6px 10px -6px rgba(30, 41, 59, 0.12);
+}
+
+.clay-pill {
+  box-shadow: 0 2px 0 rgba(30, 41, 59, 0.08);
+}
+
+/* Mobile scroll optimization for long lists (263 questions) */
+.scroll-surface {
+  touch-action: pan-y;
+}
+
+.scroll-list-item {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 168px;
+  contain: layout style;
+}
+
+/* Smooth GPU-composited progress bar fill */
+.progress-fill-gpu {
+  transform-origin: left center;
+  transition: transform 240ms var(--ease-out);
+}
+
+/* Hide scrollbars cleanly for horizontal chip rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Flashcard 3D flip helpers */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+/* Modal & sheet entry animations (opacity + transform, no scale(0)) */
+@keyframes clayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes clayModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes claySheetIn {
+  from {
+    opacity: 0.7;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes confettiPop {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.85) rotate(0deg);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--tx, 0px), var(--ty, -140px), 0) scale(1) rotate(var(--rot, 240deg));
+  }
+}
+
+@keyframes crownGlow {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  40% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.08);
+  }
+}
+
+.animate-backdrop-in {
+  animation: clayFadeIn 180ms var(--ease-out) both;
+}
+
+.animate-modal-in {
+  animation: clayModalIn 240ms var(--ease-out) both;
+}
+
+.animate-sheet-in {
+  animation: claySheetIn 280ms var(--ease-drawer) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clay-interactive {
+    transition: opacity 140ms ease;
+  }
+  .clay-interactive:active:not(:disabled),
+  .clay-interactive:hover:not(:disabled) {
+    transform: none;
+  }
+  .animate-modal-in,
+  .animate-sheet-in {
+    animation: clayFadeIn 180ms ease both;
+  }
+  .progress-fill-gpu {
+    transition: opacity 180ms ease;
+  }
+}

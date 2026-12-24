@@ -1,0 +1,587 @@
+[
+  {
+    "id": "elias-01",
+    "characterId": "elias",
+    "order": 1,
+    "question": "¿De dónde era originario el profeta Elías?",
+    "officialAnswer": "Era de Tisbé, en Galaad.",
+    "citation": "1 Reyes 17:1",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Era de Tisbé, en Galaad.",
+    "distractors": [
+      "Era de Silo, en Efraín.",
+      "Era de Anatot, en Benjamín.",
+      "Era de Tekoa, en Judá."
+    ]
+  },
+  {
+    "id": "elias-02",
+    "characterId": "elias",
+    "order": 2,
+    "question": "¿Ante qué rey anunció Elías que no habría lluvia ni rocío?",
+    "officialAnswer": "Ante el rey Acab de Israel.",
+    "citation": "1 Reyes 17:1",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Ante el rey Acab de Israel.",
+    "distractors": [
+      "Ante el rey Asa de Judá.",
+      "Ante el rey Jeroboam de Israel.",
+      "Ante el rey Ocozías de Israel."
+    ]
+  },
+  {
+    "id": "elias-03",
+    "characterId": "elias",
+    "order": 3,
+    "question": "¿Qué anunció Elías acerca de la sequía que vendría sobre Israel?",
+    "officialAnswer": "Declaró que no habría lluvia ni rocío durante varios años, hasta que él lo anunciara.",
+    "citation": "1 Reyes 17:1",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Que no habría lluvia ni rocío durante años, hasta que él lo dijera.",
+    "distractors": [
+      "Que solo llovería tres veces al año en los montes de Samaria.",
+      "Que la sequía duraría siete años y terminaría en la Pascua.",
+      "Que las lluvias cesarían hasta que Acab derribara el altar de Baal."
+    ]
+  },
+  {
+    "id": "elias-04",
+    "characterId": "elias",
+    "order": 4,
+    "question": "¿A qué lugar envió Dios a Elías para esconderse durante la sequía?",
+    "officialAnswer": "Al arroyo de Querit, frente al Jordán.",
+    "citation": "1 Reyes 17:2-3",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Al arroyo de Querit, frente al Jordán.",
+    "distractors": [
+      "Al arroyo de Cisón, cerca del Carmelo.",
+      "A la cueva de Adulam, en tierras de Judá.",
+      "Al valle de Elá, camino hacia Belén."
+    ]
+  },
+  {
+    "id": "elias-05",
+    "characterId": "elias",
+    "order": 5,
+    "question": "¿Cómo alimentó Dios a Elías junto al arroyo de Querit?",
+    "officialAnswer": "Los cuervos le llevaban pan y carne por la mañana y por la tarde, y bebía agua del arroyo.",
+    "citation": "1 Reyes 17:4-6",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Cuervos le llevaban pan y carne mañana y tarde, y bebía del arroyo.",
+    "distractors": [
+      "Un ángel le dejaba tortas cocidas y agua fresca al amanecer.",
+      "Pastores cercanos le traían leche, pan y miel cada dos días.",
+      "Mercaderes de Galaad le compartían harina y higos secos."
+    ]
+  },
+  {
+    "id": "elias-06",
+    "characterId": "elias",
+    "order": 6,
+    "question": "¿A dónde envió Dios a Elías cuando se secó el arroyo?",
+    "officialAnswer": "A Sarepta de Sidón, donde una viuda debía alimentarlo.",
+    "citation": "1 Reyes 17:7-9",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "A Sarepta de Sidón, donde una viuda debía alimentarlo.",
+    "distractors": [
+      "A Sunem en Isacar, donde una mujer le dio hospedaje.",
+      "A Abel-mehola, donde la familia de Safat lo recibió.",
+      "A Jericó, donde los hijos de los profetas lo cuidaron."
+    ]
+  },
+  {
+    "id": "elias-07",
+    "characterId": "elias",
+    "order": 7,
+    "question": "¿Qué le pidió Elías a la viuda de Sarepta?",
+    "officialAnswer": "Le pidió un poco de agua y un bocado de pan.",
+    "citation": "1 Reyes 17:10-11",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Le pidió un poco de agua y un bocado de pan.",
+    "distractors": [
+      "Le pidió un cántaro de aceite y harina fina.",
+      "Le pidió pan con miel y una copa de vino.",
+      "Le pidió ropa de abrigo y un lugar para dormir."
+    ]
+  },
+  {
+    "id": "elias-08",
+    "characterId": "elias",
+    "order": 8,
+    "question": "¿Qué milagro realizó Dios con la harina y el aceite de la viuda?",
+    "officialAnswer": "La harina de la tinaja no escaseó ni el aceite de la vasija disminuyó durante la sequía.",
+    "citation": "1 Reyes 17:12-16",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "La harina no escaseó ni el aceite disminuyó durante la sequía.",
+    "distractors": [
+      "La harina se convirtió en pan cocido cada mañana al despertar.",
+      "El aceite curó la enfermedad de toda su familia al instante.",
+      "Su granero se llenó de trigo nuevo sin haber sembrado nada."
+    ]
+  },
+  {
+    "id": "elias-09",
+    "characterId": "elias",
+    "order": 9,
+    "question": "¿Qué sucedió con el hijo de la viuda de Sarepta?",
+    "officialAnswer": "Cayó enfermo y murió.",
+    "citation": "1 Reyes 17:17-18",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Cayó enfermo y murió.",
+    "distractors": [
+      "Perdió la vista y el habla.",
+      "Se marchó lejos de casa.",
+      "Sufrió una grave caída."
+    ]
+  },
+  {
+    "id": "elias-10",
+    "characterId": "elias",
+    "order": 10,
+    "question": "¿Cómo utilizó Dios a Elías para devolverle la vida al hijo de la viuda?",
+    "officialAnswer": "Elías oró a Dios y se tendió tres veces sobre el niño; Dios escuchó su oración y le devolvió la vida.",
+    "citation": "1 Reyes 17:19-24",
+    "bibleHint": "1 Reyes 17",
+    "correctOption": "Elías oró y se tendió tres veces sobre el niño hasta que revivió.",
+    "distractors": [
+      "Elías ungió la frente del niño con aceite de la vasija y oró.",
+      "Elías le sopló en el rostro y le pidió levantarse en voz alta.",
+      "Elías lo sumergió tres veces en agua tibia mientras invocaba a Dios."
+    ]
+  },
+  {
+    "id": "elias-11",
+    "characterId": "elias",
+    "order": 11,
+    "question": "¿Quién era Abdías y qué hizo para proteger a los profetas de Dios?",
+    "officialAnswer": "Era un funcionario de la casa de Acab que escondió a cien profetas de Jehová en dos cuevas y les proporcionó alimento y agua.",
+    "citation": "1 Reyes 18:3-4",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Un funcionario de Acab que escondió a cien profetas en cuevas y los alimentó.",
+    "distractors": [
+      "Un sacerdote del templo que trasladó a los profetas hacia el reino de Judá.",
+      "Un capitán del ejército que liberó a los profetas encarcelados en Samaria.",
+      "Un anciano de Jezreel que ocultó a los profetas en sus campos de olivos."
+    ]
+  },
+  {
+    "id": "elias-12",
+    "characterId": "elias",
+    "order": 12,
+    "question": "¿Qué mensaje recibió Elías de Dios después de la sequía?",
+    "officialAnswer": "Dios le ordenó presentarse ante Acab porque enviaría lluvia sobre la tierra.",
+    "citation": "1 Reyes 18:1",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Presentarse ante Acab porque Dios enviaría lluvia sobre la tierra.",
+    "distractors": [
+      "Viajar primero a Jerusalén para ofrecer un sacrificio en el templo.",
+      "Esperar siete días junto al Jordán antes de volver a Samaria.",
+      "Esconderse en el monte Carmelo hasta que Jezabel dejara el palacio."
+    ]
+  },
+  {
+    "id": "elias-13",
+    "characterId": "elias",
+    "order": 13,
+    "question": "¿Qué desafío propuso Elías a los profetas de Baal en el monte Carmelo?",
+    "officialAnswer": "Propuso preparar dos sacrificios y esperar que el Dios verdadero respondiera enviando fuego del cielo.",
+    "citation": "1 Reyes 18:19-24",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Preparar dos sacrificios y ver qué Dios respondía con fuego del cielo.",
+    "distractors": [
+      "Orar todo el día para ver qué Dios enviaba primero la lluvia ansiada.",
+      "Arrojar sus varas al suelo para probar cuál florecería antes del alba.",
+      "Levantar un altar de piedra para ver cuál resistiría una fuerte tormenta."
+    ]
+  },
+  {
+    "id": "elias-14",
+    "characterId": "elias",
+    "order": 14,
+    "question": "¿Cuántos profetas de Baal participaron en el desafío?",
+    "officialAnswer": "Cuatrocientos cincuenta profetas de Baal.",
+    "citation": "1 Reyes 18:22",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Cuatrocientos cincuenta profetas de Baal.",
+    "distractors": [
+      "Cuatrocientos profetas de Baal.",
+      "Doscientos cincuenta profetas de Baal.",
+      "Trescientos veinte profetas de Baal."
+    ]
+  },
+  {
+    "id": "elias-15",
+    "characterId": "elias",
+    "order": 15,
+    "question": "¿Qué hicieron los profetas de Baal para intentar recibir una respuesta de su dios?",
+    "officialAnswer": "Clamaron, danzaron alrededor del altar y se hirieron con cuchillos y lancetas, pero no recibieron respuesta.",
+    "citation": "1 Reyes 18:25-29",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Clamaron, danzaron y se hirieron con cuchillos, pero nadie respondió.",
+    "distractors": [
+      "Ayunaron todo el día, tocaron trompetas y encendieron incienso dulce.",
+      "Derramaron vino y aceite sobre la leña mientras entonaban sus cantos.",
+      "Se postraron en silencio junto al mar esperando una señal del cielo."
+    ]
+  },
+  {
+    "id": "elias-16",
+    "characterId": "elias",
+    "order": 16,
+    "question": "¿Qué hizo Elías antes de presentar su sacrificio?",
+    "officialAnswer": "Reparó el altar de Jehová que estaba arruinado y utilizó doce piedras, una por cada tribu de Israel.",
+    "citation": "1 Reyes 18:30-32",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Reparó el altar de Jehová usando doce piedras, una por cada tribu.",
+    "distractors": [
+      "Construyó un altar nuevo de madera de acacia y lo cubrió con bronce.",
+      "Colocó diez piedras en círculo para representar al reino del norte.",
+      "Levantó una tienda provisional con cortinas de lino frente al pueblo."
+    ]
+  },
+  {
+    "id": "elias-17",
+    "characterId": "elias",
+    "order": 17,
+    "question": "¿Por qué Elías derramó agua sobre el sacrificio y el altar?",
+    "officialAnswer": "Para demostrar que el fuego que descendería no sería producto de ninguna intervención humana, sino del poder de Dios.",
+    "citation": "1 Reyes 18:33-35",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Para mostrar que el fuego vendría del poder de Dios, no del hombre.",
+    "distractors": [
+      "Para purificar ceremonialmente el altar según la ley de los sacerdotes.",
+      "Para evitar que el viento del monte dispersara las cenizas del altar.",
+      "Para refrescar la leña seca y hacer que el humo se viera desde lejos."
+    ]
+  },
+  {
+    "id": "elias-18",
+    "characterId": "elias",
+    "order": 18,
+    "question": "¿Qué sucedió cuando Elías oró a Dios en el monte Carmelo?",
+    "officialAnswer": "Descendió fuego de Jehová que consumió el holocausto, la leña, las piedras, el polvo y el agua de la zanja.",
+    "citation": "1 Reyes 18:36-38",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Cayó fuego que consumió el holocausto, la leña, las piedras y el agua.",
+    "distractors": [
+      "Descendió una densa nube que cubrió el altar hasta hacerlo desaparecer.",
+      "Un fuerte viento levantó las brasas y encendió todos los altares vecinos.",
+      "Cayó un torrencial aguacero que apagó el fuego de los profetas de Baal."
+    ]
+  },
+  {
+    "id": "elias-19",
+    "characterId": "elias",
+    "order": 19,
+    "question": "¿Cómo reaccionó el pueblo cuando vio descender el fuego del cielo?",
+    "officialAnswer": "Se postró y declaró que Jehová era Dios.",
+    "citation": "1 Reyes 18:39",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Se postró y declaró que Jehová era Dios.",
+    "distractors": [
+      "Corrió hacia Samaria para avisar al rey.",
+      "Guardó silencio y se alejó del monte.",
+      "Aplaudió y entonó salmos de victoria."
+    ]
+  },
+  {
+    "id": "elias-20",
+    "characterId": "elias",
+    "order": 20,
+    "question": "¿Qué orden dio Elías respecto a los profetas de Baal?",
+    "officialAnswer": "Ordenó capturarlos y los llevó al arroyo de Cisón, donde fueron ejecutados.",
+    "citation": "1 Reyes 18:40",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Ordenó capturarlos y fueron ejecutados junto al arroyo de Cisón.",
+    "distractors": [
+      "Ordenó expulsarlos hacia las tierras vecinas de Sidón y Tiro.",
+      "Ordenó encerrarlos en Samaria hasta que Acab reconociera a Jehová.",
+      "Ordenó dejarlos en libertad tras prometer que servirían a Dios."
+    ]
+  },
+  {
+    "id": "elias-21",
+    "characterId": "elias",
+    "order": 21,
+    "question": "¿Cómo anunció Elías el fin de la sequía?",
+    "officialAnswer": "Oró en el monte Carmelo y envió a su criado a observar el mar hasta que apareció una pequeña nube, señal de que vendría lluvia.",
+    "citation": "1 Reyes 18:41-45",
+    "bibleHint": "1 Reyes 18",
+    "correctOption": "Oró en el Carmelo y su criado vio una pequeña nube sobre el mar.",
+    "distractors": [
+      "Tocó una trompeta en la cima mientras el cielo se cubría de aves.",
+      "Lanzó agua al viento desde el altar y brotó una fuente en el valle.",
+      "Ayunó tres días en la cueva hasta oír truenos desde el desierto."
+    ]
+  },
+  {
+    "id": "elias-22",
+    "characterId": "elias",
+    "order": 22,
+    "question": "¿Por qué huyó Elías al desierto después de la victoria en el Carmelo?",
+    "officialAnswer": "Porque Jezabel amenazó con quitarle la vida.",
+    "citation": "1 Reyes 19:1-4",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Porque Jezabel amenazó con quitarle la vida.",
+    "distractors": [
+      "Porque el pueblo rechazó su mensaje de paz.",
+      "Porque una plaga alcanzó el valle de Jezreel.",
+      "Porque Acab lo desterró hacia el sur de Judá."
+    ]
+  },
+  {
+    "id": "elias-23",
+    "characterId": "elias",
+    "order": 23,
+    "question": "¿Qué pidió Elías a Dios cuando estaba desanimado en el desierto?",
+    "officialAnswer": "Pidió morir porque se sentía agotado y desanimado.",
+    "citation": "1 Reyes 19:4",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Pidió morir porque se sentía agotado y desanimado.",
+    "distractors": [
+      "Pidió volver pronto a Tisbé junto a su familia.",
+      "Pidió fuego del cielo sobre el palacio de Jezabel.",
+      "Pidió encontrar de nuevo a Abdías y los profetas."
+    ]
+  },
+  {
+    "id": "elias-24",
+    "characterId": "elias",
+    "order": 24,
+    "question": "¿Cómo fortaleció Dios a Elías cuando estaba desanimado?",
+    "officialAnswer": "Envió un ángel que le proporcionó pan y agua en dos ocasiones para que recuperara sus fuerzas.",
+    "citation": "1 Reyes 19:5-8",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Envió un ángel que le dio pan y agua dos veces para recobrar fuerzas.",
+    "distractors": [
+      "Hizo brotar una fuente junto al enebro y mandó cuervos con alimento.",
+      "Le concedió siete días de sueño profundo y lluvia fresca en el campo.",
+      "Envió a su criado con leche, higos secos y un manto nuevo para el viaje."
+    ]
+  },
+  {
+    "id": "elias-25",
+    "characterId": "elias",
+    "order": 25,
+    "question": "¿A qué monte llegó Elías después de caminar cuarenta días y cuarenta noches?",
+    "officialAnswer": "Al monte Horeb, el monte de Dios.",
+    "citation": "1 Reyes 19:8",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Al monte Horeb, el monte de Dios.",
+    "distractors": [
+      "Al monte Nebo, frente a Jericó.",
+      "Al monte Tabor, en tierra de Zabulón.",
+      "Al monte Moriah, cerca de Jerusalén."
+    ]
+  },
+  {
+    "id": "elias-26",
+    "characterId": "elias",
+    "order": 26,
+    "question": "¿Cómo se manifestó Dios a Elías en el monte Horeb?",
+    "officialAnswer": "Después del viento, el terremoto y el fuego, Dios se manifestó mediante un silbo apacible y delicado.",
+    "citation": "1 Reyes 19:9-13",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Tras el viento, terremoto y fuego, mediante un silbo apacible.",
+    "distractors": [
+      "En medio de una zarza que ardía sin consumirse frente a la cueva.",
+      "Con truenos continuos y una columna de nube sobre toda la montaña.",
+      "En un sueño nocturno mientras los ángeles subían hacia el cielo."
+    ]
+  },
+  {
+    "id": "elias-27",
+    "characterId": "elias",
+    "order": 27,
+    "question": "¿Qué misión recibió Elías en el monte Horeb?",
+    "officialAnswer": "Ungir a Hazael como rey de Siria, a Jehú como rey de Israel y a Eliseo como profeta en su lugar.",
+    "citation": "1 Reyes 19:15-16",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Ungir a Hazael en Siria, a Jehú en Israel y a Eliseo como profeta.",
+    "distractors": [
+      "Regresar a Samaria, derribar los ídolos y reconstruir el santuario.",
+      "Buscar a los siete mil fieles y llevarlos seguros hacia Jerusalén.",
+      "Consagrar a Abdías como juez y anunciar una alianza con Judá."
+    ]
+  },
+  {
+    "id": "elias-28",
+    "characterId": "elias",
+    "order": 28,
+    "question": "¿A quién escogió Elías como su sucesor en el ministerio profético?",
+    "officialAnswer": "A Eliseo, hijo de Safat.",
+    "citation": "1 Reyes 19:19-21",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "A Eliseo, hijo de Safat.",
+    "distractors": [
+      "A Micaías, hijo de Imla.",
+      "A Giezi, criado de confianza.",
+      "A Jonadab, hijo de Recab."
+    ]
+  },
+  {
+    "id": "elias-29",
+    "characterId": "elias",
+    "order": 29,
+    "question": "¿Qué hizo Elías cuando encontró a Eliseo trabajando con los bueyes?",
+    "officialAnswer": "Echó su manto sobre él como señal de su llamado al ministerio profético.",
+    "citation": "1 Reyes 19:19",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Echó su manto sobre él como señal de su llamado profético.",
+    "distractors": [
+      "Le ungió la cabeza con aceite frente a sus doce yuntas.",
+      "Le entregó su vara de camino para que lo siguiera ese día.",
+      "Le impuso las manos y oró pidiendo sabiduría sobre su vida."
+    ]
+  },
+  {
+    "id": "elias-30",
+    "characterId": "elias",
+    "order": 30,
+    "question": "¿Qué hizo Elías para denunciar la injusticia del rey Acab contra Nabot?",
+    "officialAnswer": "Lo confrontó por haber tomado la viña de Nabot después de que este fuera asesinado mediante un plan organizado por Jezabel.",
+    "citation": "1 Reyes 21:17-24",
+    "bibleHint": "1 Reyes 21",
+    "correctOption": "Lo confrontó por robar la viña de Nabot tras su muerte injusta.",
+    "distractors": [
+      "Escribió una carta a los ancianos pidiendo destituir a la reina.",
+      "Devolvió la viña a los parientes de Nabot frente a los guardias.",
+      "Convocó un ayuno público en Samaria para clamar por justicia."
+    ]
+  },
+  {
+    "id": "elias-31",
+    "characterId": "elias",
+    "order": 31,
+    "question": "¿Qué juicio anunció Elías sobre Acab y Jezabel?",
+    "officialAnswer": "Anunció el juicio de Dios sobre la casa de Acab y la muerte vergonzosa de Jezabel.",
+    "citation": "1 Reyes 21:20-24",
+    "bibleHint": "1 Reyes 21",
+    "correctOption": "El juicio sobre la casa de Acab y la muerte vergonzosa de Jezabel.",
+    "distractors": [
+      "El destierro inmediato de Acab y la ruina total del reino de Siria.",
+      "Una nueva sequía de siete años y el saqueo de todas sus viñas.",
+      "La pérdida de sus armas en batalla y el encarcelamiento de Jezabel."
+    ]
+  },
+  {
+    "id": "elias-32",
+    "characterId": "elias",
+    "order": 32,
+    "question": "¿Qué hizo Elías cuando el rey Ocozías envió mensajeros para consultar a Baal-zebub?",
+    "officialAnswer": "Los confrontó y anunció que el rey moriría por haber consultado a un dios pagano en lugar de buscar a Jehová.",
+    "citation": "2 Reyes 1:2-4",
+    "bibleHint": "2 Reyes 1",
+    "correctOption": "Los confrontó y anunció que el rey moriría por buscar a un dios pagano.",
+    "distractors": [
+      "Los acompañó hasta Ecrón para desafiar allí a los profetas filisteos.",
+      "Los envió de regreso con agua del Jordán para probar la fe del rey.",
+      "Les pidió ayunar tres días y orar a Jehová antes de volver al palacio."
+    ]
+  },
+  {
+    "id": "elias-33",
+    "characterId": "elias",
+    "order": 33,
+    "question": "¿Qué sucedió con los capitanes y sus soldados enviados a buscar a Elías?",
+    "officialAnswer": "Dos grupos de cincuenta soldados y sus capitanes fueron consumidos por fuego del cielo cuando Elías pidió que Dios confirmara su autoridad profética. El tercer capitán se acercó humildemente y fue preservado.",
+    "citation": "2 Reyes 1:9-15",
+    "bibleHint": "2 Reyes 1",
+    "correctOption": "Fuego del cielo consumió a dos grupos; el tercer capitán fue humilde y se salvó.",
+    "distractors": [
+      "Los tres grupos cayeron de rodillas y escoltaron a Elías con honores al rey.",
+      "El primer grupo regresó asustado, pero los otros dos apresaron al profeta.",
+      "Una densa niebla los desvió del monte y nunca lograron hallar al profeta."
+    ]
+  },
+  {
+    "id": "elias-34",
+    "characterId": "elias",
+    "order": 34,
+    "question": "¿Qué anunció Elías al rey Ocozías?",
+    "officialAnswer": "Que no se levantaría de la cama en la que estaba acostado, sino que moriría.",
+    "citation": "2 Reyes 1:16-17",
+    "bibleHint": "2 Reyes 1",
+    "correctOption": "Que no se levantaría de su cama, sino que moriría.",
+    "distractors": [
+      "Que sanaría al séptimo día si quitaba los ídolos.",
+      "Que perdería su trono a manos del ejército sirio.",
+      "Que viviría quince años más si buscaba a Jehová."
+    ]
+  },
+  {
+    "id": "elias-35",
+    "characterId": "elias",
+    "order": 35,
+    "question": "¿Qué lugares visitó Elías antes de ser llevado al cielo?",
+    "officialAnswer": "Gilgal, Bet-el, Jericó y el río Jordán.",
+    "citation": "2 Reyes 2:1-6",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Gilgal, Bet-el, Jericó y el río Jordán.",
+    "distractors": [
+      "Silo, Hebrón, Belén y el mar Muerto.",
+      "Siquem, Samaria, Jezreel y el Carmelo.",
+      "Dan, Mizpa, Ramá y el monte Efraín."
+    ]
+  },
+  {
+    "id": "elias-36",
+    "characterId": "elias",
+    "order": 36,
+    "question": "¿Qué pidió Eliseo a Elías antes de su partida?",
+    "officialAnswer": "Una doble porción de su espíritu.",
+    "citation": "2 Reyes 2:9",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Una doble porción de su espíritu.",
+    "distractors": [
+      "Su vara de camino y sus sandalias.",
+      "Autoridad sobre todos los reyes.",
+      "Conocer el día exacto de su muerte."
+    ]
+  },
+  {
+    "id": "elias-37",
+    "characterId": "elias",
+    "order": 37,
+    "question": "¿Cómo fue llevado Elías al cielo?",
+    "officialAnswer": "Fue llevado en un torbellino, mientras aparecía un carro de fuego con caballos de fuego que separó a ambos profetas.",
+    "citation": "2 Reyes 2:11",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "En un torbellino, con un carro y caballos de fuego.",
+    "distractors": [
+      "En una nube brillante que descendió desde la cima.",
+      "Entre rayos y truenos mientras oraba en el desierto.",
+      "Sobre las alas de un ángel al cruzar el río Jordán."
+    ]
+  },
+  {
+    "id": "elias-38",
+    "characterId": "elias",
+    "order": 38,
+    "question": "¿Qué objeto dejó Elías al ser llevado al cielo?",
+    "officialAnswer": "Su manto.",
+    "citation": "2 Reyes 2:13",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Su manto.",
+    "distractors": [
+      "Su cayado.",
+      "Su cinturón.",
+      "Su vasija."
+    ]
+  },
+  {
+    "id": "elias-39",
+    "characterId": "elias",
+    "order": 39,
+    "question": "¿Qué hizo Eliseo con el manto de Elías después de su partida?",
+    "officialAnswer": "Golpeó las aguas del Jordán y estas se dividieron, permitiéndole cruzar.",
+    "citation": "2 Reyes 2:13-14",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Golpeó las aguas del Jordán y se dividieron para cruzar.",
+    "distractors": [
+      "Cubrió el altar de Jericó para encender un fuego santo.",
+      "Lo tendió sobre un enfermo de Bet-el para devolverle vida.",
+      "Lo guardó en una cueva del monte como recuerdo sagrado."
+    ]
+  }
+]

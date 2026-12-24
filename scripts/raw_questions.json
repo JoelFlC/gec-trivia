@@ -1,0 +1,2106 @@
+[
+  {
+    "id": "jose-01",
+    "characterId": "jose",
+    "order": 1,
+    "question": "¿Quiénes fueron los padres de José?",
+    "officialAnswer": "Jacob fue su padre y Raquel su madre.",
+    "citation": "Génesis 30:22-24"
+  },
+  {
+    "id": "jose-02",
+    "characterId": "jose",
+    "order": 2,
+    "question": "¿Por qué Jacob amaba especialmente a José?",
+    "officialAnswer": "Porque José era hijo de su vejez y era el hijo de Raquel, a quien Jacob amaba profundamente.",
+    "citation": "Génesis 37:3"
+  },
+  {
+    "id": "jose-03",
+    "characterId": "jose",
+    "order": 3,
+    "question": "¿Qué regalo especial recibió José de su padre?",
+    "officialAnswer": "Una túnica de diversos colores.",
+    "citation": "Génesis 37:3"
+  },
+  {
+    "id": "jose-04",
+    "characterId": "jose",
+    "order": 4,
+    "question": "¿Qué dos sueños tuvo José que provocaron la envidia de sus hermanos?",
+    "officialAnswer": "En el primero, los manojos de sus hermanos se inclinaban ante el suyo; en el segundo, el sol, la luna y once estrellas se inclinaban ante él.",
+    "citation": "Génesis 37:5-11"
+  },
+  {
+    "id": "jose-05",
+    "characterId": "jose",
+    "order": 5,
+    "question": "¿Qué misión le encargó Jacob a José respecto a sus hermanos?",
+    "officialAnswer": "Le pidió que fuera a Siquem para averiguar cómo estaban sus hermanos y los rebaños.",
+    "citation": "Génesis 37:12-14"
+  },
+  {
+    "id": "jose-06",
+    "characterId": "jose",
+    "order": 6,
+    "question": "¿Qué hicieron los hermanos de José cuando lo vieron acercarse?",
+    "officialAnswer": "Planearon matarlo, pero finalmente lo despojaron de su túnica y lo echaron en una cisterna.",
+    "citation": "Génesis 37:18-24"
+  },
+  {
+    "id": "jose-07",
+    "characterId": "jose",
+    "order": 7,
+    "question": "¿Quién propuso salvar a José de la muerte?",
+    "officialAnswer": "Rubén propuso echarlo en una cisterna sin derramar su sangre, con la intención de rescatarlo después.",
+    "citation": "Génesis 37:21-22"
+  },
+  {
+    "id": "jose-08",
+    "characterId": "jose",
+    "order": 8,
+    "question": "¿Quién propuso vender a José a los comerciantes?",
+    "officialAnswer": "Judá propuso venderlo a los ismaelitas en lugar de matarlo.",
+    "citation": "Génesis 37:26-28"
+  },
+  {
+    "id": "jose-09",
+    "characterId": "jose",
+    "order": 9,
+    "question": "¿Por cuánto dinero vendieron a José?",
+    "officialAnswer": "Por veinte piezas de plata.",
+    "citation": "Génesis 37:28"
+  },
+  {
+    "id": "jose-10",
+    "characterId": "jose",
+    "order": 10,
+    "question": "¿Cómo engañaron los hermanos a Jacob sobre el destino de José?",
+    "officialAnswer": "Mojaron su túnica en sangre de un cabrito y se la presentaron para hacerle creer que había sido devorado por una bestia.",
+    "citation": "Génesis 37:31-33"
+  },
+  {
+    "id": "jose-11",
+    "characterId": "jose",
+    "order": 11,
+    "question": "¿Quién compró a José en Egipto?",
+    "officialAnswer": "Potifar, oficial del faraón y capitán de la guardia.",
+    "citation": "Génesis 39:1"
+  },
+  {
+    "id": "jose-12",
+    "characterId": "jose",
+    "order": 12,
+    "question": "¿Cómo prosperó José en la casa de Potifar?",
+    "officialAnswer": "Dios estaba con él y todo lo que hacía prosperaba; por eso Potifar lo puso al frente de su casa y de sus bienes.",
+    "citation": "Génesis 39:2-6"
+  },
+  {
+    "id": "jose-13",
+    "characterId": "jose",
+    "order": 13,
+    "question": "¿Qué hizo José cuando la esposa de Potifar intentó seducirlo?",
+    "officialAnswer": "Rechazó sus insinuaciones y huyó para no pecar contra Dios.",
+    "citation": "Génesis 39:7-12"
+  },
+  {
+    "id": "jose-14",
+    "characterId": "jose",
+    "order": 14,
+    "question": "¿Por qué José fue encarcelado?",
+    "officialAnswer": "Porque la esposa de Potifar lo acusó falsamente de intentar abusar de ella.",
+    "citation": "Génesis 39:13-20"
+  },
+  {
+    "id": "jose-15",
+    "characterId": "jose",
+    "order": 15,
+    "question": "¿Qué responsabilidad recibió José en la cárcel?",
+    "officialAnswer": "El jefe de la cárcel le confió la administración de los presos y de las actividades del lugar.",
+    "citation": "Génesis 39:21-23"
+  },
+  {
+    "id": "jose-16",
+    "characterId": "jose",
+    "order": 16,
+    "question": "¿Qué sueños interpretó José mientras estaba en prisión?",
+    "officialAnswer": "Interpretó los sueños del copero y del panadero del faraón.",
+    "citation": "Génesis 40:5-19"
+  },
+  {
+    "id": "jose-17",
+    "characterId": "jose",
+    "order": 17,
+    "question": "¿Qué anunció José al copero después de interpretar su sueño?",
+    "officialAnswer": "Que en tres días sería restaurado a su antiguo puesto delante del faraón.",
+    "citation": "Génesis 40:9-13"
+  },
+  {
+    "id": "jose-18",
+    "characterId": "jose",
+    "order": 18,
+    "question": "¿Qué anunció José al panadero después de interpretar su sueño?",
+    "officialAnswer": "Que en tres días el faraón ordenaría su ejecución.",
+    "citation": "Génesis 40:16-19"
+  },
+  {
+    "id": "jose-19",
+    "characterId": "jose",
+    "order": 19,
+    "question": "¿Qué sucedió con el copero después de salir de la prisión?",
+    "officialAnswer": "Fue restaurado a su cargo, pero se olvidó de José durante dos años.",
+    "citation": "Génesis 40:20-23; 41:1"
+  },
+  {
+    "id": "jose-20",
+    "characterId": "jose",
+    "order": 20,
+    "question": "¿Qué sueños tuvo el faraón que ninguno de sus sabios pudo interpretar?",
+    "officialAnswer": "Soñó con siete vacas gordas y siete vacas flacas, y con siete espigas llenas y siete espigas marchitas.",
+    "citation": "Génesis 41:1-8"
+  },
+  {
+    "id": "jose-21",
+    "characterId": "jose",
+    "order": 21,
+    "question": "¿Quién recomendó al faraón llamar a José para interpretar sus sueños?",
+    "officialAnswer": "El copero del faraón.",
+    "citation": "Génesis 41:9-14"
+  },
+  {
+    "id": "jose-22",
+    "characterId": "jose",
+    "order": 22,
+    "question": "¿Qué interpretación dio José a los sueños del faraón?",
+    "officialAnswer": "Que vendrían siete años de abundancia seguidos de siete años de hambre.",
+    "citation": "Génesis 41:25-32"
+  },
+  {
+    "id": "jose-23",
+    "characterId": "jose",
+    "order": 23,
+    "question": "¿Qué solución propuso José para enfrentar los años de hambre?",
+    "officialAnswer": "Recolectar y almacenar alimentos durante los siete años de abundancia para utilizarlos durante los siete años de escasez.",
+    "citation": "Génesis 41:33-36"
+  },
+  {
+    "id": "jose-24",
+    "characterId": "jose",
+    "order": 24,
+    "question": "¿Qué cargo recibió José después de interpretar los sueños del faraón?",
+    "officialAnswer": "Fue nombrado gobernador de Egipto y encargado de administrar los alimentos del país.",
+    "citation": "Génesis 41:39-44"
+  },
+  {
+    "id": "jose-25",
+    "characterId": "jose",
+    "order": 25,
+    "question": "¿Qué nombre egipcio recibió José?",
+    "officialAnswer": "Zafnat-panea.",
+    "citation": "Génesis 41:45"
+  },
+  {
+    "id": "jose-26",
+    "characterId": "jose",
+    "order": 26,
+    "question": "¿Con quién se casó José en Egipto?",
+    "officialAnswer": "Con Asenat, hija de Potifera, sacerdote de On.",
+    "citation": "Génesis 41:45"
+  },
+  {
+    "id": "jose-27",
+    "characterId": "jose",
+    "order": 27,
+    "question": "¿Cómo se llamaron los dos hijos de José?",
+    "officialAnswer": "Manasés y Efraín.",
+    "citation": "Génesis 41:50-52"
+  },
+  {
+    "id": "jose-28",
+    "characterId": "jose",
+    "order": 28,
+    "question": "¿Cómo administró José los alimentos durante los años de abundancia y hambre?",
+    "officialAnswer": "Almacenó grandes cantidades de grano durante la abundancia y después distribuyó alimentos a los habitantes de Egipto y de otras tierras durante la hambruna.",
+    "citation": "Génesis 41:47-57"
+  },
+  {
+    "id": "jose-29",
+    "characterId": "jose",
+    "order": 29,
+    "question": "¿Por qué los hermanos de José viajaron a Egipto?",
+    "officialAnswer": "Porque había hambre en Canaán y necesitaban comprar alimentos.",
+    "citation": "Génesis 42:1-3"
+  },
+  {
+    "id": "jose-30",
+    "characterId": "jose",
+    "order": 30,
+    "question": "¿Qué hizo José cuando reconoció a sus hermanos?",
+    "officialAnswer": "Los reconoció, pero fingió no conocerlos y los trató como extranjeros.",
+    "citation": "Génesis 42:7-9"
+  },
+  {
+    "id": "jose-31",
+    "characterId": "jose",
+    "order": 31,
+    "question": "¿Qué exigió José a sus hermanos para demostrar que no eran espías?",
+    "officialAnswer": "Les exigió que llevaran a Benjamín a Egipto para comprobar la veracidad de sus palabras.",
+    "citation": "Génesis 42:15-20"
+  },
+  {
+    "id": "jose-32",
+    "characterId": "jose",
+    "order": 32,
+    "question": "¿Qué hizo José cuando vio nuevamente a Benjamín?",
+    "officialAnswer": "Se emocionó profundamente, se retiró para llorar y después compartió un banquete con sus hermanos.",
+    "citation": "Génesis 43:29-34"
+  },
+  {
+    "id": "jose-33",
+    "characterId": "jose",
+    "order": 33,
+    "question": "¿Qué hizo José para poner a prueba a sus hermanos antes de revelar su identidad?",
+    "officialAnswer": "Ordenó colocar su copa de plata en el costal de Benjamín y luego acusarlo de robo.",
+    "citation": "Génesis 44:1-17"
+  },
+  {
+    "id": "jose-34",
+    "characterId": "jose",
+    "order": 34,
+    "question": "¿Qué hizo Judá para evitar que Benjamín quedara como esclavo en Egipto?",
+    "officialAnswer": "Se ofreció a quedarse como esclavo en lugar de Benjamín.",
+    "citation": "Génesis 44:18-34"
+  },
+  {
+    "id": "jose-35",
+    "characterId": "jose",
+    "order": 35,
+    "question": "¿Cómo reveló José su verdadera identidad a sus hermanos?",
+    "officialAnswer": "Ordenó salir a todos los egipcios, lloró en voz alta y declaró: «Yo soy José».",
+    "citation": "Génesis 45:1-4"
+  },
+  {
+    "id": "jose-36",
+    "characterId": "jose",
+    "order": 36,
+    "question": "¿Qué explicación dio José sobre el propósito de Dios detrás de todo lo que había sufrido?",
+    "officialAnswer": "Declaró que Dios lo había enviado delante de ellos para preservar la vida y salvar a muchas personas durante la hambruna.",
+    "citation": "Génesis 45:5-8"
+  },
+  {
+    "id": "jose-37",
+    "characterId": "jose",
+    "order": 37,
+    "question": "¿Qué hizo José para que su padre Jacob pudiera trasladarse a Egipto?",
+    "officialAnswer": "Envió carros y provisiones para traer a Jacob y a toda su familia.",
+    "citation": "Génesis 45:9-23"
+  },
+  {
+    "id": "jose-38",
+    "characterId": "jose",
+    "order": 38,
+    "question": "¿Cómo reaccionó Jacob al saber que José estaba vivo?",
+    "officialAnswer": "Al principio no podía creerlo, pero al ver los carros enviados por José recobró el ánimo y decidió ir a Egipto.",
+    "citation": "Génesis 45:25-28"
+  },
+  {
+    "id": "jose-39",
+    "characterId": "jose",
+    "order": 39,
+    "question": "¿Cómo recibió José a su padre cuando llegó a Egipto?",
+    "officialAnswer": "Fue a Gosén, se presentó ante él, lo abrazó y lloró largamente sobre su cuello.",
+    "citation": "Génesis 46:28-30"
+  },
+  {
+    "id": "jose-40",
+    "characterId": "jose",
+    "order": 40,
+    "question": "¿Qué hizo José para alimentar a su familia durante la hambruna?",
+    "officialAnswer": "Les proporcionó alimentos y les dio posesión de tierras en la región de Gosén.",
+    "citation": "Génesis 47:11-12"
+  },
+  {
+    "id": "jose-41",
+    "characterId": "jose",
+    "order": 41,
+    "question": "¿Qué bendición pronunció Jacob sobre los hijos de José?",
+    "officialAnswer": "Bendijo a Manasés y Efraín, cruzando sus manos para dar la bendición principal a Efraín, el menor.",
+    "citation": "Génesis 48:8-20"
+  },
+  {
+    "id": "jose-42",
+    "characterId": "jose",
+    "order": 42,
+    "question": "¿Qué pidió José a sus hermanos antes de morir?",
+    "officialAnswer": "Les pidió que, cuando Dios los visitara para sacarlos de Egipto, llevaran sus huesos a la tierra prometida.",
+    "citation": "Génesis 50:24-25"
+  },
+  {
+    "id": "jose-43",
+    "characterId": "jose",
+    "order": 43,
+    "question": "¿Cómo demostró José que había perdonado a sus hermanos?",
+    "officialAnswer": "Los consoló, les aseguró que no debían temer y les prometió sustento a ellos y a sus familias.",
+    "citation": "Génesis 50:15-21"
+  },
+  {
+    "id": "moises-01",
+    "characterId": "moises",
+    "order": 1,
+    "question": "¿Quiénes fueron los padres de Moisés?",
+    "officialAnswer": "Amram y Jocabed, de la tribu de Leví.",
+    "citation": "Éxodo 6:20"
+  },
+  {
+    "id": "moises-02",
+    "characterId": "moises",
+    "order": 2,
+    "question": "¿Por qué la madre de Moisés lo escondió durante sus primeros meses de vida?",
+    "officialAnswer": "Porque el faraón había ordenado arrojar al río a todos los niños hebreos varones recién nacidos.",
+    "citation": "Éxodo 1:22; 2:1-3"
+  },
+  {
+    "id": "moises-03",
+    "characterId": "moises",
+    "order": 3,
+    "question": "¿Cómo fue salvado Moisés de morir en el río Nilo?",
+    "officialAnswer": "Su madre lo colocó en una arquilla de juncos y lo dejó entre los juncos junto a la orilla del río.",
+    "citation": "Éxodo 2:3"
+  },
+  {
+    "id": "moises-04",
+    "characterId": "moises",
+    "order": 4,
+    "question": "¿Quién encontró a Moisés en el río?",
+    "officialAnswer": "La hija del faraón, quien tuvo compasión de él y lo adoptó como hijo.",
+    "citation": "Éxodo 2:5-10"
+  },
+  {
+    "id": "moises-05",
+    "characterId": "moises",
+    "order": 5,
+    "question": "¿Quién cuidó de Moisés durante su infancia?",
+    "officialAnswer": "Su propia madre, Jocabed, fue contratada para amamantarlo.",
+    "citation": "Éxodo 2:7-9"
+  },
+  {
+    "id": "moises-06",
+    "characterId": "moises",
+    "order": 6,
+    "question": "¿Qué hizo Moisés cuando vio a un egipcio golpeando a un hebreo?",
+    "officialAnswer": "Mató al egipcio y escondió su cuerpo en la arena.",
+    "citation": "Éxodo 2:11-12"
+  },
+  {
+    "id": "moises-07",
+    "characterId": "moises",
+    "order": 7,
+    "question": "¿Por qué Moisés huyó de Egipto?",
+    "officialAnswer": "Porque el faraón se enteró de que había matado al egipcio y procuraba matarlo.",
+    "citation": "Éxodo 2:13-15"
+  },
+  {
+    "id": "moises-08",
+    "characterId": "moises",
+    "order": 8,
+    "question": "¿A qué tierra huyó Moisés?",
+    "officialAnswer": "A la tierra de Madián.",
+    "citation": "Éxodo 2:15"
+  },
+  {
+    "id": "moises-09",
+    "characterId": "moises",
+    "order": 9,
+    "question": "¿A quién conoció Moisés en Madián y con quién se casó?",
+    "officialAnswer": "Conoció a las hijas de Reuel, entre ellas Séfora, con quien posteriormente se casó.",
+    "citation": "Éxodo 2:16-22"
+  },
+  {
+    "id": "moises-10",
+    "characterId": "moises",
+    "order": 10,
+    "question": "¿Cuáles fueron los nombres de los hijos de Moisés?",
+    "officialAnswer": "Gersón y Eliezer.",
+    "citation": "Éxodo 18:3-4"
+  },
+  {
+    "id": "moises-11",
+    "characterId": "moises",
+    "order": 11,
+    "question": "¿Cómo se manifestó Dios a Moisés en el monte Horeb?",
+    "officialAnswer": "Por medio de una zarza que ardía en fuego, pero no se consumía.",
+    "citation": "Éxodo 3:1-6"
+  },
+  {
+    "id": "moises-12",
+    "characterId": "moises",
+    "order": 12,
+    "question": "¿Qué misión le encargó Dios a Moisés desde la zarza ardiente?",
+    "officialAnswer": "Sacar al pueblo de Israel de Egipto y conducirlo hacia la tierra prometida.",
+    "citation": "Éxodo 3:7-10"
+  },
+  {
+    "id": "moises-13",
+    "characterId": "moises",
+    "order": 13,
+    "question": "¿Qué nombre reveló Dios a Moisés cuando este preguntó cómo debía presentarlo ante Israel?",
+    "officialAnswer": "«YO SOY EL QUE SOY».",
+    "citation": "Éxodo 3:13-15"
+  },
+  {
+    "id": "moises-14",
+    "characterId": "moises",
+    "order": 14,
+    "question": "¿Qué señales milagrosas le dio Dios a Moisés para demostrar su autoridad?",
+    "officialAnswer": "La vara convertida en serpiente, la mano que se volvió leprosa y después fue sanada, y el agua del río convertida en sangre.",
+    "citation": "Éxodo 4:1-9"
+  },
+  {
+    "id": "moises-15",
+    "characterId": "moises",
+    "order": 15,
+    "question": "¿Quién acompañó a Moisés como portavoz ante el faraón?",
+    "officialAnswer": "Su hermano Aarón.",
+    "citation": "Éxodo 4:10-16"
+  },
+  {
+    "id": "moises-16",
+    "characterId": "moises",
+    "order": 16,
+    "question": "¿Qué hizo Moisés cuando regresó a Egipto?",
+    "officialAnswer": "Se reunió con Aarón, habló con los ancianos de Israel y les comunicó las palabras y señales que Dios le había dado.",
+    "citation": "Éxodo 4:27-31"
+  },
+  {
+    "id": "moises-17",
+    "characterId": "moises",
+    "order": 17,
+    "question": "¿Cómo reaccionó el faraón cuando Moisés le pidió que dejara salir a Israel?",
+    "officialAnswer": "Se negó y aumentó las cargas de trabajo de los israelitas.",
+    "citation": "Éxodo 5:1-9"
+  },
+  {
+    "id": "moises-18",
+    "characterId": "moises",
+    "order": 18,
+    "question": "¿Cuáles fueron las diez plagas que Dios envió sobre Egipto?",
+    "officialAnswer": "1. Agua convertida en sangre.\n2. Ranas.\n3. Piojos o mosquitos.\n4. Moscas.\n5. Peste sobre el ganado.\n6. Úlceras.\n7. Granizo.\n8. Langostas.\n9. Tinieblas.\n10. Muerte de los primogénitos.",
+    "citation": "Éxodo 7–12"
+  },
+  {
+    "id": "moises-19",
+    "characterId": "moises",
+    "order": 19,
+    "question": "¿Qué instrucciones recibió Israel para celebrar la primera Pascua?",
+    "officialAnswer": "Sacrificar un cordero sin defecto, colocar su sangre en los postes y dinteles de las puertas y comerlo con panes sin levadura y hierbas amargas.",
+    "citation": "Éxodo 12:1-14"
+  },
+  {
+    "id": "moises-20",
+    "characterId": "moises",
+    "order": 20,
+    "question": "¿Qué provocó finalmente que el faraón permitiera salir a Israel?",
+    "officialAnswer": "La muerte de los primogénitos de Egipto durante la décima plaga.",
+    "citation": "Éxodo 12:29-32"
+  },
+  {
+    "id": "moises-21",
+    "characterId": "moises",
+    "order": 21,
+    "question": "¿Cómo guio Dios a los israelitas durante el día y durante la noche?",
+    "officialAnswer": "Mediante una columna de nube durante el día y una columna de fuego durante la noche.",
+    "citation": "Éxodo 13:21-22"
+  },
+  {
+    "id": "moises-22",
+    "characterId": "moises",
+    "order": 22,
+    "question": "¿Qué hizo Moisés cuando los israelitas quedaron atrapados frente al mar Rojo?",
+    "officialAnswer": "Animó al pueblo a confiar en Dios y extendió su mano sobre el mar conforme a la orden divina.",
+    "citation": "Éxodo 14:13-16"
+  },
+  {
+    "id": "moises-23",
+    "characterId": "moises",
+    "order": 23,
+    "question": "¿Cómo abrió Dios el mar Rojo por medio de Moisés?",
+    "officialAnswer": "Moisés extendió su mano sobre el mar y Dios hizo retroceder las aguas mediante un fuerte viento oriental, dejando un camino seco.",
+    "citation": "Éxodo 14:21-22"
+  },
+  {
+    "id": "moises-24",
+    "characterId": "moises",
+    "order": 24,
+    "question": "¿Qué sucedió con el ejército egipcio cuando intentó perseguir a Israel?",
+    "officialAnswer": "Las aguas regresaron y cubrieron los carros y soldados egipcios.",
+    "citation": "Éxodo 14:23-28"
+  },
+  {
+    "id": "moises-25",
+    "characterId": "moises",
+    "order": 25,
+    "question": "¿Qué cántico entonaron Moisés y los israelitas después de cruzar el mar Rojo?",
+    "officialAnswer": "Un cántico de alabanza que exaltaba a Dios por su victoria y liberación.",
+    "citation": "Éxodo 15:1-21"
+  },
+  {
+    "id": "moises-26",
+    "characterId": "moises",
+    "order": 26,
+    "question": "¿Cómo solucionó Moisés el problema de las aguas amargas de Mara?",
+    "officialAnswer": "Por indicación de Dios, arrojó un árbol al agua y esta se volvió dulce.",
+    "citation": "Éxodo 15:22-25"
+  },
+  {
+    "id": "moises-27",
+    "characterId": "moises",
+    "order": 27,
+    "question": "¿Qué alimento proporcionó Dios a Israel durante su travesía por el desierto?",
+    "officialAnswer": "Maná por la mañana y codornices para alimentarse.",
+    "citation": "Éxodo 16:4-15"
+  },
+  {
+    "id": "moises-28",
+    "characterId": "moises",
+    "order": 28,
+    "question": "¿Cómo hizo Moisés para que brotara agua de la roca en Refidim?",
+    "officialAnswer": "Golpeó la roca con su vara por mandato de Dios y salió agua para el pueblo.",
+    "citation": "Éxodo 17:1-7"
+  },
+  {
+    "id": "moises-29",
+    "characterId": "moises",
+    "order": 29,
+    "question": "¿Cómo ayudaron Aarón y Hur a Moisés durante la batalla contra Amalec?",
+    "officialAnswer": "Sostuvieron sus manos cuando se cansaba, permitiendo que permanecieran levantadas hasta la victoria de Israel.",
+    "citation": "Éxodo 17:8-13"
+  },
+  {
+    "id": "moises-30",
+    "characterId": "moises",
+    "order": 30,
+    "question": "¿Qué consejo recibió Moisés de su suegro Jetro para mejorar la administración del pueblo?",
+    "officialAnswer": "Designar hombres capaces y temerosos de Dios como jueces para atender los asuntos menores, reservando los casos difíciles para él.",
+    "citation": "Éxodo 18:13-24"
+  },
+  {
+    "id": "moises-31",
+    "characterId": "moises",
+    "order": 31,
+    "question": "¿Qué recibió Moisés de Dios en el monte Sinaí?",
+    "officialAnswer": "Las tablas del testimonio con los Diez Mandamientos y las instrucciones de la Ley.",
+    "citation": "Éxodo 19–20; 31:18"
+  },
+  {
+    "id": "moises-32",
+    "characterId": "moises",
+    "order": 32,
+    "question": "¿Qué sucedió mientras Moisés permanecía en el monte Sinaí?",
+    "officialAnswer": "El pueblo fabricó un becerro de oro y comenzó a adorarlo.",
+    "citation": "Éxodo 32:1-6"
+  },
+  {
+    "id": "moises-33",
+    "characterId": "moises",
+    "order": 33,
+    "question": "¿Cómo reaccionó Moisés cuando encontró al pueblo adorando el becerro de oro?",
+    "officialAnswer": "Arrojó las tablas de la Ley y las quebró, destruyó el becerro y reprendió al pueblo.",
+    "citation": "Éxodo 32:15-20"
+  },
+  {
+    "id": "moises-34",
+    "characterId": "moises",
+    "order": 34,
+    "question": "¿Cómo intercedió Moisés ante Dios por el pecado de Israel?",
+    "officialAnswer": "Rogó a Dios que perdonara al pueblo y recordó las promesas hechas a Abraham, Isaac e Israel.",
+    "citation": "Éxodo 32:11-14, 30-32"
+  },
+  {
+    "id": "moises-35",
+    "characterId": "moises",
+    "order": 35,
+    "question": "¿Qué pidió Moisés a Dios respecto a su presencia?",
+    "officialAnswer": "Pidió que la presencia de Dios acompañara al pueblo y que le mostrara su gloria.",
+    "citation": "Éxodo 33:12-23"
+  },
+  {
+    "id": "moises-36",
+    "characterId": "moises",
+    "order": 36,
+    "question": "¿Qué ocurrió cuando Moisés descendió del monte con las nuevas tablas de la Ley?",
+    "officialAnswer": "Su rostro resplandecía porque había hablado con Dios.",
+    "citation": "Éxodo 34:29-35"
+  },
+  {
+    "id": "moises-37",
+    "characterId": "moises",
+    "order": 37,
+    "question": "¿Qué construcción ordenó Dios a Moisés realizar para que su presencia habitara en medio de Israel?",
+    "officialAnswer": "El tabernáculo de reunión, con todos sus utensilios y elementos sagrados.",
+    "citation": "Éxodo 25–31; 35–40"
+  },
+  {
+    "id": "moises-38",
+    "characterId": "moises",
+    "order": 38,
+    "question": "¿Qué sucedió cuando se terminó de construir el tabernáculo?",
+    "officialAnswer": "La nube cubrió el tabernáculo y la gloria de Jehová lo llenó.",
+    "citation": "Éxodo 40:33-38"
+  },
+  {
+    "id": "moises-39",
+    "characterId": "moises",
+    "order": 39,
+    "question": "¿Qué sucedió cuando María y Aarón criticaron a Moisés?",
+    "officialAnswer": "Dios defendió a Moisés, reprendió a María y ella quedó leprosa temporalmente.",
+    "citation": "Números 12:1-15"
+  },
+  {
+    "id": "moises-40",
+    "characterId": "moises",
+    "order": 40,
+    "question": "¿A cuántos espías envió Moisés para explorar Canaán?",
+    "officialAnswer": "Envió doce espías, uno por cada tribu de Israel.",
+    "citation": "Números 13:1-16"
+  },
+  {
+    "id": "moises-41",
+    "characterId": "moises",
+    "order": 41,
+    "question": "¿Qué hicieron Josué y Caleb cuando diez espías desanimaron al pueblo?",
+    "officialAnswer": "Animaron a Israel a confiar en Dios y a conquistar la tierra prometida.",
+    "citation": "Números 14:6-9"
+  },
+  {
+    "id": "moises-42",
+    "characterId": "moises",
+    "order": 42,
+    "question": "¿Qué castigo recibió la generación que se rebeló y se negó a entrar en Canaán?",
+    "officialAnswer": "Dios decretó que morirían en el desierto y que sus hijos entrarían en la tierra prometida.",
+    "citation": "Números 14:26-35"
+  },
+  {
+    "id": "moises-43",
+    "characterId": "moises",
+    "order": 43,
+    "question": "¿Qué sucedió cuando Coré, Datán y Abiram se rebelaron contra Moisés y Aarón?",
+    "officialAnswer": "La tierra se abrió y los tragó junto con sus familias, y fuego de Dios consumió a los hombres que ofrecían incienso indebidamente.",
+    "citation": "Números 16:1-35"
+  },
+  {
+    "id": "moises-44",
+    "characterId": "moises",
+    "order": 44,
+    "question": "¿Cómo hizo Dios para confirmar que Aarón había sido escogido para el sacerdocio?",
+    "officialAnswer": "La vara de Aarón floreció, produjo renuevos, flores y almendras.",
+    "citation": "Números 17:1-11"
+  },
+  {
+    "id": "moises-45",
+    "characterId": "moises",
+    "order": 45,
+    "question": "¿Por qué Dios impidió que Moisés entrara en la tierra prometida?",
+    "officialAnswer": "Porque en Meriba golpeó la roca en lugar de hablarle como Dios había ordenado y no santificó a Dios delante del pueblo.",
+    "citation": "Números 20:7-12"
+  },
+  {
+    "id": "moises-46",
+    "characterId": "moises",
+    "order": 46,
+    "question": "¿Qué hizo Moisés cuando Dios le anunció que no entraría en Canaán?",
+    "officialAnswer": "Pidió a Dios que designara un nuevo líder para que Israel no quedara como ovejas sin pastor.",
+    "citation": "Números 27:12-17"
+  },
+  {
+    "id": "moises-47",
+    "characterId": "moises",
+    "order": 47,
+    "question": "¿Quién fue designado como sucesor de Moisés?",
+    "officialAnswer": "Josué, hijo de Nun, a quien Moisés impuso las manos delante de Eleazar y de toda la congregación.",
+    "citation": "Números 27:18-23"
+  },
+  {
+    "id": "moises-48",
+    "characterId": "moises",
+    "order": 48,
+    "question": "¿Qué instrucciones dio Moisés al pueblo antes de entrar en la tierra prometida?",
+    "officialAnswer": "Les recordó la Ley, las bendiciones de la obediencia, las consecuencias de la desobediencia y la necesidad de amar y servir a Dios.",
+    "citation": "Deuteronomio 5–30"
+  },
+  {
+    "id": "moises-49",
+    "characterId": "moises",
+    "order": 49,
+    "question": "¿Qué cántico enseñó Moisés a los israelitas antes de morir?",
+    "officialAnswer": "El cántico registrado en Deuteronomio 32, que recuerda la fidelidad de Dios y la infidelidad del pueblo.",
+    "citation": "Deuteronomio 31:19-22; 32"
+  },
+  {
+    "id": "moises-50",
+    "characterId": "moises",
+    "order": 50,
+    "question": "¿Qué bendición pronunció Moisés sobre las tribus de Israel antes de morir?",
+    "officialAnswer": "Pronunció bendiciones particulares sobre las tribus de Israel.",
+    "citation": "Deuteronomio 33"
+  },
+  {
+    "id": "moises-51",
+    "characterId": "moises",
+    "order": 51,
+    "question": "¿Dónde murió Moisés y qué se sabe de su sepultura?",
+    "officialAnswer": "Murió en la tierra de Moab, en el monte Nebo, y Dios lo sepultó en un valle de Moab, aunque nadie conoce el lugar exacto de su sepultura.",
+    "citation": "Deuteronomio 34:1-6"
+  },
+  {
+    "id": "moises-52",
+    "characterId": "moises",
+    "order": 52,
+    "question": "¿Qué edad tenía Moisés cuando murió?",
+    "officialAnswer": "Tenía 120 años; sus ojos nunca se oscurecieron ni perdió su vigor.",
+    "citation": "Deuteronomio 34:7"
+  },
+  {
+    "id": "moises-53",
+    "characterId": "moises",
+    "order": 53,
+    "question": "¿Cómo describe la Biblia la relación de Moisés con Dios?",
+    "officialAnswer": "Como una relación singular: Dios hablaba con Moisés cara a cara, como habla cualquiera con su compañero.",
+    "citation": "Éxodo 33:11; Deuteronomio 34:10"
+  },
+  {
+    "id": "josue-01",
+    "characterId": "josue",
+    "order": 1,
+    "question": "¿Quién fue Josué antes de convertirse en el sucesor de Moisés?",
+    "officialAnswer": "Fue servidor de Moisés y uno de los líderes de Israel.",
+    "citation": "Éxodo 24:13; Josué 1:1"
+  },
+  {
+    "id": "josue-02",
+    "characterId": "josue",
+    "order": 2,
+    "question": "¿De qué tribu era Josué?",
+    "officialAnswer": "De la tribu de Efraín.",
+    "citation": "Números 13:8"
+  },
+  {
+    "id": "josue-03",
+    "characterId": "josue",
+    "order": 3,
+    "question": "¿Qué nombre tenía Josué antes de que Moisés se lo cambiara?",
+    "officialAnswer": "Oseas.",
+    "citation": "Números 13:16"
+  },
+  {
+    "id": "josue-04",
+    "characterId": "josue",
+    "order": 4,
+    "question": "¿Qué responsabilidad tuvo Josué durante la batalla contra Amalec?",
+    "officialAnswer": "Dirigió a los israelitas en la batalla mientras Moisés permanecía con las manos levantadas.",
+    "citation": "Éxodo 17:9-13"
+  },
+  {
+    "id": "josue-05",
+    "characterId": "josue",
+    "order": 5,
+    "question": "¿Cómo demostró Josué su fidelidad cuando regresó de reconocer Canaán?",
+    "officialAnswer": "Junto con Caleb, animó al pueblo a no rebelarse y a confiar en que Dios les daría la tierra.",
+    "citation": "Números 14:6-9"
+  },
+  {
+    "id": "josue-06",
+    "characterId": "josue",
+    "order": 6,
+    "question": "¿Quiénes fueron los únicos dos espías que confiaron en que Dios entregaría Canaán a Israel?",
+    "officialAnswer": "Josué y Caleb.",
+    "citation": "Números 14:6-9"
+  },
+  {
+    "id": "josue-07",
+    "characterId": "josue",
+    "order": 7,
+    "question": "¿Qué promesa recibió Josué de Dios después de la muerte de Moisés?",
+    "officialAnswer": "Dios le prometió estar con él, darle la tierra prometida y fortalecerlo para cumplir su misión.",
+    "citation": "Josué 1:1-9"
+  },
+  {
+    "id": "josue-08",
+    "characterId": "josue",
+    "order": 8,
+    "question": "¿Qué instrucciones dio Josué a los oficiales antes de cruzar el Jordán?",
+    "officialAnswer": "Que prepararan provisiones porque dentro de tres días cruzarían el río para tomar posesión de la tierra prometida.",
+    "citation": "Josué 1:10-11"
+  },
+  {
+    "id": "josue-09",
+    "characterId": "josue",
+    "order": 9,
+    "question": "¿A cuántos espías envió Josué para explorar Jericó?",
+    "officialAnswer": "Envió a dos espías.",
+    "citation": "Josué 2:1"
+  },
+  {
+    "id": "josue-10",
+    "characterId": "josue",
+    "order": 10,
+    "question": "¿Quién escondió a los espías israelitas en Jericó?",
+    "officialAnswer": "Rahab, quien los ocultó en su casa bajo unos manojos de lino.",
+    "citation": "Josué 2:1-6"
+  },
+  {
+    "id": "josue-11",
+    "characterId": "josue",
+    "order": 11,
+    "question": "¿Qué acuerdo hicieron los espías con Rahab?",
+    "officialAnswer": "Le prometieron protegerla a ella y a su familia durante la conquista, siempre que mantuviera el secreto y colocara un cordón de grana en su ventana.",
+    "citation": "Josué 2:12-21"
+  },
+  {
+    "id": "josue-12",
+    "characterId": "josue",
+    "order": 12,
+    "question": "¿Cómo cruzó Israel el río Jordán para entrar en Canaán?",
+    "officialAnswer": "Los sacerdotes que llevaban el arca entraron en el río y las aguas se detuvieron, permitiendo que el pueblo cruzara por tierra seca.",
+    "citation": "Josué 3:14-17"
+  },
+  {
+    "id": "josue-13",
+    "characterId": "josue",
+    "order": 13,
+    "question": "¿Qué ordenó Josué recoger del río Jordán como memorial del milagro?",
+    "officialAnswer": "Doce piedras, una por cada tribu de Israel.",
+    "citation": "Josué 4:1-9"
+  },
+  {
+    "id": "josue-14",
+    "characterId": "josue",
+    "order": 14,
+    "question": "¿Dónde levantaron las doce piedras como recordatorio del cruce del Jordán?",
+    "officialAnswer": "En Gilgal.",
+    "citation": "Josué 4:19-24"
+  },
+  {
+    "id": "josue-15",
+    "characterId": "josue",
+    "order": 15,
+    "question": "¿Qué ceremonia realizó Josué en Gilgal después de cruzar el Jordán?",
+    "officialAnswer": "Mandó circuncidar a los varones israelitas que habían nacido durante la travesía por el desierto.",
+    "citation": "Josué 5:2-9"
+  },
+  {
+    "id": "josue-16",
+    "characterId": "josue",
+    "order": 16,
+    "question": "¿Qué celebración realizaron los israelitas en Gilgal?",
+    "officialAnswer": "Celebraron la Pascua.",
+    "citation": "Josué 5:10-12"
+  },
+  {
+    "id": "josue-17",
+    "characterId": "josue",
+    "order": 17,
+    "question": "¿Quién se le apareció a Josué antes de la conquista de Jericó?",
+    "officialAnswer": "El Príncipe del ejército de Jehová, ante quien Josué se postró y adoró.",
+    "citation": "Josué 5:13-15"
+  },
+  {
+    "id": "josue-18",
+    "characterId": "josue",
+    "order": 18,
+    "question": "¿Qué instrucciones recibió Josué para conquistar Jericó?",
+    "officialAnswer": "Rodear la ciudad durante seis días y dar siete vueltas el séptimo día, mientras los sacerdotes tocaban las trompetas.",
+    "citation": "Josué 6:1-5"
+  },
+  {
+    "id": "josue-19",
+    "characterId": "josue",
+    "order": 19,
+    "question": "¿Cómo cayeron los muros de Jericó?",
+    "officialAnswer": "Después de la séptima vuelta del séptimo día, el pueblo gritó y los muros cayeron.",
+    "citation": "Josué 6:15-20"
+  },
+  {
+    "id": "josue-20",
+    "characterId": "josue",
+    "order": 20,
+    "question": "¿Qué hizo Josué para proteger a Rahab y a su familia?",
+    "officialAnswer": "Ordenó que fueran sacados de la ciudad y preservados con vida.",
+    "citation": "Josué 6:22-25"
+  },
+  {
+    "id": "josue-21",
+    "characterId": "josue",
+    "order": 21,
+    "question": "¿Qué pecado cometió Acán y qué consecuencias produjo para Israel?",
+    "officialAnswer": "Tomó objetos prohibidos de Jericó y los escondió; esto provocó la derrota de Israel ante Hai.",
+    "citation": "Josué 7:1-5, 20-26"
+  },
+  {
+    "id": "josue-22",
+    "characterId": "josue",
+    "order": 22,
+    "question": "¿Por qué fueron derrotados los israelitas en la primera batalla contra Hai?",
+    "officialAnswer": "Porque había pecado en el campamento debido a la desobediencia de Acán.",
+    "citation": "Josué 7:10-12"
+  },
+  {
+    "id": "josue-23",
+    "characterId": "josue",
+    "order": 23,
+    "question": "¿Cómo descubrió Josué el pecado de Acán?",
+    "officialAnswer": "Mediante el procedimiento que Dios le indicó, identificando a la tribu, familia y persona responsable.",
+    "citation": "Josué 7:14-21"
+  },
+  {
+    "id": "josue-24",
+    "characterId": "josue",
+    "order": 24,
+    "question": "¿Cómo conquistó Israel la ciudad de Hai en el segundo enfrentamiento?",
+    "officialAnswer": "Josué preparó una emboscada y utilizó una estrategia militar indicada por Dios.",
+    "citation": "Josué 8:1-29"
+  },
+  {
+    "id": "josue-25",
+    "characterId": "josue",
+    "order": 25,
+    "question": "¿Qué hizo Josué después de conquistar Hai?",
+    "officialAnswer": "Construyó un altar en el monte Ebal, ofreció sacrificios y leyó la Ley delante del pueblo.",
+    "citation": "Josué 8:30-35"
+  },
+  {
+    "id": "josue-26",
+    "characterId": "josue",
+    "order": 26,
+    "question": "¿Cómo engañaron los gabaonitas a Josué?",
+    "officialAnswer": "Se hicieron pasar por viajeros de una tierra lejana, llevando pan seco, ropa vieja y calzado desgastado para conseguir un pacto.",
+    "citation": "Josué 9:3-15"
+  },
+  {
+    "id": "josue-27",
+    "characterId": "josue",
+    "order": 27,
+    "question": "¿Qué ocurrió cuando los reyes amorreos atacaron Gabaón?",
+    "officialAnswer": "Josué acudió en ayuda de los gabaonitas y Dios entregó a sus enemigos en sus manos.",
+    "citation": "Josué 10:1-11"
+  },
+  {
+    "id": "josue-28",
+    "characterId": "josue",
+    "order": 28,
+    "question": "¿Qué milagro ocurrió cuando Josué pidió que el sol y la luna se detuvieran?",
+    "officialAnswer": "El sol se detuvo y la luna se paró hasta que Israel terminó de vencer a sus enemigos.",
+    "citation": "Josué 10:12-14"
+  },
+  {
+    "id": "josue-29",
+    "characterId": "josue",
+    "order": 29,
+    "question": "¿Qué hizo Josué con los cinco reyes amorreos que se escondieron en una cueva?",
+    "officialAnswer": "Ordenó cerrar la cueva, capturó a los reyes y posteriormente los ejecutó.",
+    "citation": "Josué 10:16-27"
+  },
+  {
+    "id": "josue-30",
+    "characterId": "josue",
+    "order": 30,
+    "question": "¿Qué regiones conquistó Josué durante sus campañas militares?",
+    "officialAnswer": "Conquistó territorios del sur y del norte de Canaán, incluyendo numerosas ciudades y reinos.",
+    "citation": "Josué 10–12"
+  },
+  {
+    "id": "josue-31",
+    "characterId": "josue",
+    "order": 31,
+    "question": "¿Cómo distribuyó Josué la tierra prometida?",
+    "officialAnswer": "Repartió el territorio entre las tribus de Israel conforme a las instrucciones recibidas.",
+    "citation": "Josué 13–21"
+  },
+  {
+    "id": "josue-32",
+    "characterId": "josue",
+    "order": 32,
+    "question": "¿Qué territorio recibió Caleb como herencia?",
+    "officialAnswer": "Recibió Hebrón y sus alrededores porque había seguido fielmente a Jehová.",
+    "citation": "Josué 14:6-15"
+  },
+  {
+    "id": "josue-33",
+    "characterId": "josue",
+    "order": 33,
+    "question": "¿Qué ciudades de refugio fueron establecidas durante el liderazgo de Josué?",
+    "officialAnswer": "Cedes, Siquem, Quiriat-arba (Hebrón), Beser, Ramot y Golán.",
+    "citation": "Josué 20:1-9"
+  },
+  {
+    "id": "josue-34",
+    "characterId": "josue",
+    "order": 34,
+    "question": "¿Qué instrucciones dio Josué a las tribus de Rubén, Gad y la media tribu de Manasés antes de regresar a sus territorios?",
+    "officialAnswer": "Les pidió que permanecieran fieles a Dios, obedecieran sus mandamientos y amaran a Jehová.",
+    "citation": "Josué 22:1-8"
+  },
+  {
+    "id": "josue-35",
+    "characterId": "josue",
+    "order": 35,
+    "question": "¿Qué conflicto surgió cuando estas tribus construyeron un altar junto al Jordán?",
+    "officialAnswer": "Las demás tribus pensaron que estaban estableciendo otro lugar de sacrificios, pero los constructores explicaron que era un testimonio de unidad entre las tribus.",
+    "citation": "Josué 22:10-34"
+  },
+  {
+    "id": "josue-36",
+    "characterId": "josue",
+    "order": 36,
+    "question": "¿Qué exhortación dirigió Josué al pueblo antes de morir?",
+    "officialAnswer": "Les pidió permanecer fieles a Dios, guardar sus mandamientos y no mezclarse con las naciones paganas.",
+    "citation": "Josué 23"
+  },
+  {
+    "id": "josue-37",
+    "characterId": "josue",
+    "order": 37,
+    "question": "¿Qué declaración de compromiso hizo Josué respecto a su familia?",
+    "officialAnswer": "«Yo y mi casa serviremos a Jehová».",
+    "citation": "Josué 24:15"
+  },
+  {
+    "id": "josue-38",
+    "characterId": "josue",
+    "order": 38,
+    "question": "¿Qué pacto renovó Josué con el pueblo en Siquem?",
+    "officialAnswer": "El compromiso de servir exclusivamente a Jehová y abandonar los dioses ajenos.",
+    "citation": "Josué 24:14-25"
+  },
+  {
+    "id": "josue-39",
+    "characterId": "josue",
+    "order": 39,
+    "question": "¿Qué hizo Josué con una gran piedra después de renovar el pacto?",
+    "officialAnswer": "La levantó como testimonio del compromiso del pueblo con Dios.",
+    "citation": "Josué 24:26-27"
+  },
+  {
+    "id": "josue-40",
+    "characterId": "josue",
+    "order": 40,
+    "question": "¿A qué edad murió Josué?",
+    "officialAnswer": "A los 110 años.",
+    "citation": "Josué 24:29"
+  },
+  {
+    "id": "josue-41",
+    "characterId": "josue",
+    "order": 41,
+    "question": "¿Dónde fue sepultado Josué?",
+    "officialAnswer": "En Timnat-sera, en la región montañosa de Efraín.",
+    "citation": "Josué 24:30"
+  },
+  {
+    "id": "josue-42",
+    "characterId": "josue",
+    "order": 42,
+    "question": "¿Qué sucedió con Israel después de la muerte de Josué?",
+    "officialAnswer": "El pueblo sirvió a Jehová durante los días de Josué y de los ancianos que sobrevivieron a él y conocían las obras de Dios.",
+    "citation": "Josué 24:31"
+  },
+  {
+    "id": "elias-01",
+    "characterId": "elias",
+    "order": 1,
+    "question": "¿De dónde era originario el profeta Elías?",
+    "officialAnswer": "Era de Tisbé, en Galaad.",
+    "citation": "1 Reyes 17:1"
+  },
+  {
+    "id": "elias-02",
+    "characterId": "elias",
+    "order": 2,
+    "question": "¿Ante qué rey anunció Elías que no habría lluvia ni rocío?",
+    "officialAnswer": "Ante el rey Acab de Israel.",
+    "citation": "1 Reyes 17:1"
+  },
+  {
+    "id": "elias-03",
+    "characterId": "elias",
+    "order": 3,
+    "question": "¿Qué anunció Elías acerca de la sequía que vendría sobre Israel?",
+    "officialAnswer": "Declaró que no habría lluvia ni rocío durante varios años, hasta que él lo anunciara.",
+    "citation": "1 Reyes 17:1"
+  },
+  {
+    "id": "elias-04",
+    "characterId": "elias",
+    "order": 4,
+    "question": "¿A qué lugar envió Dios a Elías para esconderse durante la sequía?",
+    "officialAnswer": "Al arroyo de Querit, frente al Jordán.",
+    "citation": "1 Reyes 17:2-3"
+  },
+  {
+    "id": "elias-05",
+    "characterId": "elias",
+    "order": 5,
+    "question": "¿Cómo alimentó Dios a Elías junto al arroyo de Querit?",
+    "officialAnswer": "Los cuervos le llevaban pan y carne por la mañana y por la tarde, y bebía agua del arroyo.",
+    "citation": "1 Reyes 17:4-6"
+  },
+  {
+    "id": "elias-06",
+    "characterId": "elias",
+    "order": 6,
+    "question": "¿A dónde envió Dios a Elías cuando se secó el arroyo?",
+    "officialAnswer": "A Sarepta de Sidón, donde una viuda debía alimentarlo.",
+    "citation": "1 Reyes 17:7-9"
+  },
+  {
+    "id": "elias-07",
+    "characterId": "elias",
+    "order": 7,
+    "question": "¿Qué le pidió Elías a la viuda de Sarepta?",
+    "officialAnswer": "Le pidió un poco de agua y un bocado de pan.",
+    "citation": "1 Reyes 17:10-11"
+  },
+  {
+    "id": "elias-08",
+    "characterId": "elias",
+    "order": 8,
+    "question": "¿Qué milagro realizó Dios con la harina y el aceite de la viuda?",
+    "officialAnswer": "La harina de la tinaja no escaseó ni el aceite de la vasija disminuyó durante la sequía.",
+    "citation": "1 Reyes 17:12-16"
+  },
+  {
+    "id": "elias-09",
+    "characterId": "elias",
+    "order": 9,
+    "question": "¿Qué sucedió con el hijo de la viuda de Sarepta?",
+    "officialAnswer": "Cayó enfermo y murió.",
+    "citation": "1 Reyes 17:17-18"
+  },
+  {
+    "id": "elias-10",
+    "characterId": "elias",
+    "order": 10,
+    "question": "¿Cómo utilizó Dios a Elías para devolverle la vida al hijo de la viuda?",
+    "officialAnswer": "Elías oró a Dios y se tendió tres veces sobre el niño; Dios escuchó su oración y le devolvió la vida.",
+    "citation": "1 Reyes 17:19-24"
+  },
+  {
+    "id": "elias-11",
+    "characterId": "elias",
+    "order": 11,
+    "question": "¿Quién era Abdías y qué hizo para proteger a los profetas de Dios?",
+    "officialAnswer": "Era un funcionario de la casa de Acab que escondió a cien profetas de Jehová en dos cuevas y les proporcionó alimento y agua.",
+    "citation": "1 Reyes 18:3-4"
+  },
+  {
+    "id": "elias-12",
+    "characterId": "elias",
+    "order": 12,
+    "question": "¿Qué mensaje recibió Elías de Dios después de la sequía?",
+    "officialAnswer": "Dios le ordenó presentarse ante Acab porque enviaría lluvia sobre la tierra.",
+    "citation": "1 Reyes 18:1"
+  },
+  {
+    "id": "elias-13",
+    "characterId": "elias",
+    "order": 13,
+    "question": "¿Qué desafío propuso Elías a los profetas de Baal en el monte Carmelo?",
+    "officialAnswer": "Propuso preparar dos sacrificios y esperar que el Dios verdadero respondiera enviando fuego del cielo.",
+    "citation": "1 Reyes 18:19-24"
+  },
+  {
+    "id": "elias-14",
+    "characterId": "elias",
+    "order": 14,
+    "question": "¿Cuántos profetas de Baal participaron en el desafío?",
+    "officialAnswer": "Cuatrocientos cincuenta profetas de Baal.",
+    "citation": "1 Reyes 18:22"
+  },
+  {
+    "id": "elias-15",
+    "characterId": "elias",
+    "order": 15,
+    "question": "¿Qué hicieron los profetas de Baal para intentar recibir una respuesta de su dios?",
+    "officialAnswer": "Clamaron, danzaron alrededor del altar y se hirieron con cuchillos y lancetas, pero no recibieron respuesta.",
+    "citation": "1 Reyes 18:25-29"
+  },
+  {
+    "id": "elias-16",
+    "characterId": "elias",
+    "order": 16,
+    "question": "¿Qué hizo Elías antes de presentar su sacrificio?",
+    "officialAnswer": "Reparó el altar de Jehová que estaba arruinado y utilizó doce piedras, una por cada tribu de Israel.",
+    "citation": "1 Reyes 18:30-32"
+  },
+  {
+    "id": "elias-17",
+    "characterId": "elias",
+    "order": 17,
+    "question": "¿Por qué Elías derramó agua sobre el sacrificio y el altar?",
+    "officialAnswer": "Para demostrar que el fuego que descendería no sería producto de ninguna intervención humana, sino del poder de Dios.",
+    "citation": "1 Reyes 18:33-35"
+  },
+  {
+    "id": "elias-18",
+    "characterId": "elias",
+    "order": 18,
+    "question": "¿Qué sucedió cuando Elías oró a Dios en el monte Carmelo?",
+    "officialAnswer": "Descendió fuego de Jehová que consumió el holocausto, la leña, las piedras, el polvo y el agua de la zanja.",
+    "citation": "1 Reyes 18:36-38"
+  },
+  {
+    "id": "elias-19",
+    "characterId": "elias",
+    "order": 19,
+    "question": "¿Cómo reaccionó el pueblo cuando vio descender el fuego del cielo?",
+    "officialAnswer": "Se postró y declaró que Jehová era Dios.",
+    "citation": "1 Reyes 18:39"
+  },
+  {
+    "id": "elias-20",
+    "characterId": "elias",
+    "order": 20,
+    "question": "¿Qué orden dio Elías respecto a los profetas de Baal?",
+    "officialAnswer": "Ordenó capturarlos y los llevó al arroyo de Cisón, donde fueron ejecutados.",
+    "citation": "1 Reyes 18:40"
+  },
+  {
+    "id": "elias-21",
+    "characterId": "elias",
+    "order": 21,
+    "question": "¿Cómo anunció Elías el fin de la sequía?",
+    "officialAnswer": "Oró en el monte Carmelo y envió a su criado a observar el mar hasta que apareció una pequeña nube, señal de que vendría lluvia.",
+    "citation": "1 Reyes 18:41-45"
+  },
+  {
+    "id": "elias-22",
+    "characterId": "elias",
+    "order": 22,
+    "question": "¿Por qué huyó Elías al desierto después de la victoria en el Carmelo?",
+    "officialAnswer": "Porque Jezabel amenazó con quitarle la vida.",
+    "citation": "1 Reyes 19:1-4"
+  },
+  {
+    "id": "elias-23",
+    "characterId": "elias",
+    "order": 23,
+    "question": "¿Qué pidió Elías a Dios cuando estaba desanimado en el desierto?",
+    "officialAnswer": "Pidió morir porque se sentía agotado y desanimado.",
+    "citation": "1 Reyes 19:4"
+  },
+  {
+    "id": "elias-24",
+    "characterId": "elias",
+    "order": 24,
+    "question": "¿Cómo fortaleció Dios a Elías cuando estaba desanimado?",
+    "officialAnswer": "Envió un ángel que le proporcionó pan y agua en dos ocasiones para que recuperara sus fuerzas.",
+    "citation": "1 Reyes 19:5-8"
+  },
+  {
+    "id": "elias-25",
+    "characterId": "elias",
+    "order": 25,
+    "question": "¿A qué monte llegó Elías después de caminar cuarenta días y cuarenta noches?",
+    "officialAnswer": "Al monte Horeb, el monte de Dios.",
+    "citation": "1 Reyes 19:8"
+  },
+  {
+    "id": "elias-26",
+    "characterId": "elias",
+    "order": 26,
+    "question": "¿Cómo se manifestó Dios a Elías en el monte Horeb?",
+    "officialAnswer": "Después del viento, el terremoto y el fuego, Dios se manifestó mediante un silbo apacible y delicado.",
+    "citation": "1 Reyes 19:9-13"
+  },
+  {
+    "id": "elias-27",
+    "characterId": "elias",
+    "order": 27,
+    "question": "¿Qué misión recibió Elías en el monte Horeb?",
+    "officialAnswer": "Ungir a Hazael como rey de Siria, a Jehú como rey de Israel y a Eliseo como profeta en su lugar.",
+    "citation": "1 Reyes 19:15-16"
+  },
+  {
+    "id": "elias-28",
+    "characterId": "elias",
+    "order": 28,
+    "question": "¿A quién escogió Elías como su sucesor en el ministerio profético?",
+    "officialAnswer": "A Eliseo, hijo de Safat.",
+    "citation": "1 Reyes 19:19-21"
+  },
+  {
+    "id": "elias-29",
+    "characterId": "elias",
+    "order": 29,
+    "question": "¿Qué hizo Elías cuando encontró a Eliseo trabajando con los bueyes?",
+    "officialAnswer": "Echó su manto sobre él como señal de su llamado al ministerio profético.",
+    "citation": "1 Reyes 19:19"
+  },
+  {
+    "id": "elias-30",
+    "characterId": "elias",
+    "order": 30,
+    "question": "¿Qué hizo Elías para denunciar la injusticia del rey Acab contra Nabot?",
+    "officialAnswer": "Lo confrontó por haber tomado la viña de Nabot después de que este fuera asesinado mediante un plan organizado por Jezabel.",
+    "citation": "1 Reyes 21:17-24"
+  },
+  {
+    "id": "elias-31",
+    "characterId": "elias",
+    "order": 31,
+    "question": "¿Qué juicio anunció Elías sobre Acab y Jezabel?",
+    "officialAnswer": "Anunció el juicio de Dios sobre la casa de Acab y la muerte vergonzosa de Jezabel.",
+    "citation": "1 Reyes 21:20-24"
+  },
+  {
+    "id": "elias-32",
+    "characterId": "elias",
+    "order": 32,
+    "question": "¿Qué hizo Elías cuando el rey Ocozías envió mensajeros para consultar a Baal-zebub?",
+    "officialAnswer": "Los confrontó y anunció que el rey moriría por haber consultado a un dios pagano en lugar de buscar a Jehová.",
+    "citation": "2 Reyes 1:2-4"
+  },
+  {
+    "id": "elias-33",
+    "characterId": "elias",
+    "order": 33,
+    "question": "¿Qué sucedió con los capitanes y sus soldados enviados a buscar a Elías?",
+    "officialAnswer": "Dos grupos de cincuenta soldados y sus capitanes fueron consumidos por fuego del cielo cuando Elías pidió que Dios confirmara su autoridad profética. El tercer capitán se acercó humildemente y fue preservado.",
+    "citation": "2 Reyes 1:9-15"
+  },
+  {
+    "id": "elias-34",
+    "characterId": "elias",
+    "order": 34,
+    "question": "¿Qué anunció Elías al rey Ocozías?",
+    "officialAnswer": "Que no se levantaría de la cama en la que estaba acostado, sino que moriría.",
+    "citation": "2 Reyes 1:16-17"
+  },
+  {
+    "id": "elias-35",
+    "characterId": "elias",
+    "order": 35,
+    "question": "¿Qué lugares visitó Elías antes de ser llevado al cielo?",
+    "officialAnswer": "Gilgal, Bet-el, Jericó y el río Jordán.",
+    "citation": "2 Reyes 2:1-6"
+  },
+  {
+    "id": "elias-36",
+    "characterId": "elias",
+    "order": 36,
+    "question": "¿Qué pidió Eliseo a Elías antes de su partida?",
+    "officialAnswer": "Una doble porción de su espíritu.",
+    "citation": "2 Reyes 2:9"
+  },
+  {
+    "id": "elias-37",
+    "characterId": "elias",
+    "order": 37,
+    "question": "¿Cómo fue llevado Elías al cielo?",
+    "officialAnswer": "Fue llevado en un torbellino, mientras aparecía un carro de fuego con caballos de fuego que separó a ambos profetas.",
+    "citation": "2 Reyes 2:11"
+  },
+  {
+    "id": "elias-38",
+    "characterId": "elias",
+    "order": 38,
+    "question": "¿Qué objeto dejó Elías al ser llevado al cielo?",
+    "officialAnswer": "Su manto.",
+    "citation": "2 Reyes 2:13"
+  },
+  {
+    "id": "elias-39",
+    "characterId": "elias",
+    "order": 39,
+    "question": "¿Qué hizo Eliseo con el manto de Elías después de su partida?",
+    "officialAnswer": "Golpeó las aguas del Jordán y estas se dividieron, permitiéndole cruzar.",
+    "citation": "2 Reyes 2:13-14"
+  },
+  {
+    "id": "eliseo-01",
+    "characterId": "eliseo",
+    "order": 1,
+    "question": "¿Quién fue Eliseo y de qué lugar era originario?",
+    "officialAnswer": "Fue hijo de Safat y era originario de Abel-mehola.",
+    "citation": "1 Reyes 19:16, 19"
+  },
+  {
+    "id": "eliseo-02",
+    "characterId": "eliseo",
+    "order": 2,
+    "question": "¿Qué actividad realizaba Eliseo cuando Elías lo encontró?",
+    "officialAnswer": "Estaba arando la tierra con doce yuntas de bueyes delante de él.",
+    "citation": "1 Reyes 19:19"
+  },
+  {
+    "id": "eliseo-03",
+    "characterId": "eliseo",
+    "order": 3,
+    "question": "¿Qué hizo Elías para llamar a Eliseo al ministerio profético?",
+    "officialAnswer": "Echó su manto sobre él como señal de su llamado.",
+    "citation": "1 Reyes 19:19"
+  },
+  {
+    "id": "eliseo-04",
+    "characterId": "eliseo",
+    "order": 4,
+    "question": "¿Qué hizo Eliseo antes de seguir a Elías?",
+    "officialAnswer": "Se despidió de sus padres, sacrificó los bueyes, cocinó su carne y la repartió entre el pueblo.",
+    "citation": "1 Reyes 19:20-21"
+  },
+  {
+    "id": "eliseo-05",
+    "characterId": "eliseo",
+    "order": 5,
+    "question": "¿Qué pidió Eliseo a Elías antes de que fuera llevado al cielo?",
+    "officialAnswer": "Pidió una doble porción de su espíritu.",
+    "citation": "2 Reyes 2:9"
+  },
+  {
+    "id": "eliseo-06",
+    "characterId": "eliseo",
+    "order": 6,
+    "question": "¿Qué sucedió cuando Eliseo golpeó las aguas del Jordán con el manto de Elías?",
+    "officialAnswer": "Las aguas se dividieron y Eliseo cruzó el río.",
+    "citation": "2 Reyes 2:13-14"
+  },
+  {
+    "id": "eliseo-07",
+    "characterId": "eliseo",
+    "order": 7,
+    "question": "¿Cómo reconocieron los hijos de los profetas que Eliseo había recibido el ministerio de Elías?",
+    "officialAnswer": "Se inclinaron delante de él y reconocieron que el espíritu de Elías reposaba sobre Eliseo.",
+    "citation": "2 Reyes 2:15"
+  },
+  {
+    "id": "eliseo-08",
+    "characterId": "eliseo",
+    "order": 8,
+    "question": "¿Qué milagro realizó Eliseo con las aguas contaminadas de Jericó?",
+    "officialAnswer": "Echó sal en la fuente de las aguas y Dios las sanó.",
+    "citation": "2 Reyes 2:19-22"
+  },
+  {
+    "id": "eliseo-09",
+    "characterId": "eliseo",
+    "order": 9,
+    "question": "¿Qué sucedió cuando unos muchachos se burlaron de Eliseo por su calvicie?",
+    "officialAnswer": "Dos osas salieron del monte y despedazaron a cuarenta y dos de aquellos muchachos.",
+    "citation": "2 Reyes 2:23-24"
+  },
+  {
+    "id": "eliseo-10",
+    "characterId": "eliseo",
+    "order": 10,
+    "question": "¿Cómo ayudó Eliseo a los reyes de Israel, Judá y Edom cuando se quedaron sin agua en el desierto?",
+    "officialAnswer": "Anunció que Dios llenaría de agua el valle sin necesidad de viento ni lluvia, y el agua llegó conforme a su palabra.",
+    "citation": "2 Reyes 3:9-20"
+  },
+  {
+    "id": "eliseo-11",
+    "characterId": "eliseo",
+    "order": 11,
+    "question": "¿Qué milagro realizó Eliseo para ayudar a una viuda que tenía deudas?",
+    "officialAnswer": "Multiplicó el aceite de una vasija para que pudiera llenar muchos recipientes, vender el aceite y pagar sus deudas.",
+    "citation": "2 Reyes 4:1-7"
+  },
+  {
+    "id": "eliseo-12",
+    "characterId": "eliseo",
+    "order": 12,
+    "question": "¿Qué mujer recibió a Eliseo en Sunem y le preparó una habitación?",
+    "officialAnswer": "Una mujer sunamita importante, que mostró hospitalidad al profeta.",
+    "citation": "2 Reyes 4:8-10"
+  },
+  {
+    "id": "eliseo-13",
+    "characterId": "eliseo",
+    "order": 13,
+    "question": "¿Qué promesa recibió la mujer sunamita por su hospitalidad?",
+    "officialAnswer": "Eliseo anunció que tendría un hijo a pesar de que su marido era anciano.",
+    "citation": "2 Reyes 4:11-17"
+  },
+  {
+    "id": "eliseo-14",
+    "characterId": "eliseo",
+    "order": 14,
+    "question": "¿Qué sucedió con el hijo de la mujer sunamita?",
+    "officialAnswer": "El niño enfermó repentinamente y murió en el regazo de su madre.",
+    "citation": "2 Reyes 4:18-20"
+  },
+  {
+    "id": "eliseo-15",
+    "characterId": "eliseo",
+    "order": 15,
+    "question": "¿Cómo intervino Eliseo para devolverle la vida al hijo de la sunamita?",
+    "officialAnswer": "Oró a Jehová, se tendió sobre el niño y este volvió a la vida.",
+    "citation": "2 Reyes 4:32-37"
+  },
+  {
+    "id": "eliseo-16",
+    "characterId": "eliseo",
+    "order": 16,
+    "question": "¿Qué hizo Eliseo para quitar el veneno de una olla de comida?",
+    "officialAnswer": "Echó harina en la olla y eliminó el daño de la comida.",
+    "citation": "2 Reyes 4:38-41"
+  },
+  {
+    "id": "eliseo-17",
+    "characterId": "eliseo",
+    "order": 17,
+    "question": "¿Cómo multiplicó Eliseo veinte panes de cebada?",
+    "officialAnswer": "Ordenó repartirlos entre cien hombres y, por intervención de Dios, todos comieron y sobró alimento.",
+    "citation": "2 Reyes 4:42-44"
+  },
+  {
+    "id": "eliseo-18",
+    "characterId": "eliseo",
+    "order": 18,
+    "question": "¿Quién era Naamán y qué enfermedad padecía?",
+    "officialAnswer": "Era general del ejército del rey de Siria y padecía lepra.",
+    "citation": "2 Reyes 5:1"
+  },
+  {
+    "id": "eliseo-19",
+    "characterId": "eliseo",
+    "order": 19,
+    "question": "¿Cómo llegó Naamán a conocer al profeta Eliseo?",
+    "officialAnswer": "Una muchacha israelita que servía a su esposa le habló del profeta que podía ayudarlo.",
+    "citation": "2 Reyes 5:2-6"
+  },
+  {
+    "id": "eliseo-20",
+    "characterId": "eliseo",
+    "order": 20,
+    "question": "¿Qué instrucciones le dio Eliseo a Naamán para que fuera sanado?",
+    "officialAnswer": "Le ordenó lavarse siete veces en el río Jordán.",
+    "citation": "2 Reyes 5:9-10"
+  },
+  {
+    "id": "eliseo-21",
+    "characterId": "eliseo",
+    "order": 21,
+    "question": "¿Por qué Naamán se enojó inicialmente con las instrucciones de Eliseo?",
+    "officialAnswer": "Porque esperaba que el profeta saliera a recibirlo, invocara a Dios y realizara un acto extraordinario.",
+    "citation": "2 Reyes 5:11-12"
+  },
+  {
+    "id": "eliseo-22",
+    "characterId": "eliseo",
+    "order": 22,
+    "question": "¿Qué sucedió cuando Naamán obedeció y se sumergió siete veces en el Jordán?",
+    "officialAnswer": "Su carne quedó limpia y fue sanado de la lepra.",
+    "citation": "2 Reyes 5:13-14"
+  },
+  {
+    "id": "eliseo-23",
+    "characterId": "eliseo",
+    "order": 23,
+    "question": "¿Qué hizo Naamán después de ser sanado?",
+    "officialAnswer": "Regresó a Eliseo, reconoció que no había otro Dios sino el Dios de Israel y ofreció un regalo que el profeta rechazó.",
+    "citation": "2 Reyes 5:15-17"
+  },
+  {
+    "id": "eliseo-24",
+    "characterId": "eliseo",
+    "order": 24,
+    "question": "¿Por qué fue castigado Giezi, el criado de Eliseo?",
+    "officialAnswer": "Porque engañó a Naamán para obtener dinero y vestidos, mintiendo después a Eliseo. Como consecuencia, la lepra de Naamán se le pegó a él.",
+    "citation": "2 Reyes 5:20-27"
+  },
+  {
+    "id": "eliseo-25",
+    "characterId": "eliseo",
+    "order": 25,
+    "question": "¿Qué milagro realizó Eliseo cuando un hijo de los profetas perdió un hacha en el río?",
+    "officialAnswer": "Hizo flotar el hierro del hacha después de arrojar un palo al agua.",
+    "citation": "2 Reyes 6:1-7"
+  },
+  {
+    "id": "eliseo-26",
+    "characterId": "eliseo",
+    "order": 26,
+    "question": "¿Cómo ayudó Eliseo al rey de Israel frente a los planes militares de Siria?",
+    "officialAnswer": "Reveló repetidamente los lugares donde el ejército sirio planeaba atacar, frustrando sus emboscadas.",
+    "citation": "2 Reyes 6:8-12"
+  },
+  {
+    "id": "eliseo-27",
+    "characterId": "eliseo",
+    "order": 27,
+    "question": "¿Qué sucedió cuando el ejército sirio rodeó la ciudad donde estaba Eliseo?",
+    "officialAnswer": "Dios abrió los ojos del criado de Eliseo y este vio el monte lleno de caballos y carros de fuego alrededor del profeta.",
+    "citation": "2 Reyes 6:13-17"
+  },
+  {
+    "id": "eliseo-28",
+    "characterId": "eliseo",
+    "order": 28,
+    "question": "¿Cómo hizo Eliseo para que el ejército sirio quedara temporalmente ciego?",
+    "officialAnswer": "Oró a Dios y pidió que los soldados fueran heridos de ceguera, después los condujo hasta Samaria.",
+    "citation": "2 Reyes 6:18-19"
+  },
+  {
+    "id": "eliseo-29",
+    "characterId": "eliseo",
+    "order": 29,
+    "question": "¿Qué hizo Eliseo con los soldados sirios después de llevarlos a Samaria?",
+    "officialAnswer": "Pidió al rey de Israel que les diera comida y bebida y después los dejó regresar a su tierra.",
+    "citation": "2 Reyes 6:20-23"
+  },
+  {
+    "id": "eliseo-30",
+    "characterId": "eliseo",
+    "order": 30,
+    "question": "¿Qué sucedió durante el sitio de Samaria por parte del ejército sirio?",
+    "officialAnswer": "La ciudad sufrió una terrible hambruna, pero Dios intervino y liberó a Samaria.",
+    "citation": "2 Reyes 6:24–7:20"
+  },
+  {
+    "id": "eliseo-31",
+    "characterId": "eliseo",
+    "order": 31,
+    "question": "¿Qué profecía anunció Eliseo sobre el fin del hambre en Samaria?",
+    "officialAnswer": "Anunció que al día siguiente habría abundancia de alimentos y que los precios bajarían considerablemente.",
+    "citation": "2 Reyes 7:1"
+  },
+  {
+    "id": "eliseo-32",
+    "characterId": "eliseo",
+    "order": 32,
+    "question": "¿Cómo descubrieron cuatro leprosos que el ejército sirio había abandonado su campamento?",
+    "officialAnswer": "Al llegar al campamento encontraron que los sirios habían huido, dejando sus pertenencias, alimentos y provisiones.",
+    "citation": "2 Reyes 7:3-8"
+  },
+  {
+    "id": "eliseo-33",
+    "characterId": "eliseo",
+    "order": 33,
+    "question": "¿Cómo se cumplió la profecía de Eliseo sobre la abundancia de alimentos en Samaria?",
+    "officialAnswer": "El pueblo salió y saqueó el campamento sirio, consiguiendo alimentos conforme a lo anunciado.",
+    "citation": "2 Reyes 7:16-20"
+  },
+  {
+    "id": "eliseo-34",
+    "characterId": "eliseo",
+    "order": 34,
+    "question": "¿Qué hizo Eliseo para que la mujer sunamita recuperara sus propiedades?",
+    "officialAnswer": "Le indicó que regresara de la tierra de los filisteos y pidió al rey que le restituyera sus bienes y los frutos de sus tierras.",
+    "citation": "2 Reyes 8:1-6"
+  },
+  {
+    "id": "eliseo-35",
+    "characterId": "eliseo",
+    "order": 35,
+    "question": "¿Qué anunció Eliseo sobre Hazael y el futuro sufrimiento de Israel?",
+    "officialAnswer": "Anunció que Hazael sería rey de Siria y que causaría grandes sufrimientos al pueblo de Israel.",
+    "citation": "2 Reyes 8:7-15"
+  },
+  {
+    "id": "eliseo-36",
+    "characterId": "eliseo",
+    "order": 36,
+    "question": "¿Qué hizo Eliseo cuando el rey Joás de Israel fue a visitarlo durante su enfermedad?",
+    "officialAnswer": "Le indicó que tomara un arco y unas flechas y que disparara hacia el oriente como señal de victoria sobre Siria.",
+    "citation": "2 Reyes 13:14-17"
+  },
+  {
+    "id": "eliseo-37",
+    "characterId": "eliseo",
+    "order": 37,
+    "question": "¿Qué profecía realizó Eliseo utilizando las flechas?",
+    "officialAnswer": "Ordenó golpear el suelo con las flechas para representar las victorias sobre Siria. Joás golpeó tres veces y el profeta le anunció tres victorias.",
+    "citation": "2 Reyes 13:18-19"
+  },
+  {
+    "id": "eliseo-38",
+    "characterId": "eliseo",
+    "order": 38,
+    "question": "¿Qué ocurrió cuando un cadáver fue arrojado en la tumba de Eliseo?",
+    "officialAnswer": "Cuando el cadáver tocó los huesos de Eliseo, el hombre revivió y se levantó.",
+    "citation": "2 Reyes 13:20-21"
+  },
+  {
+    "id": "eliseo-39",
+    "characterId": "eliseo",
+    "order": 39,
+    "question": "¿Cómo terminó la vida ministerial de Eliseo?",
+    "officialAnswer": "Murió después de haber servido como profeta de Dios durante muchos años; su muerte es relatada en el contexto de la guerra entre Israel y Siria.",
+    "citation": "2 Reyes 13:14-20"
+  },
+  {
+    "id": "jeremias-01",
+    "characterId": "jeremias",
+    "order": 1,
+    "question": "¿De dónde era Jeremías y quién fue su padre?",
+    "officialAnswer": "Era de Anatot, en tierra de Benjamín, y su padre se llamaba Hilcías.",
+    "citation": "Jeremías 1:1"
+  },
+  {
+    "id": "jeremias-02",
+    "characterId": "jeremias",
+    "order": 2,
+    "question": "¿De qué familia provenía Jeremías?",
+    "officialAnswer": "De una familia sacerdotal.",
+    "citation": "Jeremías 1:1"
+  },
+  {
+    "id": "jeremias-03",
+    "characterId": "jeremias",
+    "order": 3,
+    "question": "¿Durante el reinado de qué rey recibió Jeremías su llamado profético?",
+    "officialAnswer": "Durante el reinado de Josías, rey de Judá.",
+    "citation": "Jeremías 1:2"
+  },
+  {
+    "id": "jeremias-04",
+    "characterId": "jeremias",
+    "order": 4,
+    "question": "¿Qué le dijo Dios a Jeremías acerca de su elección antes de que naciera?",
+    "officialAnswer": "Que antes de formarlo en el vientre ya lo conocía, y antes de que naciera lo había santificado y establecido como profeta a las naciones.",
+    "citation": "Jeremías 1:4-5"
+  },
+  {
+    "id": "jeremias-05",
+    "characterId": "jeremias",
+    "order": 5,
+    "question": "¿Qué excusa presentó Jeremías cuando Dios lo llamó?",
+    "officialAnswer": "Dijo que no sabía hablar porque era un muchacho.",
+    "citation": "Jeremías 1:6"
+  },
+  {
+    "id": "jeremias-06",
+    "characterId": "jeremias",
+    "order": 6,
+    "question": "¿Qué respuesta le dio Dios a Jeremías cuando expresó que era joven?",
+    "officialAnswer": "Le dijo que no tuviera miedo, que fuera donde lo enviara y que hablara todo lo que Dios le mandara.",
+    "citation": "Jeremías 1:7-8"
+  },
+  {
+    "id": "jeremias-07",
+    "characterId": "jeremias",
+    "order": 7,
+    "question": "¿Qué hizo Dios cuando tocó la boca de Jeremías?",
+    "officialAnswer": "Puso sus palabras en su boca y le dio autoridad para hablar a las naciones y reinos.",
+    "citation": "Jeremías 1:9-10"
+  },
+  {
+    "id": "jeremias-08",
+    "characterId": "jeremias",
+    "order": 8,
+    "question": "¿Qué representaba la visión de la vara de almendro?",
+    "officialAnswer": "Que Dios estaba atento para cumplir su palabra.",
+    "citation": "Jeremías 1:11-12"
+  },
+  {
+    "id": "jeremias-09",
+    "characterId": "jeremias",
+    "order": 9,
+    "question": "¿Qué representaba la visión de la olla hirviendo que se derramaba desde el norte?",
+    "officialAnswer": "La calamidad que vendría desde el norte sobre Judá por causa de su idolatría.",
+    "citation": "Jeremías 1:13-16"
+  },
+  {
+    "id": "jeremias-10",
+    "characterId": "jeremias",
+    "order": 10,
+    "question": "¿Qué mensaje transmitió Jeremías al pueblo de Judá sobre su abandono de Dios?",
+    "officialAnswer": "Denunció que el pueblo había abandonado a Jehová, fuente de agua viva, y había cavado cisternas rotas que no retenían agua.",
+    "citation": "Jeremías 2:1-13"
+  },
+  {
+    "id": "jeremias-11",
+    "characterId": "jeremias",
+    "order": 11,
+    "question": "¿Qué denunció Jeremías sobre la idolatría y la infidelidad espiritual de Israel?",
+    "officialAnswer": "Denunció que el pueblo había sido infiel a Dios y había seguido a dioses falsos.",
+    "citation": "Jeremías 3:1-13"
+  },
+  {
+    "id": "jeremias-12",
+    "characterId": "jeremias",
+    "order": 12,
+    "question": "¿Qué mensaje anunció Jeremías sobre el arrepentimiento?",
+    "officialAnswer": "Llamó al pueblo a regresar a Dios con sinceridad y abandonar su maldad.",
+    "citation": "Jeremías 4:1-4"
+  },
+  {
+    "id": "jeremias-13",
+    "characterId": "jeremias",
+    "order": 13,
+    "question": "¿Qué hizo Jeremías para denunciar la falsa confianza del pueblo en el templo de Jerusalén?",
+    "officialAnswer": "Predicó en la entrada del templo, advirtiendo que no debían confiar en el edificio mientras practicaban la injusticia y la idolatría.",
+    "citation": "Jeremías 7:1-15"
+  },
+  {
+    "id": "jeremias-14",
+    "characterId": "jeremias",
+    "order": 14,
+    "question": "¿Qué denunció Jeremías sobre la adoración a otros dioses?",
+    "officialAnswer": "Denunció que los habitantes de Judá habían abandonado a Jehová para ofrecer sacrificios a dioses ajenos.",
+    "citation": "Jeremías 7:16-34"
+  },
+  {
+    "id": "jeremias-15",
+    "characterId": "jeremias",
+    "order": 15,
+    "question": "¿Qué lección enseñó Dios a Jeremías mediante la visita a la casa del alfarero?",
+    "officialAnswer": "Que Dios tiene autoridad sobre las naciones y puede moldearlas o juzgarlas según su conducta.",
+    "citation": "Jeremías 18:1-10"
+  },
+  {
+    "id": "jeremias-16",
+    "characterId": "jeremias",
+    "order": 16,
+    "question": "¿Qué hizo Jeremías cuando Dios le ordenó romper una vasija de barro?",
+    "officialAnswer": "Rompió una vasija delante de los ancianos y sacerdotes para anunciar que Jerusalén sería quebrantada por causa de sus pecados.",
+    "citation": "Jeremías 19:1-11"
+  },
+  {
+    "id": "jeremias-17",
+    "characterId": "jeremias",
+    "order": 17,
+    "question": "¿Por qué el sacerdote Pasur golpeó y puso en el cepo a Jeremías?",
+    "officialAnswer": "Porque Jeremías profetizó el juicio de Dios contra Jerusalén y Judá.",
+    "citation": "Jeremías 20:1-2"
+  },
+  {
+    "id": "jeremias-18",
+    "characterId": "jeremias",
+    "order": 18,
+    "question": "¿Qué expresó Jeremías acerca de su sufrimiento y de la dificultad de abandonar su misión?",
+    "officialAnswer": "Dijo que la palabra de Dios era como un fuego ardiente encerrado en sus huesos, que no podía contener.",
+    "citation": "Jeremías 20:7-9"
+  },
+  {
+    "id": "jeremias-19",
+    "characterId": "jeremias",
+    "order": 19,
+    "question": "¿Qué mensaje anunció Jeremías al rey Sedequías respecto al futuro de Jerusalén?",
+    "officialAnswer": "Anunció que Jerusalén sería entregada al rey de Babilonia y que la resistencia no evitaría el juicio.",
+    "citation": "Jeremías 21:1-10"
+  },
+  {
+    "id": "jeremias-20",
+    "characterId": "jeremias",
+    "order": 20,
+    "question": "¿Qué denunció Jeremías sobre los falsos profetas?",
+    "officialAnswer": "Denunció que proclamaban falsas visiones y anunciaban paz cuando Dios no había hablado por medio de ellos.",
+    "citation": "Jeremías 23:9-40"
+  },
+  {
+    "id": "jeremias-21",
+    "characterId": "jeremias",
+    "order": 21,
+    "question": "¿Qué simbolizaban las dos cestas de higos que Dios mostró a Jeremías?",
+    "officialAnswer": "Los higos buenos representaban a los desterrados que Dios cuidaría, y los malos representaban a los que permanecerían bajo juicio.",
+    "citation": "Jeremías 24:1-10"
+  },
+  {
+    "id": "jeremias-22",
+    "characterId": "jeremias",
+    "order": 22,
+    "question": "¿Cuántos años de cautiverio anunció Jeremías para Judá bajo Babilonia?",
+    "officialAnswer": "Setenta años.",
+    "citation": "Jeremías 25:11-12"
+  },
+  {
+    "id": "jeremias-23",
+    "characterId": "jeremias",
+    "order": 23,
+    "question": "¿Por qué los sacerdotes, profetas y el pueblo quisieron matar a Jeremías?",
+    "officialAnswer": "Porque profetizó la destrucción de Jerusalén y ellos consideraron ofensivo su mensaje.",
+    "citation": "Jeremías 26:7-11"
+  },
+  {
+    "id": "jeremias-24",
+    "characterId": "jeremias",
+    "order": 24,
+    "question": "¿Qué hizo Jeremías para transmitir el mensaje de Dios mediante un yugo de madera?",
+    "officialAnswer": "Se colocó un yugo sobre el cuello y anunció que las naciones debían someterse al dominio de Nabucodonosor.",
+    "citation": "Jeremías 27:1-11"
+  },
+  {
+    "id": "jeremias-25",
+    "characterId": "jeremias",
+    "order": 25,
+    "question": "¿Qué profeta falso se opuso a Jeremías y rompió el yugo que llevaba?",
+    "officialAnswer": "Hananías, quien anunció falsamente que el cautiverio terminaría pronto.",
+    "citation": "Jeremías 28:1-4, 10-11"
+  },
+  {
+    "id": "jeremias-26",
+    "characterId": "jeremias",
+    "order": 26,
+    "question": "¿Qué sucedió con Hananías después de contradecir la palabra de Dios?",
+    "officialAnswer": "Jeremías anunció que moriría ese mismo año y murió en el séptimo mes.",
+    "citation": "Jeremías 28:15-17"
+  },
+  {
+    "id": "jeremias-27",
+    "characterId": "jeremias",
+    "order": 27,
+    "question": "¿Qué mensaje envió Jeremías a los judíos que estaban cautivos en Babilonia?",
+    "officialAnswer": "Les pidió que construyeran casas, plantaran huertos, formaran familias, buscaran el bienestar de la ciudad y oraran por ella.",
+    "citation": "Jeremías 29:1-7"
+  },
+  {
+    "id": "jeremias-28",
+    "characterId": "jeremias",
+    "order": 28,
+    "question": "¿Qué promesa anunció Jeremías sobre el regreso de los cautivos?",
+    "officialAnswer": "Dios prometió visitarlos después de los setenta años, hacerlos regresar y escuchar sus oraciones cuando lo buscaran de todo corazón.",
+    "citation": "Jeremías 29:10-14"
+  },
+  {
+    "id": "jeremias-29",
+    "characterId": "jeremias",
+    "order": 29,
+    "question": "¿Qué promesa anunció Jeremías sobre el nuevo pacto?",
+    "officialAnswer": "Dios establecería un nuevo pacto, escribiría su ley en el corazón de su pueblo y perdonaría sus pecados.",
+    "citation": "Jeremías 31:31-34"
+  },
+  {
+    "id": "jeremias-30",
+    "characterId": "jeremias",
+    "order": 30,
+    "question": "¿Qué hizo Jeremías cuando Dios le ordenó comprar un campo en Anatot durante el sitio de Jerusalén?",
+    "officialAnswer": "Compró el campo de su primo Hanameel, pesó la plata y firmó los documentos de compra.",
+    "citation": "Jeremías 32:6-15"
+  },
+  {
+    "id": "jeremias-31",
+    "characterId": "jeremias",
+    "order": 31,
+    "question": "¿Qué significado tenía la compra del campo de Anatot?",
+    "officialAnswer": "Era una señal de esperanza de que nuevamente se comprarían casas, campos y viñas en aquella tierra después del juicio.",
+    "citation": "Jeremías 32:15"
+  },
+  {
+    "id": "jeremias-32",
+    "characterId": "jeremias",
+    "order": 32,
+    "question": "¿Qué hizo el rey Sedequías cuando Jeremías le comunicó las palabras de Dios?",
+    "officialAnswer": "Lo consultó en secreto y recibió la advertencia de que debía rendirse ante los babilonios para salvar su vida.",
+    "citation": "Jeremías 37:16-17; 38:17-23"
+  },
+  {
+    "id": "jeremias-33",
+    "characterId": "jeremias",
+    "order": 33,
+    "question": "¿Por qué los oficiales de Judá arrojaron a Jeremías en una cisterna?",
+    "officialAnswer": "Porque consideraban que sus palabras desanimaban a los soldados y al pueblo al anunciar la caída de Jerusalén.",
+    "citation": "Jeremías 38:1-6"
+  },
+  {
+    "id": "jeremias-34",
+    "characterId": "jeremias",
+    "order": 34,
+    "question": "¿Quién intervino para rescatar a Jeremías de la cisterna?",
+    "officialAnswer": "Ebed-melec, un etíope que pidió autorización al rey y organizó su rescate.",
+    "citation": "Jeremías 38:7-13"
+  },
+  {
+    "id": "jeremias-35",
+    "characterId": "jeremias",
+    "order": 35,
+    "question": "¿Qué sucedió con Jerusalén cuando fue conquistada por Babilonia?",
+    "officialAnswer": "Sus murallas fueron destruidas, el templo fue incendiado y muchos habitantes fueron llevados cautivos.",
+    "citation": "Jeremías 39:1-10; 52:12-14"
+  },
+  {
+    "id": "jeremias-36",
+    "characterId": "jeremias",
+    "order": 36,
+    "question": "¿Qué sucedió con el rey Sedequías después de la conquista de Jerusalén?",
+    "officialAnswer": "Fue capturado, sus hijos fueron ejecutados delante de él, luego le sacaron los ojos y lo llevaron cautivo a Babilonia.",
+    "citation": "Jeremías 39:4-7"
+  },
+  {
+    "id": "jeremias-37",
+    "characterId": "jeremias",
+    "order": 37,
+    "question": "¿Qué trato recibió Jeremías de parte de los babilonios después de la caída de Jerusalén?",
+    "officialAnswer": "Nabucodonosor ordenó que fuera tratado favorablemente y que quedara bajo el cuidado de Gedalías.",
+    "citation": "Jeremías 39:11-14"
+  },
+  {
+    "id": "jeremias-38",
+    "characterId": "jeremias",
+    "order": 38,
+    "question": "¿Quién fue nombrado gobernador de los habitantes que quedaron en Judá?",
+    "officialAnswer": "Gedalías, hijo de Ahicam.",
+    "citation": "Jeremías 40:5-7"
+  },
+  {
+    "id": "jeremias-39",
+    "characterId": "jeremias",
+    "order": 39,
+    "question": "¿Qué ocurrió con Gedalías?",
+    "officialAnswer": "Fue asesinado por Ismael, hijo de Netanías, junto con otros hombres que estaban con él.",
+    "citation": "Jeremías 41:1-3"
+  },
+  {
+    "id": "jeremias-40",
+    "characterId": "jeremias",
+    "order": 40,
+    "question": "¿Por qué Jeremías advirtió al pueblo que no huyera a Egipto?",
+    "officialAnswer": "Porque Dios le había ordenado permanecer en Judá y había advertido que quienes huyeran a Egipto también enfrentarían el juicio.",
+    "citation": "Jeremías 42:1-22"
+  },
+  {
+    "id": "jeremias-41",
+    "characterId": "jeremias",
+    "order": 41,
+    "question": "¿Qué hizo el pueblo cuando Jeremías comunicó la voluntad de Dios de permanecer en Judá?",
+    "officialAnswer": "Rechazó su mensaje y llevó a Jeremías junto con otros habitantes a Egipto.",
+    "citation": "Jeremías 43:1-7"
+  },
+  {
+    "id": "jeremias-42",
+    "characterId": "jeremias",
+    "order": 42,
+    "question": "¿Qué señal realizó Jeremías en Egipto respecto al futuro de Nabucodonosor?",
+    "officialAnswer": "Escondió grandes piedras en la entrada de la casa del faraón y anunció que Nabucodonosor establecería allí su trono.",
+    "citation": "Jeremías 43:8-13"
+  },
+  {
+    "id": "jeremias-43",
+    "characterId": "jeremias",
+    "order": 43,
+    "question": "¿Qué denunció Jeremías sobre la adoración de la reina del cielo en Egipto?",
+    "officialAnswer": "Denunció que los judíos continuaban practicando la idolatría y desobedeciendo a Dios.",
+    "citation": "Jeremías 44:15-30"
+  },
+  {
+    "id": "jeremias-44",
+    "characterId": "jeremias",
+    "order": 44,
+    "question": "¿Qué mensaje transmitió Jeremías sobre la restauración futura de Israel y Judá?",
+    "officialAnswer": "Anunció que Dios restauraría a su pueblo, sanaría sus heridas y establecería nuevamente su relación con él.",
+    "citation": "Jeremías 30–33"
+  },
+  {
+    "id": "jeremias-45",
+    "characterId": "jeremias",
+    "order": 45,
+    "question": "¿Qué mensaje de esperanza contiene la promesa de Jeremías 33:3?",
+    "officialAnswer": "Que Dios invita a clamar a él y promete responder y revelar cosas grandes y ocultas que el pueblo no conoce.",
+    "citation": "Jeremías 33:3"
+  },
+  {
+    "id": "jeremias-46",
+    "characterId": "jeremias",
+    "order": 46,
+    "question": "¿Qué libro de lamentaciones está relacionado tradicionalmente con Jeremías?",
+    "officialAnswer": "El libro de Lamentaciones, que expresa el dolor por la destrucción de Jerusalén. La tradición judía y cristiana lo ha asociado con Jeremías.",
+    "citation": null
+  },
+  {
+    "id": "jeremias-47",
+    "characterId": "jeremias",
+    "order": 47,
+    "question": "¿Cuál fue una de las principales características del ministerio de Jeremías?",
+    "officialAnswer": "Anunciar fielmente el juicio de Dios, llamar al arrepentimiento y transmitir esperanza de restauración, aun cuando enfrentó persecución y rechazo.",
+    "citation": "Jeremías 1:17-19; 29:10-14; 31:31-34"
+  }
+]

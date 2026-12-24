@@ -1,0 +1,647 @@
+[
+  {
+    "id": "jose-01",
+    "characterId": "jose",
+    "order": 1,
+    "question": "¿Quiénes fueron los padres de José?",
+    "officialAnswer": "Jacob fue su padre y Raquel su madre.",
+    "citation": "Génesis 30:22-24",
+    "bibleHint": "Génesis 30",
+    "correctOption": "Jacob fue su padre y Raquel su madre",
+    "distractors": [
+      "Jacob fue su padre y Lea su madre",
+      "Isaac fue su padre y Rebeca su madre",
+      "Abraham fue su padre y Sara su madre"
+    ]
+  },
+  {
+    "id": "jose-02",
+    "characterId": "jose",
+    "order": 2,
+    "question": "¿Por qué Jacob amaba especialmente a José?",
+    "officialAnswer": "Porque José era hijo de su vejez y era el hijo de Raquel, a quien Jacob amaba profundamente.",
+    "citation": "Génesis 37:3",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Porque José era hijo de su vejez y era el hijo de Raquel, a quien Jacob amaba profundamente",
+    "distractors": [
+      "Porque José era su primogénito y heredaría la doble porción de los bienes de la familia",
+      "Porque José siempre le obedecía y protegía a sus hermanos mayores en el campo de pastoreo",
+      "Porque José había sido elegido por el ángel de Jehová desde antes de su nacimiento en Harán"
+    ]
+  },
+  {
+    "id": "jose-03",
+    "characterId": "jose",
+    "order": 3,
+    "question": "¿Qué regalo especial recibió José de su padre?",
+    "officialAnswer": "Una túnica de diversos colores.",
+    "citation": "Génesis 37:3",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Una túnica de diversos colores",
+    "distractors": [
+      "Un anillo con el sello familiar",
+      "Un cayado labrado en madera fina",
+      "Un manto de lino bordado en oro"
+    ]
+  },
+  {
+    "id": "jose-04",
+    "characterId": "jose",
+    "order": 4,
+    "question": "¿Qué dos sueños tuvo José que provocaron la envidia de sus hermanos?",
+    "officialAnswer": "En el primero, los manojos de sus hermanos se inclinaban ante el suyo; en el segundo, el sol, la luna y once estrellas se inclinaban ante él.",
+    "citation": "Génesis 37:5-11",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Sus manojos, y luego el sol, la luna y once estrellas, se inclinaban ante él",
+    "distractors": [
+      "Siete vacas gordas y flacas, y luego siete espigas llenas y otras marchitas",
+      "Una vid con tres sarmientos y luego tres canastillos llenos sobre su cabeza",
+      "Una escalera que llegaba al cielo y luego un río que se secaba en el desierto"
+    ]
+  },
+  {
+    "id": "jose-05",
+    "characterId": "jose",
+    "order": 5,
+    "question": "¿Qué misión le encargó Jacob a José respecto a sus hermanos?",
+    "officialAnswer": "Le pidió que fuera a Siquem para averiguar cómo estaban sus hermanos y los rebaños.",
+    "citation": "Génesis 37:12-14",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Le pidió que fuera a Siquem para averiguar cómo estaban sus hermanos y los rebaños",
+    "distractors": [
+      "Le pidió que viajara a Hebrón para entregar provisiones de pan y queso a sus hermanos",
+      "Le pidió que fuera a Betel para construir un altar junto a sus hermanos y pastores",
+      "Le pidió que llevara las ovejas a Dotán para cambiar de pasto junto con sus hermanos"
+    ]
+  },
+  {
+    "id": "jose-06",
+    "characterId": "jose",
+    "order": 6,
+    "question": "¿Qué hicieron los hermanos de José cuando lo vieron acercarse?",
+    "officialAnswer": "Planearon matarlo, pero finalmente lo despojaron de su túnica y lo echaron en una cisterna.",
+    "citation": "Génesis 37:18-24",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Planearon matarlo, pero finalmente lo despojaron de su túnica y lo echaron en una cisterna",
+    "distractors": [
+      "Lo recibieron con desprecio, le quitaron sus sandalias y lo obligaron a regresar a su casa",
+      "Le arrebataron sus provisiones, lo ataron a un árbol y se fueron con sus rebaños a Dotán",
+      "Lo acusaron de espiar para Jacob, lo golpearon y lo entregaron a los guardias de la ciudad"
+    ]
+  },
+  {
+    "id": "jose-07",
+    "characterId": "jose",
+    "order": 7,
+    "question": "¿Quién propuso salvar a José de la muerte?",
+    "officialAnswer": "Rubén propuso echarlo en una cisterna sin derramar su sangre, con la intención de rescatarlo después.",
+    "citation": "Génesis 37:21-22",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Rubén propuso echarlo en una cisterna sin matarlo para rescatarlo después",
+    "distractors": [
+      "Simeón propuso atarlo en el campo hasta que llegara Jacob a buscarlo",
+      "Leví propuso enviarlo de vuelta a Hebrón con la túnica sin rasgar",
+      "Judá propuso esconderlo en una cueva cercana para evitar el crimen"
+    ]
+  },
+  {
+    "id": "jose-08",
+    "characterId": "jose",
+    "order": 8,
+    "question": "¿Quién propuso vender a José a los comerciantes?",
+    "officialAnswer": "Judá propuso venderlo a los ismaelitas en lugar de matarlo.",
+    "citation": "Génesis 37:26-28",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Judá propuso venderlo a los ismaelitas en lugar de matarlo",
+    "distractors": [
+      "Rubén propuso venderlo a los egipcios en lugar de matarlo",
+      "Simeón propuso venderlo a los madianitas en vez de herirlo",
+      "Dan propuso venderlo a los mercaderes en lugar de herirlo"
+    ]
+  },
+  {
+    "id": "jose-09",
+    "characterId": "jose",
+    "order": 9,
+    "question": "¿Por cuánto dinero vendieron a José?",
+    "officialAnswer": "Por veinte piezas de plata.",
+    "citation": "Génesis 37:28",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Por veinte piezas de plata",
+    "distractors": [
+      "Por treinta piezas de plata",
+      "Por doce piezas de oro fino",
+      "Por cuarenta siclos de plata"
+    ]
+  },
+  {
+    "id": "jose-10",
+    "characterId": "jose",
+    "order": 10,
+    "question": "¿Cómo engañaron los hermanos a Jacob sobre el destino de José?",
+    "officialAnswer": "Mojaron su túnica en sangre de un cabrito y se la presentaron para hacerle creer que había sido devorado por una bestia.",
+    "citation": "Génesis 37:31-33",
+    "bibleHint": "Génesis 37",
+    "correctOption": "Mancharon su túnica con sangre de cabrito para fingir que lo devoró una bestia",
+    "distractors": [
+      "Rasgaron su manto y le dijeron que se había perdido entre los montes de Siquem",
+      "Enterraron su túnica en la arena y aseguraron que cayó en un río crecido",
+      "Presentaron un documento falso diciendo que unos bandidos lo llevaron lejos"
+    ]
+  },
+  {
+    "id": "jose-11",
+    "characterId": "jose",
+    "order": 11,
+    "question": "¿Quién compró a José en Egipto?",
+    "officialAnswer": "Potifar, oficial del faraón y capitán de la guardia.",
+    "citation": "Génesis 39:1",
+    "bibleHint": "Génesis 39",
+    "correctOption": "Potifar, oficial del faraón y capitán de la guardia",
+    "distractors": [
+      "Potifera, sacerdote de On y consejero del palacio",
+      "El copero del faraón y encargado de los viñedos",
+      "El jefe de la cárcel y custodio de los presos"
+    ]
+  },
+  {
+    "id": "jose-12",
+    "characterId": "jose",
+    "order": 12,
+    "question": "¿Cómo prosperó José en la casa de Potifar?",
+    "officialAnswer": "Dios estaba con él y todo lo que hacía prosperaba; por eso Potifar lo puso al frente de su casa y de sus bienes.",
+    "citation": "Génesis 39:2-6",
+    "bibleHint": "Génesis 39",
+    "correctOption": "Dios lo prosperó en todo, y Potifar lo puso al frente de su casa y bienes",
+    "distractors": [
+      "Pagó su libertad con oro de Canaán y se convirtió en socio comercial de Potifar",
+      "Se ganó a los guardias y Potifar lo nombró capitán de sus soldados en Egipto",
+      "Aumentó el comercio con sus hermanos y recibió una hacienda como recompensa"
+    ]
+  },
+  {
+    "id": "jose-13",
+    "characterId": "jose",
+    "order": 13,
+    "question": "¿Qué hizo José cuando la esposa de Potifar intentó seducirlo?",
+    "officialAnswer": "Rechazó sus insinuaciones y huyó para no pecar contra Dios.",
+    "citation": "Génesis 39:7-12",
+    "bibleHint": "Génesis 39",
+    "correctOption": "Rechazó sus insinuaciones y huyó para no pecar contra Dios",
+    "distractors": [
+      "Se lo confesó de inmediato a Potifar para pedir su salida",
+      "Prometió obedecerla solo si le devolvía pronto su libertad",
+      "Se marchó a escondidas de Egipto esa misma noche con miedo"
+    ]
+  },
+  {
+    "id": "jose-14",
+    "characterId": "jose",
+    "order": 14,
+    "question": "¿Por qué José fue encarcelado?",
+    "officialAnswer": "Porque la esposa de Potifar lo acusó falsamente de intentar abusar de ella.",
+    "citation": "Génesis 39:13-20",
+    "bibleHint": "Génesis 39",
+    "correctOption": "Porque la esposa de Potifar lo acusó falsamente de intentar abusar de ella",
+    "distractors": [
+      "Porque fue acusado de robar oro y joyas preciosas de la casa de Potifar",
+      "Porque se negó a adorar a los dioses egipcios durante una fiesta del palacio",
+      "Porque intentó escapar rumbo a Canaán llevándose los bienes de su señor"
+    ]
+  },
+  {
+    "id": "jose-15",
+    "characterId": "jose",
+    "order": 15,
+    "question": "¿Qué responsabilidad recibió José en la cárcel?",
+    "officialAnswer": "El jefe de la cárcel le confió la administración de los presos y de las actividades del lugar.",
+    "citation": "Génesis 39:21-23",
+    "bibleHint": "Génesis 39",
+    "correctOption": "El jefe de la cárcel le confió la administración de los presos y de las actividades del lugar",
+    "distractors": [
+      "Se encargó de vigilar las murallas exteriores y controlar las entradas y salidas del palacio",
+      "Fue puesto como escribano para redactar las leyes y las cuentas tributarias de toda la prisión",
+      "Se ocupó de preparar los alimentos y cuidar el armamento de los soldados encargados de la cárcel"
+    ]
+  },
+  {
+    "id": "jose-16",
+    "characterId": "jose",
+    "order": 16,
+    "question": "¿Qué sueños interpretó José mientras estaba en prisión?",
+    "officialAnswer": "Interpretó los sueños del copero y del panadero del faraón.",
+    "citation": "Génesis 40:5-19",
+    "bibleHint": "Génesis 40",
+    "correctOption": "Interpretó los sueños del copero y del panadero del faraón",
+    "distractors": [
+      "Interpretó los sueños del carcelero y de un guardia egipcio",
+      "Interpretó los sueños de Potifar y de un oficial de palacio",
+      "Interpretó los sueños de dos mercaderes presos por deudas"
+    ]
+  },
+  {
+    "id": "jose-17",
+    "characterId": "jose",
+    "order": 17,
+    "question": "¿Qué anunció José al copero después de interpretar su sueño?",
+    "officialAnswer": "Que en tres días sería restaurado a su antiguo puesto delante del faraón.",
+    "citation": "Génesis 40:9-13",
+    "bibleHint": "Génesis 40",
+    "correctOption": "Que en tres días sería restaurado a su antiguo puesto delante del faraón",
+    "distractors": [
+      "Que en siete días sería enviado a gobernar una provincia del sur de Egipto",
+      "Que en tres días sería condenado por orden directa del capitán de guardia",
+      "Que en dos años saldría libre y volvería a su tierra junto con su familia"
+    ]
+  },
+  {
+    "id": "jose-18",
+    "characterId": "jose",
+    "order": 18,
+    "question": "¿Qué anunció José al panadero después de interpretar su sueño?",
+    "officialAnswer": "Que en tres días el faraón ordenaría su ejecución.",
+    "citation": "Génesis 40:16-19",
+    "bibleHint": "Génesis 40",
+    "correctOption": "Que en tres días el faraón ordenaría su ejecución",
+    "distractors": [
+      "Que en tres días volvería a servir en el palacio",
+      "Que en tres días sería desterrado fuera de Egipto",
+      "Que en siete días quedaría encerrado de por vida"
+    ]
+  },
+  {
+    "id": "jose-19",
+    "characterId": "jose",
+    "order": 19,
+    "question": "¿Qué sucedió con el copero después de salir de la prisión?",
+    "officialAnswer": "Fue restaurado a su cargo, pero se olvidó de José durante dos años.",
+    "citation": "Génesis 40:20-23; 41:1",
+    "bibleHint": "Génesis 40–41",
+    "correctOption": "Fue restaurado a su cargo, pero se olvidó de José durante dos años",
+    "distractors": [
+      "Fue liberado por el faraón, pero se marchó de Egipto sin despedirse",
+      "Intercedió por José al día siguiente, pero el faraón rechazó oírlo",
+      "Recuperó su puesto en el palacio, pero negó haber conocido a José"
+    ]
+  },
+  {
+    "id": "jose-20",
+    "characterId": "jose",
+    "order": 20,
+    "question": "¿Qué sueños tuvo el faraón que ninguno de sus sabios pudo interpretar?",
+    "officialAnswer": "Soñó con siete vacas gordas y siete vacas flacas, y con siete espigas llenas y siete espigas marchitas.",
+    "citation": "Génesis 41:1-8",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Siete vacas gordas y siete flacas; y siete espigas llenas y siete marchitas",
+    "distractors": [
+      "Tres sarmientos en una vid; y tres canastillos con pan sobre su propia cabeza",
+      "Doce manojos de trigo en el campo; y el sol, la luna y once estrellas en lo alto",
+      "Siete ríos que se secaban; y siete ovejas negras que pastaban junto a la orilla"
+    ]
+  },
+  {
+    "id": "jose-21",
+    "characterId": "jose",
+    "order": 21,
+    "question": "¿Quién recomendó al faraón llamar a José para interpretar sus sueños?",
+    "officialAnswer": "El copero del faraón.",
+    "citation": "Génesis 41:9-14",
+    "bibleHint": "Génesis 41",
+    "correctOption": "El copero del faraón",
+    "distractors": [
+      "El panadero del faraón",
+      "El jefe de la cárcel",
+      "Potifar, el oficial"
+    ]
+  },
+  {
+    "id": "jose-22",
+    "characterId": "jose",
+    "order": 22,
+    "question": "¿Qué interpretación dio José a los sueños del faraón?",
+    "officialAnswer": "Que vendrían siete años de abundancia seguidos de siete años de hambre.",
+    "citation": "Génesis 41:25-32",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Que vendrían siete años de abundancia seguidos de siete años de hambre",
+    "distractors": [
+      "Que vendrían siete años de guerra seguidos de siete años de cautiverio",
+      "Que vendrían tres años de lluvia seguidos de siete años de sequía total",
+      "Que morirían los rebaños egipcios y luego el Nilo se secaría para siempre"
+    ]
+  },
+  {
+    "id": "jose-23",
+    "characterId": "jose",
+    "order": 23,
+    "question": "¿Qué solución propuso José para enfrentar los años de hambre?",
+    "officialAnswer": "Recolectar y almacenar alimentos durante los siete años de abundancia para utilizarlos durante los siete años de escasez.",
+    "citation": "Génesis 41:33-36",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Almacenar alimentos en los años de abundancia para usarlos durante la escasez",
+    "distractors": [
+      "Comprar grano por adelantado en Canaán para guardarlo en las ciudades del Nilo",
+      "Construir canales de riego hacia el desierto para cultivar durante toda la sequía",
+      "Cobrar doble tributo de plata a los pueblos vecinos para importar comida después"
+    ]
+  },
+  {
+    "id": "jose-24",
+    "characterId": "jose",
+    "order": 24,
+    "question": "¿Qué cargo recibió José después de interpretar los sueños del faraón?",
+    "officialAnswer": "Fue nombrado gobernador de Egipto y encargado de administrar los alimentos del país.",
+    "citation": "Génesis 41:39-44",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Fue nombrado gobernador de Egipto y encargado de administrar los alimentos del país",
+    "distractors": [
+      "Fue nombrado sumo sacerdote de On y encargado de los templos principales de Egipto",
+      "Fue nombrado capitán de la guardia real y jefe de los carros de guerra del faraón",
+      "Fue nombrado embajador en Canaán para negociar la compra de trigo con los pueblos"
+    ]
+  },
+  {
+    "id": "jose-25",
+    "characterId": "jose",
+    "order": 25,
+    "question": "¿Qué nombre egipcio recibió José?",
+    "officialAnswer": "Zafnat-panea.",
+    "citation": "Génesis 41:45",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Zafnat-panea",
+    "distractors": [
+      "Beltsasar",
+      "Potifera",
+      "Abimelec"
+    ]
+  },
+  {
+    "id": "jose-26",
+    "characterId": "jose",
+    "order": 26,
+    "question": "¿Con quién se casó José en Egipto?",
+    "officialAnswer": "Con Asenat, hija de Potifera, sacerdote de On.",
+    "citation": "Génesis 41:45",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Con Asenat, hija de Potifera, sacerdote de On",
+    "distractors": [
+      "Con Séfora, hija de Jetro, sacerdote de Madián",
+      "Con Milca, hija de Harán, sobrina de Abraham",
+      "Con Agar, sierva egipcia de la casa de Sara"
+    ]
+  },
+  {
+    "id": "jose-27",
+    "characterId": "jose",
+    "order": 27,
+    "question": "¿Cómo se llamaron los dos hijos de José?",
+    "officialAnswer": "Manasés y Efraín.",
+    "citation": "Génesis 41:50-52",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Manasés y Efraín",
+    "distractors": [
+      "Simeón y Leví",
+      "Gersón y Eliezer",
+      "Pérez y Zera"
+    ]
+  },
+  {
+    "id": "jose-28",
+    "characterId": "jose",
+    "order": 28,
+    "question": "¿Cómo administró José los alimentos durante los años de abundancia y hambre?",
+    "officialAnswer": "Almacenó grandes cantidades de grano durante la abundancia y después distribuyó alimentos a los habitantes de Egipto y de otras tierras durante la hambruna.",
+    "citation": "Génesis 41:47-57",
+    "bibleHint": "Génesis 41",
+    "correctOption": "Almacenó grano en la abundancia y lo distribuyó en Egipto y otras tierras",
+    "distractors": [
+      "Exportó todo el trigo durante la abundancia para acumular oro en el palacio",
+      "Guardó la cosecha solo en la capital para venderla exclusivamente a los nobles",
+      "Entregó el alimento a los sacerdotes para que repartieran raciones al ejército"
+    ]
+  },
+  {
+    "id": "jose-29",
+    "characterId": "jose",
+    "order": 29,
+    "question": "¿Por qué los hermanos de José viajaron a Egipto?",
+    "officialAnswer": "Porque había hambre en Canaán y necesitaban comprar alimentos.",
+    "citation": "Génesis 42:1-3",
+    "bibleHint": "Génesis 42",
+    "correctOption": "Porque había hambre en Canaán y necesitaban comprar alimentos",
+    "distractors": [
+      "Porque Jacob los envió a buscar noticias de su hijo perdido",
+      "Porque el faraón los llamó para trabajar en los graneros reales",
+      "Porque huían de una guerra contra las ciudades de los filisteos"
+    ]
+  },
+  {
+    "id": "jose-30",
+    "characterId": "jose",
+    "order": 30,
+    "question": "¿Qué hizo José cuando reconoció a sus hermanos?",
+    "officialAnswer": "Los reconoció, pero fingió no conocerlos y los trató como extranjeros.",
+    "citation": "Génesis 42:7-9",
+    "bibleHint": "Génesis 42",
+    "correctOption": "Los reconoció, pero fingió no conocerlos y los trató como extranjeros",
+    "distractors": [
+      "Los abrazó de inmediato y les contó todo lo que había sufrido en Egipto",
+      "Los encarceló a todos por el resto de sus vidas sin revelarles su nombre",
+      "Les vendió el grano en secreto y los despidió sin decirles ni una palabra"
+    ]
+  },
+  {
+    "id": "jose-31",
+    "characterId": "jose",
+    "order": 31,
+    "question": "¿Qué exigió José a sus hermanos para demostrar que no eran espías?",
+    "officialAnswer": "Les exigió que llevaran a Benjamín a Egipto para comprobar la veracidad de sus palabras.",
+    "citation": "Génesis 42:15-20",
+    "bibleHint": "Génesis 42",
+    "correctOption": "Les exigió que llevaran a Benjamín a Egipto para comprobar la veracidad de sus palabras",
+    "distractors": [
+      "Les exigió que trajeran a Jacob con todos sus rebaños antes de venderles más alimento",
+      "Les exigió que devolvieran las veinte piezas de plata que recibieron al venderlo antes",
+      "Les exigió que trabajaran durante un año entero en la construcción de graneros reales"
+    ]
+  },
+  {
+    "id": "jose-32",
+    "characterId": "jose",
+    "order": 32,
+    "question": "¿Qué hizo José cuando vio nuevamente a Benjamín?",
+    "officialAnswer": "Se emocionó profundamente, se retiró para llorar y después compartió un banquete con sus hermanos.",
+    "citation": "Génesis 43:29-34",
+    "bibleHint": "Génesis 43",
+    "correctOption": "Se conmovió, se retiró a llorar y luego compartió un banquete con ellos",
+    "distractors": [
+      "Le reveló su identidad a solas y le ordenó guardar silencio ante los demás",
+      "Lo arrestó al instante para asustar a sus hermanos y probar su lealtad",
+      "Le devolvió la túnica de colores y le pidió que regresara con su padre"
+    ]
+  },
+  {
+    "id": "jose-33",
+    "characterId": "jose",
+    "order": 33,
+    "question": "¿Qué hizo José para poner a prueba a sus hermanos antes de revelar su identidad?",
+    "officialAnswer": "Ordenó colocar su copa de plata en el costal de Benjamín y luego acusarlo de robo.",
+    "citation": "Génesis 44:1-17",
+    "bibleHint": "Génesis 44",
+    "correctOption": "Ordenó colocar su copa de plata en el costal de Benjamín y luego acusarlo de robo",
+    "distractors": [
+      "Ordenó retener el grano de todos sus hermanos y exigirles que trabajaran como siervos",
+      "Ordenó acusar a Judá de conspiración contra el faraón y encerrarlo en la prisión real",
+      "Ordenó esconder su anillo de sello en el equipaje de Simeón para culparlo de traición"
+    ]
+  },
+  {
+    "id": "jose-34",
+    "characterId": "jose",
+    "order": 34,
+    "question": "¿Qué hizo Judá para evitar que Benjamín quedara como esclavo en Egipto?",
+    "officialAnswer": "Se ofreció a quedarse como esclavo en lugar de Benjamín.",
+    "citation": "Génesis 44:18-34",
+    "bibleHint": "Génesis 44",
+    "correctOption": "Se ofreció a quedarse como esclavo en lugar de Benjamín",
+    "distractors": [
+      "Ofreció pagar el doble del valor de la copa de plata",
+      "Intentó rescatar a Benjamín huyendo de noche hacia Canaán",
+      "Pidió que dejaran preso a Simeón en lugar de su hermano"
+    ]
+  },
+  {
+    "id": "jose-35",
+    "characterId": "jose",
+    "order": 35,
+    "question": "¿Cómo reveló José su verdadera identidad a sus hermanos?",
+    "officialAnswer": "Ordenó salir a todos los egipcios, lloró en voz alta y declaró: «Yo soy José».",
+    "citation": "Génesis 45:1-4",
+    "bibleHint": "Génesis 45",
+    "correctOption": "Ordenó salir a todos los egipcios, lloró en voz alta y declaró: «Yo soy José»",
+    "distractors": [
+      "Les envió una carta sellada con el anillo del faraón firmada con su nombre hebreo",
+      "Les mostró un retazo de su antigua túnica de colores durante el banquete del palacio",
+      "Reunió a toda la corte egipcia para proclamar delante del faraón quiénes eran ellos"
+    ]
+  },
+  {
+    "id": "jose-36",
+    "characterId": "jose",
+    "order": 36,
+    "question": "¿Qué explicación dio José sobre el propósito de Dios detrás de todo lo que había sufrido?",
+    "officialAnswer": "Declaró que Dios lo había enviado delante de ellos para preservar la vida y salvar a muchas personas durante la hambruna.",
+    "citation": "Génesis 45:5-8",
+    "bibleHint": "Génesis 45",
+    "correctOption": "Dijo que Dios lo envió delante de ellos para preservar la vida en la hambruna",
+    "distractors": [
+      "Dijo que Dios lo envió para conquistar Egipto y hacer reyes a sus descendientes",
+      "Dijo que Dios permitió su sufrimiento como castigo por el orgullo de su juventud",
+      "Dijo que Dios los trajo a Egipto para que pagaran con años de servicio su envidia"
+    ]
+  },
+  {
+    "id": "jose-37",
+    "characterId": "jose",
+    "order": 37,
+    "question": "¿Qué hizo José para que su padre Jacob pudiera trasladarse a Egipto?",
+    "officialAnswer": "Envió carros y provisiones para traer a Jacob y a toda su familia.",
+    "citation": "Génesis 45:9-23",
+    "bibleHint": "Génesis 45",
+    "correctOption": "Envió carros y provisiones para traer a Jacob y a toda su familia",
+    "distractors": [
+      "Viajó personalmente a Canaán con tropas para escoltar a su padre",
+      "Mandó construir un camino nuevo desde Hebrón hasta el río Nilo",
+      "Pidió a los comerciantes ismaelitas que llevaran a Jacob en camellos"
+    ]
+  },
+  {
+    "id": "jose-38",
+    "characterId": "jose",
+    "order": 38,
+    "question": "¿Cómo reaccionó Jacob al saber que José estaba vivo?",
+    "officialAnswer": "Al principio no podía creerlo, pero al ver los carros enviados por José recobró el ánimo y decidió ir a Egipto.",
+    "citation": "Génesis 45:25-28",
+    "bibleHint": "Génesis 45",
+    "correctOption": "No lo creyó al principio, pero al ver los carros recobró el ánimo y fue a Egipto",
+    "distractors": [
+      "Dijo que era una burla cruel y les prohibió a sus hijos regresar jamás a Egipto",
+      "Se alegró de inmediato, pero prefirió quedarse en Canaán y esperar allí a José",
+      "Dio orden de preparar un banquete en Hebrón antes de despedirse de sus rebaños"
+    ]
+  },
+  {
+    "id": "jose-39",
+    "characterId": "jose",
+    "order": 39,
+    "question": "¿Cómo recibió José a su padre cuando llegó a Egipto?",
+    "officialAnswer": "Fue a Gosén, se presentó ante él, lo abrazó y lloró largamente sobre su cuello.",
+    "citation": "Génesis 46:28-30",
+    "bibleHint": "Génesis 46",
+    "correctOption": "Fue a Gosén, se presentó ante él, lo abrazó y lloró largamente sobre su cuello",
+    "distractors": [
+      "Lo esperó en el palacio real sentado en su trono y le ordenó inclinarse primero",
+      "Envió a sus dos hijos a recibirlo en la frontera mientras él atendía los graneros",
+      "Salió hasta el río Nilo con cantos de fiesta para presentarlo ante el ejército real"
+    ]
+  },
+  {
+    "id": "jose-40",
+    "characterId": "jose",
+    "order": 40,
+    "question": "¿Qué hizo José para alimentar a su familia durante la hambruna?",
+    "officialAnswer": "Les proporcionó alimentos y les dio posesión de tierras en la región de Gosén.",
+    "citation": "Génesis 47:11-12",
+    "bibleHint": "Génesis 47",
+    "correctOption": "Les proporcionó alimentos y les dio posesión de tierras en la región de Gosén",
+    "distractors": [
+      "Les cedió una parte de su palacio para que vivieran junto a la corte del faraón",
+      "Les envió sacos de grano cada mes mientras permanecían en las tierras de Canaán",
+      "Les entregó oro y plata para que compraran alimentos a los mercaderes egipcios"
+    ]
+  },
+  {
+    "id": "jose-41",
+    "characterId": "jose",
+    "order": 41,
+    "question": "¿Qué bendición pronunció Jacob sobre los hijos de José?",
+    "officialAnswer": "Bendijo a Manasés y Efraín, cruzando sus manos para dar la bendición principal a Efraín, el menor.",
+    "citation": "Génesis 48:8-20",
+    "bibleHint": "Génesis 48",
+    "correctOption": "Cruzó sus manos para dar la bendición principal a Efraín, el menor, sobre Manasés",
+    "distractors": [
+      "Puso su mano derecha sobre Manasés, el mayor, y le otorgó la doble porción familiar",
+      "Bendijo solo a Efraín y dejó a Manasés fuera de la herencia entre las tribus",
+      "Pronunció una bendición igual para ambos sin dar preferencia a ninguno de los dos"
+    ]
+  },
+  {
+    "id": "jose-42",
+    "characterId": "jose",
+    "order": 42,
+    "question": "¿Qué pidió José a sus hermanos antes de morir?",
+    "officialAnswer": "Les pidió que, cuando Dios los visitara para sacarlos de Egipto, llevaran sus huesos a la tierra prometida.",
+    "citation": "Génesis 50:24-25",
+    "bibleHint": "Génesis 50",
+    "correctOption": "Que al salir de Egipto llevaran sus huesos a la tierra prometida",
+    "distractors": [
+      "Que repartieran sus riquezas de Egipto entre los ancianos de su tribu",
+      "Que enterraran su cuerpo de inmediato en una pirámide junto al Nilo",
+      "Que regresaran a Canaán antes de su muerte para vivir en Siquem"
+    ]
+  },
+  {
+    "id": "jose-43",
+    "characterId": "jose",
+    "order": 43,
+    "question": "¿Cómo demostró José que había perdonado a sus hermanos?",
+    "officialAnswer": "Los consoló, les aseguró que no debían temer y les prometió sustento a ellos y a sus familias.",
+    "citation": "Génesis 50:15-21",
+    "bibleHint": "Génesis 50",
+    "correctOption": "Los consoló, les aseguró que no debían temer y les prometió sustento a ellos y a sus familias",
+    "distractors": [
+      "Les perdonó la deuda de grano, pero los obligó a trabajar como siervos bajo el mando de Benjamín",
+      "Les devolvió sus antiguos rebaños y les pidió que regresaran de inmediato a vivir a Canaán",
+      "Les juró que no les haría daño, pero mandó apartar a sus familias fuera de la región de Gosén"
+    ]
+  }
+]

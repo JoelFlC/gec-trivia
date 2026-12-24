@@ -1,0 +1,587 @@
+[
+  {
+    "id": "eliseo-01",
+    "characterId": "eliseo",
+    "order": 1,
+    "question": "¿Quién fue Eliseo y de qué lugar era originario?",
+    "officialAnswer": "Fue hijo de Safat y era originario de Abel-mehola.",
+    "citation": "1 Reyes 19:16, 19",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Hijo de Safat, originario de Abel-mehola.",
+    "distractors": [
+      "Hijo de Hilcías, originario de Anatot.",
+      "Hijo de Amitai, originario de Gat-hefer.",
+      "Hijo de Amós, originario de Jerusalén."
+    ]
+  },
+  {
+    "id": "eliseo-02",
+    "characterId": "eliseo",
+    "order": 2,
+    "question": "¿Qué actividad realizaba Eliseo cuando Elías lo encontró?",
+    "officialAnswer": "Estaba arando la tierra con doce yuntas de bueyes delante de él.",
+    "citation": "1 Reyes 19:19",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Araba la tierra con doce yuntas de bueyes.",
+    "distractors": [
+      "Pastoreaba ovejas junto al arroyo Querit.",
+      "Recogía higos silvestres cerca del Jordán.",
+      "Trillaba trigo en el lagar de su familia."
+    ]
+  },
+  {
+    "id": "eliseo-03",
+    "characterId": "eliseo",
+    "order": 3,
+    "question": "¿Qué hizo Elías para llamar a Eliseo al ministerio profético?",
+    "officialAnswer": "Echó su manto sobre él como señal de su llamado.",
+    "citation": "1 Reyes 19:19",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Echó su manto sobre él como señal.",
+    "distractors": [
+      "Lo ungió con aceite delante de todos.",
+      "Le entregó su cayado en el camino.",
+      "Le impuso las manos junto al río."
+    ]
+  },
+  {
+    "id": "eliseo-04",
+    "characterId": "eliseo",
+    "order": 4,
+    "question": "¿Qué hizo Eliseo antes de seguir a Elías?",
+    "officialAnswer": "Se despidió de sus padres, sacrificó los bueyes, cocinó su carne y la repartió entre el pueblo.",
+    "citation": "1 Reyes 19:20-21",
+    "bibleHint": "1 Reyes 19",
+    "correctOption": "Se despidió de sus padres y ofreció los bueyes al pueblo.",
+    "distractors": [
+      "Vendió sus tierras y repartió el dinero a los pobres.",
+      "Ayunó cuarenta días y edificó un altar de piedra.",
+      "Se rasgó las vestiduras y purificó su casa."
+    ]
+  },
+  {
+    "id": "eliseo-05",
+    "characterId": "eliseo",
+    "order": 5,
+    "question": "¿Qué pidió Eliseo a Elías antes de que fuera llevado al cielo?",
+    "officialAnswer": "Pidió una doble porción de su espíritu.",
+    "citation": "2 Reyes 2:9",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Una doble porción de su espíritu.",
+    "distractors": [
+      "Poder para hacer descender fuego.",
+      "Su manto y su cayado de profeta.",
+      "Sabiduría para guiar a los reyes."
+    ]
+  },
+  {
+    "id": "eliseo-06",
+    "characterId": "eliseo",
+    "order": 6,
+    "question": "¿Qué sucedió cuando Eliseo golpeó las aguas del Jordán con el manto de Elías?",
+    "officialAnswer": "Las aguas se dividieron y Eliseo cruzó el río.",
+    "citation": "2 Reyes 2:13-14",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Las aguas se dividieron y cruzó el río.",
+    "distractors": [
+      "Las aguas brotaron con mucha fuerza.",
+      "El agua se volvió amarga al instante.",
+      "Un remolino secó el lecho del río."
+    ]
+  },
+  {
+    "id": "eliseo-07",
+    "characterId": "eliseo",
+    "order": 7,
+    "question": "¿Cómo reconocieron los hijos de los profetas que Eliseo había recibido el ministerio de Elías?",
+    "officialAnswer": "Se inclinaron delante de él y reconocieron que el espíritu de Elías reposaba sobre Eliseo.",
+    "citation": "2 Reyes 2:15",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Se inclinaron y reconocieron el espíritu de Elías en él.",
+    "distractors": [
+      "Vieron una nube luminosa reposar sobre su cabeza.",
+      "Escucharon una voz del cielo que lo confirmó.",
+      "Lo ungieron con aceite al regresar a Jericó."
+    ]
+  },
+  {
+    "id": "eliseo-08",
+    "characterId": "eliseo",
+    "order": 8,
+    "question": "¿Qué milagro realizó Eliseo con las aguas contaminadas de Jericó?",
+    "officialAnswer": "Echó sal en la fuente de las aguas y Dios las sanó.",
+    "citation": "2 Reyes 2:19-22",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Echó sal en la fuente y Dios sanó las aguas.",
+    "distractors": [
+      "Arrojó un madero al pozo y las endulzó.",
+      "Echó harina en el manantial y lo limpió.",
+      "Golpeó la roca y brotó agua cristalina."
+    ]
+  },
+  {
+    "id": "eliseo-09",
+    "characterId": "eliseo",
+    "order": 9,
+    "question": "¿Qué sucedió cuando unos muchachos se burlaron de Eliseo por su calvicie?",
+    "officialAnswer": "Dos osas salieron del monte y despedazaron a cuarenta y dos de aquellos muchachos.",
+    "citation": "2 Reyes 2:23-24",
+    "bibleHint": "2 Reyes 2",
+    "correctOption": "Dos osas salieron y despedazaron a cuarenta y dos.",
+    "distractors": [
+      "Un viento fuerte los dispersó por el desierto.",
+      "Fueron heridos de ceguera y huyeron a la ciudad.",
+      "Dos leones salieron del bosque y los espantaron."
+    ]
+  },
+  {
+    "id": "eliseo-10",
+    "characterId": "eliseo",
+    "order": 10,
+    "question": "¿Cómo ayudó Eliseo a los reyes de Israel, Judá y Edom cuando se quedaron sin agua en el desierto?",
+    "officialAnswer": "Anunció que Dios llenaría de agua el valle sin necesidad de viento ni lluvia, y el agua llegó conforme a su palabra.",
+    "citation": "2 Reyes 3:9-20",
+    "bibleHint": "2 Reyes 3",
+    "correctOption": "Anunció que Dios llenaría el valle de agua sin lluvia.",
+    "distractors": [
+      "Golpeó una peña con su cayado y brotó un manantial.",
+      "Oró por una tormenta que llenó el campamento.",
+      "Los guió hasta un oasis oculto en las montañas."
+    ]
+  },
+  {
+    "id": "eliseo-11",
+    "characterId": "eliseo",
+    "order": 11,
+    "question": "¿Qué milagro realizó Eliseo para ayudar a una viuda que tenía deudas?",
+    "officialAnswer": "Multiplicó el aceite de una vasija para que pudiera llenar muchos recipientes, vender el aceite y pagar sus deudas.",
+    "citation": "2 Reyes 4:1-7",
+    "bibleHint": "2 Reyes 4",
+    "correctOption": "Multiplicó el aceite para llenar vasijas y pagar deudas.",
+    "distractors": [
+      "Multiplicó su harina y aceite hasta el fin del año.",
+      "Multiplicó el trigo de su casa para poder venderlo.",
+      "Hizo aparecer monedas de plata dentro de su tinaja."
+    ]
+  },
+  {
+    "id": "eliseo-12",
+    "characterId": "eliseo",
+    "order": 12,
+    "question": "¿Qué mujer recibió a Eliseo en Sunem y le preparó una habitación?",
+    "officialAnswer": "Una mujer sunamita importante, que mostró hospitalidad al profeta.",
+    "citation": "2 Reyes 4:8-10",
+    "bibleHint": "2 Reyes 4",
+    "correctOption": "Una mujer sunamita importante y hospitalaria.",
+    "distractors": [
+      "Una viuda pobre de Sarepta con un solo hijo.",
+      "La esposa del criado Giezi en la ciudad.",
+      "Una profetisa anciana que vivía en Betel."
+    ]
+  },
+  {
+    "id": "eliseo-13",
+    "characterId": "eliseo",
+    "order": 13,
+    "question": "¿Qué promesa recibió la mujer sunamita por su hospitalidad?",
+    "officialAnswer": "Eliseo anunció que tendría un hijo a pesar de que su marido era anciano.",
+    "citation": "2 Reyes 4:11-17",
+    "bibleHint": "2 Reyes 4",
+    "correctOption": "Que tendría un hijo pese a la vejez de su marido.",
+    "distractors": [
+      "Que nunca faltaría harina ni aceite en su hogar.",
+      "Que sus tierras darían doble cosecha aquel año.",
+      "Que su familia quedaría libre de toda guerra."
+    ]
+  },
+  {
+    "id": "eliseo-14",
+    "characterId": "eliseo",
+    "order": 14,
+    "question": "¿Qué sucedió con el hijo de la mujer sunamita?",
+    "officialAnswer": "El niño enfermó repentinamente y murió en el regazo de su madre.",
+    "citation": "2 Reyes 4:18-20",
+    "bibleHint": "2 Reyes 4",
+    "correctOption": "Enfermó de repente y murió en el regazo materno.",
+    "distractors": [
+      "Fue llevado cautivo por soldados de Siria.",
+      "Se perdió en el campo durante la siega del trigo.",
+      "Fue mordido por una serpiente en el desierto."
+    ]
+  },
+  {
+    "id": "eliseo-15",
+    "characterId": "eliseo",
+    "order": 15,
+    "question": "¿Cómo intervino Eliseo para devolverle la vida al hijo de la sunamita?",
+    "officialAnswer": "Oró a Jehová, se tendió sobre el niño y este volvió a la vida.",
+    "citation": "2 Reyes 4:32-37",
+    "bibleHint": "2 Reyes 4",
+    "correctOption": "Oró a Jehová, se tendió sobre el niño y revivió.",
+    "distractors": [
+      "Le dio a beber agua bendita del río Jordán.",
+      "Ungió su frente con aceite junto a la cama.",
+      "Llamó a los ancianos para orar en el aposento."
+    ]
+  },
+  {
+    "id": "eliseo-16",
+    "characterId": "eliseo",
+    "order": 16,
+    "question": "¿Qué hizo Eliseo para quitar el veneno de una olla de comida?",
+    "officialAnswer": "Echó harina en la olla y eliminó el daño de la comida.",
+    "citation": "2 Reyes 4:38-41",
+    "bibleHint": "2 Reyes 4",
+    "correctOption": "Echó harina en la olla y quitó el daño.",
+    "distractors": [
+      "Arrojó sal en el caldo y lo purificó.",
+      "Sumergió un palo verde en el potaje.",
+      "Añadió aceite y oró sobre la vasija."
+    ]
+  },
+  {
+    "id": "eliseo-17",
+    "characterId": "eliseo",
+    "order": 17,
+    "question": "¿Cómo multiplicó Eliseo veinte panes de cebada?",
+    "officialAnswer": "Ordenó repartirlos entre cien hombres y, por intervención de Dios, todos comieron y sobró alimento.",
+    "citation": "2 Reyes 4:42-44",
+    "bibleHint": "2 Reyes 4",
+    "correctOption": "Los repartió entre cien hombres y sobró comida.",
+    "distractors": [
+      "Los partió sobre un altar ante el rey de Israel.",
+      "Los guardó en una tinaja que nunca se vació.",
+      "Los repartió entre mil soldados en el campamento."
+    ]
+  },
+  {
+    "id": "eliseo-18",
+    "characterId": "eliseo",
+    "order": 18,
+    "question": "¿Quién era Naamán y qué enfermedad padecía?",
+    "officialAnswer": "Era general del ejército del rey de Siria y padecía lepra.",
+    "citation": "2 Reyes 5:1",
+    "bibleHint": "2 Reyes 5",
+    "correctOption": "General del ejército sirio que padecía lepra.",
+    "distractors": [
+      "Gobernador de Samaria que estaba paralítico.",
+      "Consejero del rey de Judá que estaba ciego.",
+      "Capitán filisteo que sufría fiebre grave."
+    ]
+  },
+  {
+    "id": "eliseo-19",
+    "characterId": "eliseo",
+    "order": 19,
+    "question": "¿Cómo llegó Naamán a conocer al profeta Eliseo?",
+    "officialAnswer": "Una muchacha israelita que servía a su esposa le habló del profeta que podía ayudarlo.",
+    "citation": "2 Reyes 5:2-6",
+    "bibleHint": "2 Reyes 5",
+    "correctOption": "Una muchacha israelita cautiva le habló de él.",
+    "distractors": [
+      "Un mercader de Samaria le envió un mensaje.",
+      "El propio rey de Israel lo visitó en Siria.",
+      "El criado Giezi fue a buscarlo a su palacio."
+    ]
+  },
+  {
+    "id": "eliseo-20",
+    "characterId": "eliseo",
+    "order": 20,
+    "question": "¿Qué instrucciones le dio Eliseo a Naamán para que fuera sanado?",
+    "officialAnswer": "Le ordenó lavarse siete veces en el río Jordán.",
+    "citation": "2 Reyes 5:9-10",
+    "bibleHint": "2 Reyes 5",
+    "correctOption": "Lavarse siete veces en el río Jordán.",
+    "distractors": [
+      "Bañarse en los ríos Abana y Farfar.",
+      "Ayunar siete días fuera del campamento.",
+      "Ofrecer un sacrificio en el monte Carmelo."
+    ]
+  },
+  {
+    "id": "eliseo-21",
+    "characterId": "eliseo",
+    "order": 21,
+    "question": "¿Por qué Naamán se enojó inicialmente con las instrucciones de Eliseo?",
+    "officialAnswer": "Porque esperaba que el profeta saliera a recibirlo, invocara a Dios y realizara un acto extraordinario.",
+    "citation": "2 Reyes 5:11-12",
+    "bibleHint": "2 Reyes 5",
+    "correctOption": "Esperaba que saliera e hiciera un acto extraordinario.",
+    "distractors": [
+      "Pensó que debía pagar un alto tributo al templo.",
+      "Creyó que el profeta no tenía poder para sanarlo.",
+      "Quería regresar a Siria antes del día de reposo."
+    ]
+  },
+  {
+    "id": "eliseo-22",
+    "characterId": "eliseo",
+    "order": 22,
+    "question": "¿Qué sucedió cuando Naamán obedeció y se sumergió siete veces en el Jordán?",
+    "officialAnswer": "Su carne quedó limpia y fue sanado de la lepra.",
+    "citation": "2 Reyes 5:13-14",
+    "bibleHint": "2 Reyes 5",
+    "correctOption": "Su carne quedó limpia y sanó de la lepra.",
+    "distractors": [
+      "Solo desaparecieron las llagas de su rostro.",
+      "Tuvo que esperar un mes para quedar sano.",
+      "El río se tiñó de rojo como señal de Dios."
+    ]
+  },
+  {
+    "id": "eliseo-23",
+    "characterId": "eliseo",
+    "order": 23,
+    "question": "¿Qué hizo Naamán después de ser sanado?",
+    "officialAnswer": "Regresó a Eliseo, reconoció que no había otro Dios sino el Dios de Israel y ofreció un regalo que el profeta rechazó.",
+    "citation": "2 Reyes 5:15-17",
+    "bibleHint": "2 Reyes 5",
+    "correctOption": "Reconoció al Dios de Israel y Eliseo rechazó su regalo.",
+    "distractors": [
+      "Se quedó en Samaria como siervo del profeta.",
+      "Entregó todo su oro y plata a los sacerdotes.",
+      "Mandó levantar un altar junto al río Jordán."
+    ]
+  },
+  {
+    "id": "eliseo-24",
+    "characterId": "eliseo",
+    "order": 24,
+    "question": "¿Por qué fue castigado Giezi, el criado de Eliseo?",
+    "officialAnswer": "Porque engañó a Naamán para obtener dinero y vestidos, mintiendo después a Eliseo. Como consecuencia, la lepra de Naamán se le pegó a él.",
+    "citation": "2 Reyes 5:20-27",
+    "bibleHint": "2 Reyes 5",
+    "correctOption": "Engañó a Naamán por dinero y ropa, y mintió a Eliseo.",
+    "distractors": [
+      "Robó el manto de Elías y huyó hacia Damasco.",
+      "Se negó a llevar el recado al general Naamán.",
+      "Aceptó adoración de los sirios en el camino."
+    ]
+  },
+  {
+    "id": "eliseo-25",
+    "characterId": "eliseo",
+    "order": 25,
+    "question": "¿Qué milagro realizó Eliseo cuando un hijo de los profetas perdió un hacha en el río?",
+    "officialAnswer": "Hizo flotar el hierro del hacha después de arrojar un palo al agua.",
+    "citation": "2 Reyes 6:1-7",
+    "bibleHint": "2 Reyes 6",
+    "correctOption": "Arrojó un palo al agua y el hierro flotó.",
+    "distractors": [
+      "Dividió el río y la recogieron del fondo.",
+      "Golpeó la orilla y el hacha salió disparada.",
+      "Oró y el agua se secó hasta dejarla visible."
+    ]
+  },
+  {
+    "id": "eliseo-26",
+    "characterId": "eliseo",
+    "order": 26,
+    "question": "¿Cómo ayudó Eliseo al rey de Israel frente a los planes militares de Siria?",
+    "officialAnswer": "Reveló repetidamente los lugares donde el ejército sirio planeaba atacar, frustrando sus emboscadas.",
+    "citation": "2 Reyes 6:8-12",
+    "bibleHint": "2 Reyes 6",
+    "correctOption": "Reveló los sitios donde Siria planeaba emboscar.",
+    "distractors": [
+      "Lideró personalmente el ejército en la frontera.",
+      "Enviaba cartas secretas al general de Damasco.",
+      "Derribó con fuego los carros de guerra sirios."
+    ]
+  },
+  {
+    "id": "eliseo-27",
+    "characterId": "eliseo",
+    "order": 27,
+    "question": "¿Qué sucedió cuando el ejército sirio rodeó la ciudad donde estaba Eliseo?",
+    "officialAnswer": "Dios abrió los ojos del criado de Eliseo y este vio el monte lleno de caballos y carros de fuego alrededor del profeta.",
+    "citation": "2 Reyes 6:13-17",
+    "bibleHint": "2 Reyes 6",
+    "correctOption": "Su criado vio caballos y carros de fuego en el monte.",
+    "distractors": [
+      "Un ángel derribó las murallas durante la noche.",
+      "Los sirios huyeron al oír un trueno del cielo.",
+      "Eliseo escapó en un carro de viento hacia Betel."
+    ]
+  },
+  {
+    "id": "eliseo-28",
+    "characterId": "eliseo",
+    "order": 28,
+    "question": "¿Cómo hizo Eliseo para que el ejército sirio quedara temporalmente ciego?",
+    "officialAnswer": "Oró a Dios y pidió que los soldados fueran heridos de ceguera, después los condujo hasta Samaria.",
+    "citation": "2 Reyes 6:18-19",
+    "bibleHint": "2 Reyes 6",
+    "correctOption": "Oró por ceguera sobre ellos y los llevó a Samaria.",
+    "distractors": [
+      "Lanzó ceniza al viento frente al campamento.",
+      "Invocó una densa oscuridad durante tres días.",
+      "Extendió su manto y cegó a los capitanes."
+    ]
+  },
+  {
+    "id": "eliseo-29",
+    "characterId": "eliseo",
+    "order": 29,
+    "question": "¿Qué hizo Eliseo con los soldados sirios después de llevarlos a Samaria?",
+    "officialAnswer": "Pidió al rey de Israel que les diera comida y bebida y después los dejó regresar a su tierra.",
+    "citation": "2 Reyes 6:20-23",
+    "bibleHint": "2 Reyes 6",
+    "correctOption": "Pidió darles comida y bebida, y los dejó volver.",
+    "distractors": [
+      "Los encarceló hasta firmar la paz con Siria.",
+      "Ordenó al rey ejecutarlos junto a la muralla.",
+      "Los envió como siervos para reparar el templo."
+    ]
+  },
+  {
+    "id": "eliseo-30",
+    "characterId": "eliseo",
+    "order": 30,
+    "question": "¿Qué sucedió durante el sitio de Samaria por parte del ejército sirio?",
+    "officialAnswer": "La ciudad sufrió una terrible hambruna, pero Dios intervino y liberó a Samaria.",
+    "citation": "2 Reyes 6:24–7:20",
+    "bibleHint": "2 Reyes 6–7",
+    "correctOption": "Hubo terrible hambruna, pero Dios liberó a Samaria.",
+    "distractors": [
+      "La ciudad se rindió sin pelear ante los sirios.",
+      "Samaria fue destruida y llevada al cautiverio.",
+      "El rey de Israel pactó alianza con los filisteos."
+    ]
+  },
+  {
+    "id": "eliseo-31",
+    "characterId": "eliseo",
+    "order": 31,
+    "question": "¿Qué profecía anunció Eliseo sobre el fin del hambre en Samaria?",
+    "officialAnswer": "Anunció que al día siguiente habría abundancia de alimentos y que los precios bajarían considerablemente.",
+    "citation": "2 Reyes 7:1",
+    "bibleHint": "2 Reyes 7",
+    "correctOption": "Que al día siguiente habría abundancia de alimentos.",
+    "distractors": [
+      "Que en siete años terminarían las malas cosechas.",
+      "Que llovería maná sobre los muros de la ciudad.",
+      "Que Egipto enviaría caravanas llenas de trigo."
+    ]
+  },
+  {
+    "id": "eliseo-32",
+    "characterId": "eliseo",
+    "order": 32,
+    "question": "¿Cómo descubrieron cuatro leprosos que el ejército sirio había abandonado su campamento?",
+    "officialAnswer": "Al llegar al campamento encontraron que los sirios habían huido, dejando sus pertenencias, alimentos y provisiones.",
+    "citation": "2 Reyes 7:3-8",
+    "bibleHint": "2 Reyes 7",
+    "correctOption": "Fueron al campamento y lo hallaron abandonado con víveres.",
+    "distractors": [
+      "Escucharon a un mensajero gritar desde la muralla.",
+      "Vieron señales de humo encendidas desde el monte.",
+      "Eliseo les mostró una visión durante la noche."
+    ]
+  },
+  {
+    "id": "eliseo-33",
+    "characterId": "eliseo",
+    "order": 33,
+    "question": "¿Cómo se cumplió la profecía de Eliseo sobre la abundancia de alimentos en Samaria?",
+    "officialAnswer": "El pueblo salió y saqueó el campamento sirio, consiguiendo alimentos conforme a lo anunciado.",
+    "citation": "2 Reyes 7:16-20",
+    "bibleHint": "2 Reyes 7",
+    "correctOption": "El pueblo saqueó el campamento sirio y obtuvo comida.",
+    "distractors": [
+      "Los mercaderes de Fenicia trajeron naves con grano.",
+      "El rey abrió los graneros secretos del palacio.",
+      "Crecieron espigas de trigo en el valle tras la lluvia."
+    ]
+  },
+  {
+    "id": "eliseo-34",
+    "characterId": "eliseo",
+    "order": 34,
+    "question": "¿Qué hizo Eliseo para que la mujer sunamita recuperara sus propiedades?",
+    "officialAnswer": "Le indicó que regresara de la tierra de los filisteos y pidió al rey que le restituyera sus bienes y los frutos de sus tierras.",
+    "citation": "2 Reyes 8:1-6",
+    "bibleHint": "2 Reyes 8",
+    "correctOption": "Le dijo que volviera y pidió restituir sus bienes.",
+    "distractors": [
+      "Compró las tierras con plata que recibió de Naamán.",
+      "Dictó una sentencia en la puerta de la ciudad.",
+      "La envió a vivir a Samaria junto a su familia."
+    ]
+  },
+  {
+    "id": "eliseo-35",
+    "characterId": "eliseo",
+    "order": 35,
+    "question": "¿Qué anunció Eliseo sobre Hazael y el futuro sufrimiento de Israel?",
+    "officialAnswer": "Anunció que Hazael sería rey de Siria y que causaría grandes sufrimientos al pueblo de Israel.",
+    "citation": "2 Reyes 8:7-15",
+    "bibleHint": "2 Reyes 8",
+    "correctOption": "Que sería rey de Siria y haría sufrir a Israel.",
+    "distractors": [
+      "Que haría alianza de paz con el rey de Israel.",
+      "Que moriría en batalla antes de llegar al trono.",
+      "Que sería llevado cautivo por los babilonios."
+    ]
+  },
+  {
+    "id": "eliseo-36",
+    "characterId": "eliseo",
+    "order": 36,
+    "question": "¿Qué hizo Eliseo cuando el rey Joás de Israel fue a visitarlo durante su enfermedad?",
+    "officialAnswer": "Le indicó que tomara un arco y unas flechas y que disparara hacia el oriente como señal de victoria sobre Siria.",
+    "citation": "2 Reyes 13:14-17",
+    "bibleHint": "2 Reyes 13",
+    "correctOption": "Le ordenó disparar flechas al oriente como señal.",
+    "distractors": [
+      "Lo ungió con aceite para vencer a los filisteos.",
+      "Le pidió romper su espada delante de los nobles.",
+      "Le mandó construir un altar de piedras en Samaria."
+    ]
+  },
+  {
+    "id": "eliseo-37",
+    "characterId": "eliseo",
+    "order": 37,
+    "question": "¿Qué profecía realizó Eliseo utilizando las flechas?",
+    "officialAnswer": "Ordenó golpear el suelo con las flechas para representar las victorias sobre Siria. Joás golpeó tres veces y el profeta le anunció tres victorias.",
+    "citation": "2 Reyes 13:18-19",
+    "bibleHint": "2 Reyes 13",
+    "correctOption": "Joás golpeó el suelo tres veces: anunció tres victorias.",
+    "distractors": [
+      "Joás rompió cinco flechas: anunció cinco años de paz.",
+      "Joás lanzó una flecha: anunció una sola batalla.",
+      "Joás clavó siete flechas: anunció siete victorias."
+    ]
+  },
+  {
+    "id": "eliseo-38",
+    "characterId": "eliseo",
+    "order": 38,
+    "question": "¿Qué ocurrió cuando un cadáver fue arrojado en la tumba de Eliseo?",
+    "officialAnswer": "Cuando el cadáver tocó los huesos de Eliseo, el hombre revivió y se levantó.",
+    "citation": "2 Reyes 13:20-21",
+    "bibleHint": "2 Reyes 13",
+    "correctOption": "Al tocar sus huesos, el hombre revivió y se levantó.",
+    "distractors": [
+      "Un resplandor cubrió la cueva y espantó a todos.",
+      "La piedra del sepulcro se partió en dos mitades.",
+      "El cadáver desapareció sin dejar rastro alguno."
+    ]
+  },
+  {
+    "id": "eliseo-39",
+    "characterId": "eliseo",
+    "order": 39,
+    "question": "¿Cómo terminó la vida ministerial de Eliseo?",
+    "officialAnswer": "Murió después de haber servido como profeta de Dios durante muchos años; su muerte es relatada en el contexto de la guerra entre Israel y Siria.",
+    "citation": "2 Reyes 13:14-20",
+    "bibleHint": "2 Reyes 13",
+    "correctOption": "Murió tras muchos años como profeta, en guerra con Siria.",
+    "distractors": [
+      "Subió al cielo en un carro de fuego como Elías.",
+      "Murió en batalla defendiendo las puertas de Samaria.",
+      "Desapareció en el desierto tras ungir al rey Jehú."
+    ]
+  }
+]

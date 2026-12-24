@@ -1,0 +1,797 @@
+[
+  {
+    "id": "moises-01",
+    "characterId": "moises",
+    "order": 1,
+    "question": "¿Quiénes fueron los padres de Moisés?",
+    "officialAnswer": "Amram y Jocabed, de la tribu de Leví.",
+    "citation": "Éxodo 6:20",
+    "bibleHint": "Éxodo 6",
+    "correctOption": "Amram y Jocabed, de la tribu de Leví",
+    "distractors": [
+      "Elcana y Ana, de la tribu de Efraín",
+      "Manoa y su esposa, de la tribu de Dan",
+      "Zacarías y Elisabet, de la tribu de Leví"
+    ]
+  },
+  {
+    "id": "moises-02",
+    "characterId": "moises",
+    "order": 2,
+    "question": "¿Por qué la madre de Moisés lo escondió durante sus primeros meses de vida?",
+    "officialAnswer": "Porque el faraón había ordenado arrojar al río a todos los niños hebreos varones recién nacidos.",
+    "citation": "Éxodo 1:22; 2:1-3",
+    "bibleHint": "Éxodo 1–2",
+    "correctOption": "El faraón ordenó arrojar al río a los recién nacidos hebreos",
+    "distractors": [
+      "El faraón exigía entregarlos como siervos en el palacio",
+      "Los egipcios planeaban expulsar a la tribu de Leví",
+      "Una plaga azotaba a todos los niños pequeños de Gosén"
+    ]
+  },
+  {
+    "id": "moises-03",
+    "characterId": "moises",
+    "order": 3,
+    "question": "¿Cómo fue salvado Moisés de morir en el río Nilo?",
+    "officialAnswer": "Su madre lo colocó en una arquilla de juncos y lo dejó entre los juncos junto a la orilla del río.",
+    "citation": "Éxodo 2:3",
+    "bibleHint": "Éxodo 2",
+    "correctOption": "Lo pusieron en una arquilla entre los juncos del río",
+    "distractors": [
+      "Lo llevaron oculto de noche hasta la tierra de Madián",
+      "Una partera hebrea lo escondió dentro de su casa",
+      "Su padre lo llevó en secreto al templo de Gosén"
+    ]
+  },
+  {
+    "id": "moises-04",
+    "characterId": "moises",
+    "order": 4,
+    "question": "¿Quién encontró a Moisés en el río?",
+    "officialAnswer": "La hija del faraón, quien tuvo compasión de él y lo adoptó como hijo.",
+    "citation": "Éxodo 2:5-10",
+    "bibleHint": "Éxodo 2",
+    "correctOption": "La hija del faraón",
+    "distractors": [
+      "La esposa del faraón",
+      "Una partera de Gosén",
+      "Un sacerdote del Nilo"
+    ]
+  },
+  {
+    "id": "moises-05",
+    "characterId": "moises",
+    "order": 5,
+    "question": "¿Quién cuidó de Moisés durante su infancia?",
+    "officialAnswer": "Su propia madre, Jocabed, fue contratada para amamantarlo.",
+    "citation": "Éxodo 2:7-9",
+    "bibleHint": "Éxodo 2",
+    "correctOption": "Su propia madre, Jocabed",
+    "distractors": [
+      "La nodriza del palacio",
+      "Su hermana mayor, María",
+      "La hija mayor de Jetro"
+    ]
+  },
+  {
+    "id": "moises-06",
+    "characterId": "moises",
+    "order": 6,
+    "question": "¿Qué hizo Moisés cuando vio a un egipcio golpeando a un hebreo?",
+    "officialAnswer": "Mató al egipcio y escondió su cuerpo en la arena.",
+    "citation": "Éxodo 2:11-12",
+    "bibleHint": "Éxodo 2",
+    "correctOption": "Mató al egipcio y lo escondió en la arena",
+    "distractors": [
+      "Lo llevó preso ante los ancianos hebreos",
+      "Pagó un rescate para liberar al hebreo",
+      "Lo denunció delante del palacio real"
+    ]
+  },
+  {
+    "id": "moises-07",
+    "characterId": "moises",
+    "order": 7,
+    "question": "¿Por qué Moisés huyó de Egipto?",
+    "officialAnswer": "Porque el faraón se enteró de que había matado al egipcio y procuraba matarlo.",
+    "citation": "Éxodo 2:13-15",
+    "bibleHint": "Éxodo 2",
+    "correctOption": "El faraón supo del crimen y procuraba matarlo",
+    "distractors": [
+      "Los hebreos lo expulsaron del campamento",
+      "Una gran hambruna azotó la tierra de Gosén",
+      "Dios le ordenó ir a predicar en Madián"
+    ]
+  },
+  {
+    "id": "moises-08",
+    "characterId": "moises",
+    "order": 8,
+    "question": "¿A qué tierra huyó Moisés?",
+    "officialAnswer": "A la tierra de Madián.",
+    "citation": "Éxodo 2:15",
+    "bibleHint": "Éxodo 2",
+    "correctOption": "A la tierra de Madián",
+    "distractors": [
+      "A la tierra de Canaán",
+      "A la tierra de Moab",
+      "A la tierra de Edom"
+    ]
+  },
+  {
+    "id": "moises-09",
+    "characterId": "moises",
+    "order": 9,
+    "question": "¿A quién conoció Moisés en Madián y con quién se casó?",
+    "officialAnswer": "Conoció a las hijas de Reuel, entre ellas Séfora, con quien posteriormente se casó.",
+    "citation": "Éxodo 2:16-22",
+    "bibleHint": "Éxodo 2",
+    "correctOption": "A las hijas de Reuel, y se casó con Séfora",
+    "distractors": [
+      "A las hijas de Labán, y se casó con Raquel",
+      "A las hijas de Noemí, y se casó con Rut",
+      "A las hijas de Nacor, y se casó con Rebeca"
+    ]
+  },
+  {
+    "id": "moises-10",
+    "characterId": "moises",
+    "order": 10,
+    "question": "¿Cuáles fueron los nombres de los hijos de Moisés?",
+    "officialAnswer": "Gersón y Eliezer.",
+    "citation": "Éxodo 18:3-4",
+    "bibleHint": "Éxodo 18",
+    "correctOption": "Gersón y Eliezer",
+    "distractors": [
+      "Nadab y Abiú",
+      "Hofni y Finees",
+      "Efraín y Manasés"
+    ]
+  },
+  {
+    "id": "moises-11",
+    "characterId": "moises",
+    "order": 11,
+    "question": "¿Cómo se manifestó Dios a Moisés en el monte Horeb?",
+    "officialAnswer": "Por medio de una zarza que ardía en fuego, pero no se consumía.",
+    "citation": "Éxodo 3:1-6",
+    "bibleHint": "Éxodo 3",
+    "correctOption": "En una zarza que ardía sin consumirse",
+    "distractors": [
+      "En un silbo apacible tras el viento",
+      "En una columna de nube y gran trueno",
+      "En un sueño nocturno con una escalera"
+    ]
+  },
+  {
+    "id": "moises-12",
+    "characterId": "moises",
+    "order": 12,
+    "question": "¿Qué misión le encargó Dios a Moisés desde la zarza ardiente?",
+    "officialAnswer": "Sacar al pueblo de Israel de Egipto y conducirlo hacia la tierra prometida.",
+    "citation": "Éxodo 3:7-10",
+    "bibleHint": "Éxodo 3",
+    "correctOption": "Sacar a Israel de Egipto hacia la tierra prometida",
+    "distractors": [
+      "Edificar un altar eterno en el monte Horeb",
+      "Coronar a Aarón como primer rey de Israel",
+      "Escribir la historia de Abraham y sus hijos"
+    ]
+  },
+  {
+    "id": "moises-13",
+    "characterId": "moises",
+    "order": 13,
+    "question": "¿Qué nombre reveló Dios a Moisés cuando este preguntó cómo debía presentarlo ante Israel?",
+    "officialAnswer": "«YO SOY EL QUE SOY».",
+    "citation": "Éxodo 3:13-15",
+    "bibleHint": "Éxodo 3",
+    "correctOption": "«YO SOY EL QUE SOY»",
+    "distractors": [
+      "«EL DIOS DE LOS EJÉRCITOS»",
+      "«EL SANTO DE ISRAEL»",
+      "«EL REY DE TODA LA TIERRA»"
+    ]
+  },
+  {
+    "id": "moises-14",
+    "characterId": "moises",
+    "order": 14,
+    "question": "¿Qué señales milagrosas le dio Dios a Moisés para demostrar su autoridad?",
+    "officialAnswer": "La vara convertida en serpiente, la mano que se volvió leprosa y después fue sanada, y el agua del río convertida en sangre.",
+    "citation": "Éxodo 4:1-9",
+    "bibleHint": "Éxodo 4",
+    "correctOption": "Vara en serpiente, mano leprosa y agua en sangre",
+    "distractors": [
+      "Fuego del cielo, nube espesa y maná del desierto",
+      "Vara florecida, agua de la roca y viento oriental",
+      "Granizo fuerte, langostas y tinieblas densas"
+    ]
+  },
+  {
+    "id": "moises-15",
+    "characterId": "moises",
+    "order": 15,
+    "question": "¿Quién acompañó a Moisés como portavoz ante el faraón?",
+    "officialAnswer": "Su hermano Aarón.",
+    "citation": "Éxodo 4:10-16",
+    "bibleHint": "Éxodo 4",
+    "correctOption": "Su hermano Aarón",
+    "distractors": [
+      "Su primo Hur",
+      "Su siervo Josué",
+      "Su suegro Jetro"
+    ]
+  },
+  {
+    "id": "moises-16",
+    "characterId": "moises",
+    "order": 16,
+    "question": "¿Qué hizo Moisés cuando regresó a Egipto?",
+    "officialAnswer": "Se reunió con Aarón, habló con los ancianos de Israel y les comunicó las palabras y señales que Dios le había dado.",
+    "citation": "Éxodo 4:27-31",
+    "bibleHint": "Éxodo 4",
+    "correctOption": "Reunió a Aarón y los ancianos y les dio las señales",
+    "distractors": [
+      "Construyó un altar secreto en la tierra de Gosén",
+      "Entró solo al palacio para retar al faraón",
+      "Organizó en secreto un ejército entre los levitas"
+    ]
+  },
+  {
+    "id": "moises-17",
+    "characterId": "moises",
+    "order": 17,
+    "question": "¿Cómo reaccionó el faraón cuando Moisés le pidió que dejara salir a Israel?",
+    "officialAnswer": "Se negó y aumentó las cargas de trabajo de los israelitas.",
+    "citation": "Éxodo 5:1-9",
+    "bibleHint": "Éxodo 5",
+    "correctOption": "Se negó y aumentó las cargas de trabajo",
+    "distractors": [
+      "Aceptó dejarlos ir solo tres días al desierto",
+      "Ordenó encarcelar a Moisés y Aarón en palacio",
+      "Convocó a los sabios para pactar un rescate"
+    ]
+  },
+  {
+    "id": "moises-18",
+    "characterId": "moises",
+    "order": 18,
+    "question": "¿Cuáles fueron las diez plagas que Dios envió sobre Egipto?",
+    "officialAnswer": "1. Agua convertida en sangre.\n2. Ranas.\n3. Piojos o mosquitos.\n4. Moscas.\n5. Peste sobre el ganado.\n6. Úlceras.\n7. Granizo.\n8. Langostas.\n9. Tinieblas.\n10. Muerte de los primogénitos.",
+    "citation": "Éxodo 7–12",
+    "bibleHint": "Éxodo 7–12",
+    "correctOption": "Sangre, ranas, piojos, moscas, peste, úlceras, granizo, langostas, tinieblas y primogénitos",
+    "distractors": [
+      "Sangre, serpientes, piojos, abejas, sequía, lepra, granizo, langostas, fuego y primogénitos",
+      "Agua amarga, ranas, pulgas, moscas, peste, fiebre, viento, orugas, tinieblas y terremoto",
+      "Sangre, ranas, avispas, moscas, peste, úlceras, ceniza, langostas, lluvia y primogénitos"
+    ]
+  },
+  {
+    "id": "moises-19",
+    "characterId": "moises",
+    "order": 19,
+    "question": "¿Qué instrucciones recibió Israel para celebrar la primera Pascua?",
+    "officialAnswer": "Sacrificar un cordero sin defecto, colocar su sangre en los postes y dinteles de las puertas y comerlo con panes sin levadura y hierbas amargas.",
+    "citation": "Éxodo 12:1-14",
+    "bibleHint": "Éxodo 12",
+    "correctOption": "Sacrificar un cordero, marcar la puerta y comer sin levadura",
+    "distractors": [
+      "Ayunar tres días, ungir la frente y encender lámparas",
+      "Ofrecer un becerro, quemar incienso y tocar trompetas",
+      "Recoger gavillas, lavar las ropas y velar en el templo"
+    ]
+  },
+  {
+    "id": "moises-20",
+    "characterId": "moises",
+    "order": 20,
+    "question": "¿Qué provocó finalmente que el faraón permitiera salir a Israel?",
+    "officialAnswer": "La muerte de los primogénitos de Egipto durante la décima plaga.",
+    "citation": "Éxodo 12:29-32",
+    "bibleHint": "Éxodo 12",
+    "correctOption": "La muerte de los primogénitos de Egipto",
+    "distractors": [
+      "La llegada de las tinieblas por tres días",
+      "La destrucción del ganado por la peste",
+      "La plaga de granizo sobre los cultivos"
+    ]
+  },
+  {
+    "id": "moises-21",
+    "characterId": "moises",
+    "order": 21,
+    "question": "¿Cómo guio Dios a los israelitas durante el día y durante la noche?",
+    "officialAnswer": "Mediante una columna de nube durante el día y una columna de fuego durante la noche.",
+    "citation": "Éxodo 13:21-22",
+    "bibleHint": "Éxodo 13",
+    "correctOption": "Columna de nube de día y de fuego de noche",
+    "distractors": [
+      "Un ángel visible de día y una estrella de noche",
+      "Un viento suave de día y relámpagos de noche",
+      "Voz del cielo de día y un arcoíris de noche"
+    ]
+  },
+  {
+    "id": "moises-22",
+    "characterId": "moises",
+    "order": 22,
+    "question": "¿Qué hizo Moisés cuando los israelitas quedaron atrapados frente al mar Rojo?",
+    "officialAnswer": "Animó al pueblo a confiar en Dios y extendió su mano sobre el mar conforme a la orden divina.",
+    "citation": "Éxodo 14:13-16",
+    "bibleHint": "Éxodo 14",
+    "correctOption": "Animó al pueblo y extendió su mano sobre el mar",
+    "distractors": [
+      "Ordenó construir balsas para cruzar las aguas",
+      "Preparó a los varones para presentar batalla",
+      "Guió al pueblo de regreso hacia el desierto"
+    ]
+  },
+  {
+    "id": "moises-23",
+    "characterId": "moises",
+    "order": 23,
+    "question": "¿Cómo abrió Dios el mar Rojo por medio de Moisés?",
+    "officialAnswer": "Moisés extendió su mano sobre el mar y Dios hizo retroceder las aguas mediante un fuerte viento oriental, dejando un camino seco.",
+    "citation": "Éxodo 14:21-22",
+    "bibleHint": "Éxodo 14",
+    "correctOption": "Extendió su mano y un viento oriental secó el mar",
+    "distractors": [
+      "Arrojó su vara al agua y las olas se detuvieron",
+      "Golpeó la orilla y surgió un puente de piedra",
+      "Oró en silencio y descendió fuego que secó el agua"
+    ]
+  },
+  {
+    "id": "moises-24",
+    "characterId": "moises",
+    "order": 24,
+    "question": "¿Qué sucedió con el ejército egipcio cuando intentó perseguir a Israel?",
+    "officialAnswer": "Las aguas regresaron y cubrieron los carros y soldados egipcios.",
+    "citation": "Éxodo 14:23-28",
+    "bibleHint": "Éxodo 14",
+    "correctOption": "Las aguas regresaron y cubrieron carros y soldados",
+    "distractors": [
+      "Un fuego del cielo quemó sus carros en la orilla",
+      "La tierra se abrió y tragó a todo el ejército",
+      "Fueron cegados y regresaron perdidos a Egipto"
+    ]
+  },
+  {
+    "id": "moises-25",
+    "characterId": "moises",
+    "order": 25,
+    "question": "¿Qué cántico entonaron Moisés y los israelitas después de cruzar el mar Rojo?",
+    "officialAnswer": "Un cántico de alabanza que exaltaba a Dios por su victoria y liberación.",
+    "citation": "Éxodo 15:1-21",
+    "bibleHint": "Éxodo 15",
+    "correctOption": "Un cántico de alabanza por la victoria de Dios",
+    "distractors": [
+      "Un lamento por los hermanos perdidos en Egipto",
+      "Un juramento solemne para no volver atrás",
+      "Un salmo de súplica pidiendo agua y alimento"
+    ]
+  },
+  {
+    "id": "moises-26",
+    "characterId": "moises",
+    "order": 26,
+    "question": "¿Cómo solucionó Moisés el problema de las aguas amargas de Mara?",
+    "officialAnswer": "Por indicación de Dios, arrojó un árbol al agua y esta se volvió dulce.",
+    "citation": "Éxodo 15:22-25",
+    "bibleHint": "Éxodo 15",
+    "correctOption": "Arrojó un árbol al agua y se volvió dulce",
+    "distractors": [
+      "Golpeó una roca cercana para hallar un manantial",
+      "Echó sal limpia en la fuente por mandato divino",
+      "Cavó siete pozos nuevos alrededor del oasis"
+    ]
+  },
+  {
+    "id": "moises-27",
+    "characterId": "moises",
+    "order": 27,
+    "question": "¿Qué alimento proporcionó Dios a Israel durante su travesía por el desierto?",
+    "officialAnswer": "Maná por la mañana y codornices para alimentarse.",
+    "citation": "Éxodo 16:4-15",
+    "bibleHint": "Éxodo 16",
+    "correctOption": "Maná por la mañana y codornices",
+    "distractors": [
+      "Panes de cebada y pescado seco",
+      "Higos silvestres y miel de roca",
+      "Trigo tostado y corderos del campo"
+    ]
+  },
+  {
+    "id": "moises-28",
+    "characterId": "moises",
+    "order": 28,
+    "question": "¿Cómo hizo Moisés para que brotara agua de la roca en Refidim?",
+    "officialAnswer": "Golpeó la roca con su vara por mandato de Dios y salió agua para el pueblo.",
+    "citation": "Éxodo 17:1-7",
+    "bibleHint": "Éxodo 17",
+    "correctOption": "Golpeó la roca con su vara por orden de Dios",
+    "distractors": [
+      "Tocó la roca con el borde del manto sacerdotal",
+      "Derramó aceite sagrado sobre la piedra seca",
+      "Echó un leño del desierto sobre la grieta"
+    ]
+  },
+  {
+    "id": "moises-29",
+    "characterId": "moises",
+    "order": 29,
+    "question": "¿Cómo ayudaron Aarón y Hur a Moisés durante la batalla contra Amalec?",
+    "officialAnswer": "Sostuvieron sus manos cuando se cansaba, permitiendo que permanecieran levantadas hasta la victoria de Israel.",
+    "citation": "Éxodo 17:8-13",
+    "bibleHint": "Éxodo 17",
+    "correctOption": "Sostuvieron sus manos levantadas hasta vencer",
+    "distractors": [
+      "Lideraron los flancos con espadas y escudos",
+      "Tocaron trompetas de plata desde la colina",
+      "Llevaron el arca del pacto frente al ejército"
+    ]
+  },
+  {
+    "id": "moises-30",
+    "characterId": "moises",
+    "order": 30,
+    "question": "¿Qué consejo recibió Moisés de su suegro Jetro para mejorar la administración del pueblo?",
+    "officialAnswer": "Designar hombres capaces y temerosos de Dios como jueces para atender los asuntos menores, reservando los casos difíciles para él.",
+    "citation": "Éxodo 18:13-24",
+    "bibleHint": "Éxodo 18",
+    "correctOption": "Nombrar jueces capaces para los casos menores",
+    "distractors": [
+      "Levantar doce altares para dividir las tribus",
+      "Enviar espías a conocer las leyes de Canaán",
+      "Escribir un impuesto fijo para todo el pueblo"
+    ]
+  },
+  {
+    "id": "moises-31",
+    "characterId": "moises",
+    "order": 31,
+    "question": "¿Qué recibió Moisés de Dios en el monte Sinaí?",
+    "officialAnswer": "Las tablas del testimonio con los Diez Mandamientos y las instrucciones de la Ley.",
+    "citation": "Éxodo 19–20; 31:18",
+    "bibleHint": "Éxodo 19–20; 31",
+    "correctOption": "Las tablas de la Ley y los Diez Mandamientos",
+    "distractors": [
+      "Una espada sagrada y el manto del sacerdocio",
+      "El rollo de los Salmos y el arca de madera",
+      "Las doce piedras preciosas para el rey"
+    ]
+  },
+  {
+    "id": "moises-32",
+    "characterId": "moises",
+    "order": 32,
+    "question": "¿Qué sucedió mientras Moisés permanecía en el monte Sinaí?",
+    "officialAnswer": "El pueblo fabricó un becerro de oro y comenzó a adorarlo.",
+    "citation": "Éxodo 32:1-6",
+    "bibleHint": "Éxodo 32",
+    "correctOption": "El pueblo hizo y adoró un becerro de oro",
+    "distractors": [
+      "El pueblo abandonó el monte rumbo a Canaán",
+      "El pueblo exigió repartir la herencia allí",
+      "El pueblo nombró a Josué como nuevo líder"
+    ]
+  },
+  {
+    "id": "moises-33",
+    "characterId": "moises",
+    "order": 33,
+    "question": "¿Cómo reaccionó Moisés cuando encontró al pueblo adorando el becerro de oro?",
+    "officialAnswer": "Arrojó las tablas de la Ley y las quebró, destruyó el becerro y reprendió al pueblo.",
+    "citation": "Éxodo 32:15-20",
+    "bibleHint": "Éxodo 32",
+    "correctOption": "Quebró las tablas, destruyó el ídolo y los reprendió",
+    "distractors": [
+      "Se postró en silencio y pidió fuego del cielo",
+      "Guardó las tablas y huyó otra vez al monte",
+      "Ordenó abandonar el campamento aquella noche"
+    ]
+  },
+  {
+    "id": "moises-34",
+    "characterId": "moises",
+    "order": 34,
+    "question": "¿Cómo intercedió Moisés ante Dios por el pecado de Israel?",
+    "officialAnswer": "Rogó a Dios que perdonara al pueblo y recordó las promesas hechas a Abraham, Isaac e Israel.",
+    "citation": "Éxodo 32:11-14, 30-32",
+    "bibleHint": "Éxodo 32",
+    "correctOption": "Rogó perdón recordando las promesas a los patriarcas",
+    "distractors": [
+      "Ofreció levantar un templo de oro en el Sinaí",
+      "Prometió que ninguna tribu saldría del desierto",
+      "Pidió que Dios entregara la tierra a otro pueblo"
+    ]
+  },
+  {
+    "id": "moises-35",
+    "characterId": "moises",
+    "order": 35,
+    "question": "¿Qué pidió Moisés a Dios respecto a su presencia?",
+    "officialAnswer": "Pidió que la presencia de Dios acompañara al pueblo y que le mostrara su gloria.",
+    "citation": "Éxodo 33:12-23",
+    "bibleHint": "Éxodo 33",
+    "correctOption": "Que los acompañara y le mostrara su gloria",
+    "distractors": [
+      "Que habitara solo en la cumbre del monte",
+      "Que enviara un profeta visible cada mañana",
+      "Que sellara un nuevo pacto con los egipcios"
+    ]
+  },
+  {
+    "id": "moises-36",
+    "characterId": "moises",
+    "order": 36,
+    "question": "¿Qué ocurrió cuando Moisés descendió del monte con las nuevas tablas de la Ley?",
+    "officialAnswer": "Su rostro resplandecía porque había hablado con Dios.",
+    "citation": "Éxodo 34:29-35",
+    "bibleHint": "Éxodo 34",
+    "correctOption": "Su rostro resplandecía por hablar con Dios",
+    "distractors": [
+      "Su cabello se volvió blanco como la nieve",
+      "Una nube espesa rodeaba siempre su cintura",
+      "Su vara floreció con almendras delante de todos"
+    ]
+  },
+  {
+    "id": "moises-37",
+    "characterId": "moises",
+    "order": 37,
+    "question": "¿Qué construcción ordenó Dios a Moisés realizar para que su presencia habitara en medio de Israel?",
+    "officialAnswer": "El tabernáculo de reunión, con todos sus utensilios y elementos sagrados.",
+    "citation": "Éxodo 25–31; 35–40",
+    "bibleHint": "Éxodo 25–31; 35–40",
+    "correctOption": "El tabernáculo de reunión y sus utensilios",
+    "distractors": [
+      "Un gran templo de piedra en el monte Sinaí",
+      "Una muralla circular alrededor del desierto",
+      "Una torre de bronce frente al campamento"
+    ]
+  },
+  {
+    "id": "moises-38",
+    "characterId": "moises",
+    "order": 38,
+    "question": "¿Qué sucedió cuando se terminó de construir el tabernáculo?",
+    "officialAnswer": "La nube cubrió el tabernáculo y la gloria de Jehová lo llenó.",
+    "citation": "Éxodo 40:33-38",
+    "bibleHint": "Éxodo 40",
+    "correctOption": "La nube lo cubrió y la gloria de Dios lo llenó",
+    "distractors": [
+      "Un terremoto dividió las puertas del santuario",
+      "Un ángel bajó a consagrar los doce pilares",
+      "El río del desierto brotó junto al altar"
+    ]
+  },
+  {
+    "id": "moises-39",
+    "characterId": "moises",
+    "order": 39,
+    "question": "¿Qué sucedió cuando María y Aarón criticaron a Moisés?",
+    "officialAnswer": "Dios defendió a Moisés, reprendió a María y ella quedó leprosa temporalmente.",
+    "citation": "Números 12:1-15",
+    "bibleHint": "Números 12",
+    "correctOption": "Dios defendió a Moisés y María quedó leprosa",
+    "distractors": [
+      "Aarón perdió su vara y María fue desterrada",
+      "El pueblo los apedreó fuera del campamento",
+      "La tierra se abrió bajo sus tiendas de campaña"
+    ]
+  },
+  {
+    "id": "moises-40",
+    "characterId": "moises",
+    "order": 40,
+    "question": "¿A cuántos espías envió Moisés para explorar Canaán?",
+    "officialAnswer": "Envió doce espías, uno por cada tribu de Israel.",
+    "citation": "Números 13:1-16",
+    "bibleHint": "Números 13",
+    "correctOption": "Doce espías, uno por cada tribu",
+    "distractors": [
+      "Siete espías, elegidos por suerte",
+      "Dos espías, enviados desde Jericó",
+      "Diez espías, de la tribu de Judá"
+    ]
+  },
+  {
+    "id": "moises-41",
+    "characterId": "moises",
+    "order": 41,
+    "question": "¿Qué hicieron Josué y Caleb cuando diez espías desanimaron al pueblo?",
+    "officialAnswer": "Animaron a Israel a confiar en Dios y a conquistar la tierra prometida.",
+    "citation": "Números 14:6-9",
+    "bibleHint": "Números 14",
+    "correctOption": "Animaron a confiar en Dios y conquistar Canaán",
+    "distractors": [
+      "Propusieron volver a Egipto por otro camino",
+      "Pidieron esperar diez años más en el desierto",
+      "Se unieron al temor de los demás exploradores"
+    ]
+  },
+  {
+    "id": "moises-42",
+    "characterId": "moises",
+    "order": 42,
+    "question": "¿Qué castigo recibió la generación que se rebeló y se negó a entrar en Canaán?",
+    "officialAnswer": "Dios decretó que morirían en el desierto y que sus hijos entrarían en la tierra prometida.",
+    "citation": "Números 14:26-35",
+    "bibleHint": "Números 14",
+    "correctOption": "Morirían en el desierto y sus hijos entrarían",
+    "distractors": [
+      "Volverían como siervos a la tierra de Egipto",
+      "Perderían el tabernáculo y el arca del pacto",
+      "Pagarían tributo anual a los pueblos de Moab"
+    ]
+  },
+  {
+    "id": "moises-43",
+    "characterId": "moises",
+    "order": 43,
+    "question": "¿Qué sucedió cuando Coré, Datán y Abiram se rebelaron contra Moisés y Aarón?",
+    "officialAnswer": "La tierra se abrió y los tragó junto con sus familias, y fuego de Dios consumió a los hombres que ofrecían incienso indebidamente.",
+    "citation": "Números 16:1-35",
+    "bibleHint": "Números 16",
+    "correctOption": "La tierra los tragó y fuego consumió a los demás",
+    "distractors": [
+      "Quedaron leprosos fuera del campamento siete días",
+      "Fueron entregados presos a los reyes de Edom",
+      "Una plaga de langostas destruyó sus rebaños"
+    ]
+  },
+  {
+    "id": "moises-44",
+    "characterId": "moises",
+    "order": 44,
+    "question": "¿Cómo hizo Dios para confirmar que Aarón había sido escogido para el sacerdocio?",
+    "officialAnswer": "La vara de Aarón floreció, produjo renuevos, flores y almendras.",
+    "citation": "Números 17:1-11",
+    "bibleHint": "Números 17",
+    "correctOption": "Su vara floreció y dio renuevos y almendras",
+    "distractors": [
+      "Fuego del cielo encendió solo su lámpara",
+      "Su manto resplandeció como la luz del sol",
+      "Una nube descendió únicamente sobre su mano"
+    ]
+  },
+  {
+    "id": "moises-45",
+    "characterId": "moises",
+    "order": 45,
+    "question": "¿Por qué Dios impidió que Moisés entrara en la tierra prometida?",
+    "officialAnswer": "Porque en Meriba golpeó la roca en lugar de hablarle como Dios había ordenado y no santificó a Dios delante del pueblo.",
+    "citation": "Números 20:7-12",
+    "bibleHint": "Números 20",
+    "correctOption": "Golpeó la roca en vez de hablarle en Meriba",
+    "distractors": [
+      "Destruyó las primeras tablas en el Sinaí",
+      "Permitió adorar el becerro en el desierto",
+      "Envió doce espías sin consultar al Señor"
+    ]
+  },
+  {
+    "id": "moises-46",
+    "characterId": "moises",
+    "order": 46,
+    "question": "¿Qué hizo Moisés cuando Dios le anunció que no entraría en Canaán?",
+    "officialAnswer": "Pidió a Dios que designara un nuevo líder para que Israel no quedara como ovejas sin pastor.",
+    "citation": "Números 27:12-17",
+    "bibleHint": "Números 27",
+    "correctOption": "Pidió a Dios un nuevo líder para Israel",
+    "distractors": [
+      "Suplicó cambiar la sentencia hasta la muerte",
+      "Entregó el tabernáculo a los reyes de Moab",
+      "Ordenó al pueblo detenerse junto al Jordán"
+    ]
+  },
+  {
+    "id": "moises-47",
+    "characterId": "moises",
+    "order": 47,
+    "question": "¿Quién fue designado como sucesor de Moisés?",
+    "officialAnswer": "Josué, hijo de Nun, a quien Moisés impuso las manos delante de Eleazar y de toda la congregación.",
+    "citation": "Números 27:18-23",
+    "bibleHint": "Números 27",
+    "correctOption": "Josué, hijo de Nun",
+    "distractors": [
+      "Caleb, hijo de Jefone",
+      "Eleazar, hijo de Aarón",
+      "Gersón, hijo de Moisés"
+    ]
+  },
+  {
+    "id": "moises-48",
+    "characterId": "moises",
+    "order": 48,
+    "question": "¿Qué instrucciones dio Moisés al pueblo antes de entrar en la tierra prometida?",
+    "officialAnswer": "Les recordó la Ley, las bendiciones de la obediencia, las consecuencias de la desobediencia y la necesidad de amar y servir a Dios.",
+    "citation": "Deuteronomio 5–30",
+    "bibleHint": "Deuteronomio 5–30",
+    "correctOption": "Recordó la Ley y exhortó a amar y obedecer a Dios",
+    "distractors": [
+      "Ordenó levantar un muro frente al río Jordán",
+      "Indicó elegir un rey antes de cruzar el río",
+      "Pidió sellar una alianza con los filisteos"
+    ]
+  },
+  {
+    "id": "moises-49",
+    "characterId": "moises",
+    "order": 49,
+    "question": "¿Qué cántico enseñó Moisés a los israelitas antes de morir?",
+    "officialAnswer": "El cántico registrado en Deuteronomio 32, que recuerda la fidelidad de Dios y la infidelidad del pueblo.",
+    "citation": "Deuteronomio 31:19-22; 32",
+    "bibleHint": "Deuteronomio 31–32",
+    "correctOption": "El cántico de la fidelidad de Dios en Deuteronomio 32",
+    "distractors": [
+      "El cántico de victoria tras cruzar el mar Rojo",
+      "El salmo real que exaltaba el reino de Judá",
+      "El himno de consagración para el templo nuevo"
+    ]
+  },
+  {
+    "id": "moises-50",
+    "characterId": "moises",
+    "order": 50,
+    "question": "¿Qué bendición pronunció Moisés sobre las tribus de Israel antes de morir?",
+    "officialAnswer": "Pronunció bendiciones particulares sobre las tribus de Israel.",
+    "citation": "Deuteronomio 33",
+    "bibleHint": "Deuteronomio 33",
+    "correctOption": "Bendiciones particulares para cada tribu",
+    "distractors": [
+      "Una sola promesa exclusiva para los levitas",
+      "Una maldición severa sobre diez de las tribus",
+      "La repartición definitiva de tierras en Judá"
+    ]
+  },
+  {
+    "id": "moises-51",
+    "characterId": "moises",
+    "order": 51,
+    "question": "¿Dónde murió Moisés y qué se sabe de su sepultura?",
+    "officialAnswer": "Murió en la tierra de Moab, en el monte Nebo, y Dios lo sepultó en un valle de Moab, aunque nadie conoce el lugar exacto de su sepultura.",
+    "citation": "Deuteronomio 34:1-6",
+    "bibleHint": "Deuteronomio 34",
+    "correctOption": "En el monte Nebo; nadie conoce su sepultura",
+    "distractors": [
+      "En el monte Horeb; lo sepultaron los levitas",
+      "En el valle de Hebrón; junto a los patriarcas",
+      "En las llanuras de Jericó; frente a Canaán"
+    ]
+  },
+  {
+    "id": "moises-52",
+    "characterId": "moises",
+    "order": 52,
+    "question": "¿Qué edad tenía Moisés cuando murió?",
+    "officialAnswer": "Tenía 120 años; sus ojos nunca se oscurecieron ni perdió su vigor.",
+    "citation": "Deuteronomio 34:7",
+    "bibleHint": "Deuteronomio 34",
+    "correctOption": "120 años, aún con vigor",
+    "distractors": [
+      "110 años, casi sin vista",
+      "130 años, muy debilitado",
+      "147 años, lleno de días"
+    ]
+  },
+  {
+    "id": "moises-53",
+    "characterId": "moises",
+    "order": 53,
+    "question": "¿Cómo describe la Biblia la relación de Moisés con Dios?",
+    "officialAnswer": "Como una relación singular: Dios hablaba con Moisés cara a cara, como habla cualquiera con su compañero.",
+    "citation": "Éxodo 33:11; Deuteronomio 34:10",
+    "bibleHint": "Éxodo 33; Deuteronomio 34",
+    "correctOption": "Dios le hablaba cara a cara como a un amigo",
+    "distractors": [
+      "Solo le hablaba mediante sueños y visiones",
+      "Se comunicaba con él únicamente por ángeles",
+      "Le revelaba mensajes por medio del urim"
+    ]
+  }
+]

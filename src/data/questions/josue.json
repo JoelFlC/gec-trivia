@@ -1,0 +1,632 @@
+[
+  {
+    "id": "josue-01",
+    "characterId": "josue",
+    "order": 1,
+    "question": "¿Quién fue Josué antes de convertirse en el sucesor de Moisés?",
+    "officialAnswer": "Fue servidor de Moisés y uno de los líderes de Israel.",
+    "citation": "Éxodo 24:13; Josué 1:1",
+    "bibleHint": "Éxodo 24; Josué 1",
+    "correctOption": "Servidor de Moisés y uno de los líderes de Israel.",
+    "distractors": [
+      "Sacerdote del tabernáculo y hermano menor de Aarón.",
+      "Juez de las tribus y escriba oficial del campamento.",
+      "Intérprete de Moisés y jefe de la guardia del arca."
+    ]
+  },
+  {
+    "id": "josue-02",
+    "characterId": "josue",
+    "order": 2,
+    "question": "¿De qué tribu era Josué?",
+    "officialAnswer": "De la tribu de Efraín.",
+    "citation": "Números 13:8",
+    "bibleHint": "Números 13",
+    "correctOption": "De la tribu de Efraín.",
+    "distractors": [
+      "De la tribu de Manasés.",
+      "De la tribu de Benjamín.",
+      "De la tribu de Judá."
+    ]
+  },
+  {
+    "id": "josue-03",
+    "characterId": "josue",
+    "order": 3,
+    "question": "¿Qué nombre tenía Josué antes de que Moisés se lo cambiara?",
+    "officialAnswer": "Oseas.",
+    "citation": "Números 13:16",
+    "bibleHint": "Números 13",
+    "correctOption": "Oseas.",
+    "distractors": [
+      "Gersón.",
+      "Caleb.",
+      "Sadoc."
+    ]
+  },
+  {
+    "id": "josue-04",
+    "characterId": "josue",
+    "order": 4,
+    "question": "¿Qué responsabilidad tuvo Josué durante la batalla contra Amalec?",
+    "officialAnswer": "Dirigió a los israelitas en la batalla mientras Moisés permanecía con las manos levantadas.",
+    "citation": "Éxodo 17:9-13",
+    "bibleHint": "Éxodo 17",
+    "correctOption": "Dirigió a Israel en batalla mientras Moisés oraba con las manos en alto.",
+    "distractors": [
+      "Sostuvo los brazos de Moisés junto con Aarón sobre la cima del monte.",
+      "Custodió el arca del pacto y el tabernáculo dentro del campamento.",
+      "Guió a las familias y el ganado a un refugio lejos del campo de lucha."
+    ]
+  },
+  {
+    "id": "josue-05",
+    "characterId": "josue",
+    "order": 5,
+    "question": "¿Cómo demostró Josué su fidelidad cuando regresó de reconocer Canaán?",
+    "officialAnswer": "Junto con Caleb, animó al pueblo a no rebelarse y a confiar en que Dios les daría la tierra.",
+    "citation": "Números 14:6-9",
+    "bibleHint": "Números 14",
+    "correctOption": "Junto con Caleb, animó al pueblo a confiar en que Dios daría la tierra.",
+    "distractors": [
+      "Propuso elegir un nuevo líder para volver en paz hacia la tierra de Egipto.",
+      "Aconsejó rodear primero el país por el sur para evitar a los gigantes.",
+      "Pidió esperar cuarenta días de ayuno antes de decidir si avanzaban o no."
+    ]
+  },
+  {
+    "id": "josue-06",
+    "characterId": "josue",
+    "order": 6,
+    "question": "¿Quiénes fueron los únicos dos espías que confiaron en que Dios entregaría Canaán a Israel?",
+    "officialAnswer": "Josué y Caleb.",
+    "citation": "Números 14:6-9",
+    "bibleHint": "Números 14",
+    "correctOption": "Josué y Caleb.",
+    "distractors": [
+      "Aarón y Hur.",
+      "Eleazar e Itamar.",
+      "Moisés y Finees."
+    ]
+  },
+  {
+    "id": "josue-07",
+    "characterId": "josue",
+    "order": 7,
+    "question": "¿Qué promesa recibió Josué de Dios después de la muerte de Moisés?",
+    "officialAnswer": "Dios le prometió estar con él, darle la tierra prometida y fortalecerlo para cumplir su misión.",
+    "citation": "Josué 1:1-9",
+    "bibleHint": "Josué 1",
+    "correctOption": "Estar con él, fortalecerlo y entregarle la tierra prometida.",
+    "distractors": [
+      "Hablarle desde una zarza ardiente y darle un cayado milagroso.",
+      "Enviar ángeles visibles delante del ejército en cada batalla.",
+      "Concederle una vida larga como la de Matusalén y gran riqueza."
+    ]
+  },
+  {
+    "id": "josue-08",
+    "characterId": "josue",
+    "order": 8,
+    "question": "¿Qué instrucciones dio Josué a los oficiales antes de cruzar el Jordán?",
+    "officialAnswer": "Que prepararan provisiones porque dentro de tres días cruzarían el río para tomar posesión de la tierra prometida.",
+    "citation": "Josué 1:10-11",
+    "bibleHint": "Josué 1",
+    "correctOption": "Preparar provisiones porque en tres días cruzarían el Jordán.",
+    "distractors": [
+      "Construir balsas de madera porque en siete días cruzarían el río.",
+      "Ayunar y purificar sus ropas durante una semana entera en el campo.",
+      "Contar a todos los varones de guerra antes de enviar los sacrificios."
+    ]
+  },
+  {
+    "id": "josue-09",
+    "characterId": "josue",
+    "order": 9,
+    "question": "¿A cuántos espías envió Josué para explorar Jericó?",
+    "officialAnswer": "Envió a dos espías.",
+    "citation": "Josué 2:1",
+    "bibleHint": "Josué 2",
+    "correctOption": "A dos espías.",
+    "distractors": [
+      "A tres espías.",
+      "A siete espías.",
+      "A doce espías."
+    ]
+  },
+  {
+    "id": "josue-10",
+    "characterId": "josue",
+    "order": 10,
+    "question": "¿Quién escondió a los espías israelitas en Jericó?",
+    "officialAnswer": "Rahab, quien los ocultó en su casa bajo unos manojos de lino.",
+    "citation": "Josué 2:1-6",
+    "bibleHint": "Josué 2",
+    "correctOption": "Rahab, bajo unos manojos de lino en su casa.",
+    "distractors": [
+      "Débora, detrás de unos sacos de trigo seco.",
+      "Tamar, dentro del patio interior de su hogar.",
+      "Abigail, en un sótano junto a la muralla."
+    ]
+  },
+  {
+    "id": "josue-11",
+    "characterId": "josue",
+    "order": 11,
+    "question": "¿Qué acuerdo hicieron los espías con Rahab?",
+    "officialAnswer": "Le prometieron protegerla a ella y a su familia durante la conquista, siempre que mantuviera el secreto y colocara un cordón de grana en su ventana.",
+    "citation": "Josué 2:12-21",
+    "bibleHint": "Josué 2",
+    "correctOption": "Proteger a su familia si guardaba el secreto y ponía un cordón de grana.",
+    "distractors": [
+      "Darle tierras en Judá si entregaba las llaves de la puerta al ejército.",
+      "Respetar sus bienes si guiaba a las tropas por un túnel bajo la muralla.",
+      "Perdonar a su ciudad si los habitantes pagaban tributo en plata y oro."
+    ]
+  },
+  {
+    "id": "josue-12",
+    "characterId": "josue",
+    "order": 12,
+    "question": "¿Cómo cruzó Israel el río Jordán para entrar en Canaán?",
+    "officialAnswer": "Los sacerdotes que llevaban el arca entraron en el río y las aguas se detuvieron, permitiendo que el pueblo cruzara por tierra seca.",
+    "citation": "Josué 3:14-17",
+    "bibleHint": "Josué 3",
+    "correctOption": "Los sacerdotes con el arca entraron, las aguas cesaron y cruzaron en seco.",
+    "distractors": [
+      "Josué golpeó la corriente con una vara y el río se abrió en dos muros.",
+      "Esperaron la sequía de verano para atravesar caminando el lecho bajo.",
+      "Construyeron puentes de piedra y barcas con la ayuda de las tribus."
+    ]
+  },
+  {
+    "id": "josue-13",
+    "characterId": "josue",
+    "order": 13,
+    "question": "¿Qué ordenó Josué recoger del río Jordán como memorial del milagro?",
+    "officialAnswer": "Doce piedras, una por cada tribu de Israel.",
+    "citation": "Josué 4:1-9",
+    "bibleHint": "Josué 4",
+    "correctOption": "Doce piedras, una por cada tribu.",
+    "distractors": [
+      "Siete piedras, una por cada día.",
+      "Doce ramas, una por cada tribu.",
+      "Doce varas, una por cada jefe."
+    ]
+  },
+  {
+    "id": "josue-14",
+    "characterId": "josue",
+    "order": 14,
+    "question": "¿Dónde levantaron las doce piedras como recordatorio del cruce del Jordán?",
+    "officialAnswer": "En Gilgal.",
+    "citation": "Josué 4:19-24",
+    "bibleHint": "Josué 4",
+    "correctOption": "En Gilgal.",
+    "distractors": [
+      "En Siquem.",
+      "En Bet-el.",
+      "En Silo."
+    ]
+  },
+  {
+    "id": "josue-15",
+    "characterId": "josue",
+    "order": 15,
+    "question": "¿Qué ceremonia realizó Josué en Gilgal después de cruzar el Jordán?",
+    "officialAnswer": "Mandó circuncidar a los varones israelitas que habían nacido durante la travesía por el desierto.",
+    "citation": "Josué 5:2-9",
+    "bibleHint": "Josué 5",
+    "correctOption": "Circuncidó a los varones nacidos en el desierto.",
+    "distractors": [
+      "Ungió a nuevos sacerdotes para el servicio del arca.",
+      "Consagró a los primogénitos con ofrendas de harina.",
+      "Dedicó un nuevo tabernáculo con plata del botín."
+    ]
+  },
+  {
+    "id": "josue-16",
+    "characterId": "josue",
+    "order": 16,
+    "question": "¿Qué celebración realizaron los israelitas en Gilgal?",
+    "officialAnswer": "Celebraron la Pascua.",
+    "citation": "Josué 5:10-12",
+    "bibleHint": "Josué 5",
+    "correctOption": "Celebraron la Pascua.",
+    "distractors": [
+      "Celebraron el Pentecostés.",
+      "Celebraron los Tabernáculos.",
+      "Celebraron la Expiación."
+    ]
+  },
+  {
+    "id": "josue-17",
+    "characterId": "josue",
+    "order": 17,
+    "question": "¿Quién se le apareció a Josué antes de la conquista de Jericó?",
+    "officialAnswer": "El Príncipe del ejército de Jehová, ante quien Josué se postró y adoró.",
+    "citation": "Josué 5:13-15",
+    "bibleHint": "Josué 5",
+    "correctOption": "El Príncipe del ejército de Jehová.",
+    "distractors": [
+      "El espíritu del profeta Moisés.",
+      "El arcángel Gabriel con una espada.",
+      "Un anciano profeta de la ciudad."
+    ]
+  },
+  {
+    "id": "josue-18",
+    "characterId": "josue",
+    "order": 18,
+    "question": "¿Qué instrucciones recibió Josué para conquistar Jericó?",
+    "officialAnswer": "Rodear la ciudad durante seis días y dar siete vueltas el séptimo día, mientras los sacerdotes tocaban las trompetas.",
+    "citation": "Josué 6:1-5",
+    "bibleHint": "Josué 6",
+    "correctOption": "Rodearla seis días y dar siete vueltas el séptimo con trompetas.",
+    "distractors": [
+      "Excavar túneles bajo la muralla durante siete noches en silencio.",
+      "Atacar por el lado norte al amanecer usando flechas encendidas.",
+      "Sitiar las puertas durante cuarenta días hasta rendir la ciudad."
+    ]
+  },
+  {
+    "id": "josue-19",
+    "characterId": "josue",
+    "order": 19,
+    "question": "¿Cómo cayeron los muros de Jericó?",
+    "officialAnswer": "Después de la séptima vuelta del séptimo día, el pueblo gritó y los muros cayeron.",
+    "citation": "Josué 6:15-20",
+    "bibleHint": "Josué 6",
+    "correctOption": "Al séptimo día, tras la séptima vuelta, el pueblo gritó y cayeron.",
+    "distractors": [
+      "Un gran terremoto sacudió la ciudad durante la noche antes de entrar.",
+      "Las máquinas de asedio derribaron la puerta principal al amanecer.",
+      "Un fuego enviado del cielo consumió las torres y abrió el camino."
+    ]
+  },
+  {
+    "id": "josue-20",
+    "characterId": "josue",
+    "order": 20,
+    "question": "¿Qué hizo Josué para proteger a Rahab y a su familia?",
+    "officialAnswer": "Ordenó que fueran sacados de la ciudad y preservados con vida.",
+    "citation": "Josué 6:22-25",
+    "bibleHint": "Josué 6",
+    "correctOption": "Ordenó sacarlos de la ciudad y preservarlos con vida.",
+    "distractors": [
+      "Mandó enviarlos en secreto hacia las tierras de Moab.",
+      "Dispuso que permanecieran encerrados dentro del santuario.",
+      "Prometió darles una parte del botín de plata y bronce."
+    ]
+  },
+  {
+    "id": "josue-21",
+    "characterId": "josue",
+    "order": 21,
+    "question": "¿Qué pecado cometió Acán y qué consecuencias produjo para Israel?",
+    "officialAnswer": "Tomó objetos prohibidos de Jericó y los escondió; esto provocó la derrota de Israel ante Hai.",
+    "citation": "Josué 7:1-5, 20-26",
+    "bibleHint": "Josué 7",
+    "correctOption": "Escondió objetos prohibidos de Jericó y causó la derrota ante Hai.",
+    "distractors": [
+      "Adoró a un ídolo de madera y provocó una peste en el campamento.",
+      "Se negó a ir a la batalla y ocasionó una rebelión en su tribu.",
+      "Hizo un pacto secreto con el enemigo y causó la caída de Gilgal."
+    ]
+  },
+  {
+    "id": "josue-22",
+    "characterId": "josue",
+    "order": 22,
+    "question": "¿Por qué fueron derrotados los israelitas en la primera batalla contra Hai?",
+    "officialAnswer": "Porque había pecado en el campamento debido a la desobediencia de Acán.",
+    "citation": "Josué 7:10-12",
+    "bibleHint": "Josué 7",
+    "correctOption": "Por el pecado en el campamento a causa de Acán.",
+    "distractors": [
+      "Por atacar de noche sin consultar a los ancianos.",
+      "Por haber dejado el arca del pacto en la retaguardia.",
+      "Por no enviar suficientes soldados contra la ciudad."
+    ]
+  },
+  {
+    "id": "josue-23",
+    "characterId": "josue",
+    "order": 23,
+    "question": "¿Cómo descubrió Josué el pecado de Acán?",
+    "officialAnswer": "Mediante el procedimiento que Dios le indicó, identificando a la tribu, familia y persona responsable.",
+    "citation": "Josué 7:14-21",
+    "bibleHint": "Josué 7",
+    "correctOption": "Por el proceso indicado por Dios: tribu, familia y persona.",
+    "distractors": [
+      "Por el testimonio de un espía que lo vio cavar en la noche.",
+      "Por medio de un sueño revelador durante una vigilia de oración.",
+      "Por una confesión espontánea de los hijos de Acán ante el juez."
+    ]
+  },
+  {
+    "id": "josue-24",
+    "characterId": "josue",
+    "order": 24,
+    "question": "¿Cómo conquistó Israel la ciudad de Hai en el segundo enfrentamiento?",
+    "officialAnswer": "Josué preparó una emboscada y utilizó una estrategia militar indicada por Dios.",
+    "citation": "Josué 8:1-29",
+    "bibleHint": "Josué 8",
+    "correctOption": "Con una emboscada y una estrategia indicada por Dios.",
+    "distractors": [
+      "Rodeando la ciudad siete veces al son de las trompetas.",
+      "Atacando directamente de frente con carros de combate.",
+      "Cortando el suministro de agua hasta rendir a los jefes."
+    ]
+  },
+  {
+    "id": "josue-25",
+    "characterId": "josue",
+    "order": 25,
+    "question": "¿Qué hizo Josué después de conquistar Hai?",
+    "officialAnswer": "Construyó un altar en el monte Ebal, ofreció sacrificios y leyó la Ley delante del pueblo.",
+    "citation": "Josué 8:30-35",
+    "bibleHint": "Josué 8",
+    "correctOption": "Levantó un altar en Ebal, ofreció sacrificios y leyó la Ley.",
+    "distractors": [
+      "Reedificó las murallas de Hai y estableció allí su palacio.",
+      "Repartió el oro del botín entre los jefes de cada ciudad.",
+      "Envió mensajeros a Egipto para anunciar la victoria final."
+    ]
+  },
+  {
+    "id": "josue-26",
+    "characterId": "josue",
+    "order": 26,
+    "question": "¿Cómo engañaron los gabaonitas a Josué?",
+    "officialAnswer": "Se hicieron pasar por viajeros de una tierra lejana, llevando pan seco, ropa vieja y calzado desgastado para conseguir un pacto.",
+    "citation": "Josué 9:3-15",
+    "bibleHint": "Josué 9",
+    "correctOption": "Fingieron venir de lejos con ropa vieja, pan seco y calzado roto.",
+    "distractors": [
+      "Enviaron regalos de oro y plata diciendo que venían a rendirse.",
+      "Se disfrazaron de comerciantes israelitas para entrar al campo.",
+      "Falsificaron una carta sellada con el nombre del rey de Jericó."
+    ]
+  },
+  {
+    "id": "josue-27",
+    "characterId": "josue",
+    "order": 27,
+    "question": "¿Qué ocurrió cuando los reyes amorreos atacaron Gabaón?",
+    "officialAnswer": "Josué acudió en ayuda de los gabaonitas y Dios entregó a sus enemigos en sus manos.",
+    "citation": "Josué 10:1-11",
+    "bibleHint": "Josué 10",
+    "correctOption": "Josué defendió a Gabaón y Dios derrotó a sus enemigos.",
+    "distractors": [
+      "Josué rompió el pacto y dejó que cayera la ciudad sola.",
+      "Israel firmó una tregua con los reyes para evitar luchar.",
+      "Los gabaonitas huyeron hacia el Jordán y dejaron el lugar."
+    ]
+  },
+  {
+    "id": "josue-28",
+    "characterId": "josue",
+    "order": 28,
+    "question": "¿Qué milagro ocurrió cuando Josué pidió que el sol y la luna se detuvieran?",
+    "officialAnswer": "El sol se detuvo y la luna se paró hasta que Israel terminó de vencer a sus enemigos.",
+    "citation": "Josué 10:12-14",
+    "bibleHint": "Josué 10",
+    "correctOption": "El sol y la luna se detuvieron hasta que Israel venció.",
+    "distractors": [
+      "Una espesa niebla cubrió el valle para cegar al enemigo.",
+      "El cielo se oscureció de pronto durante tres horas enteras.",
+      "Una lluvia de fuego destruyó los carros de los invasores."
+    ]
+  },
+  {
+    "id": "josue-29",
+    "characterId": "josue",
+    "order": 29,
+    "question": "¿Qué hizo Josué con los cinco reyes amorreos que se escondieron en una cueva?",
+    "officialAnswer": "Ordenó cerrar la cueva, capturó a los reyes y posteriormente los ejecutó.",
+    "citation": "Josué 10:16-27",
+    "bibleHint": "Josué 10",
+    "correctOption": "Cerró la cueva, capturó a los reyes y los ejecutó.",
+    "distractors": [
+      "Los dejó escapar a cambio de tributo y caballos.",
+      "Los llevó cautivos para servir siempre en el templo.",
+      "Los envió como prisioneros a las ciudades de Judá."
+    ]
+  },
+  {
+    "id": "josue-30",
+    "characterId": "josue",
+    "order": 30,
+    "question": "¿Qué regiones conquistó Josué durante sus campañas militares?",
+    "officialAnswer": "Conquistó territorios del sur y del norte de Canaán, incluyendo numerosas ciudades y reinos.",
+    "citation": "Josué 10–12",
+    "bibleHint": "Josué 10–12",
+    "correctOption": "Territorios del sur y del norte de Canaán.",
+    "distractors": [
+      "Las regiones costeras de Tiro, Sidón y Egipto.",
+      "Los valles del Éufrates y las tierras de Asiria.",
+      "Las llanuras de Babilonia y el desierto de Siria."
+    ]
+  },
+  {
+    "id": "josue-31",
+    "characterId": "josue",
+    "order": 31,
+    "question": "¿Cómo distribuyó Josué la tierra prometida?",
+    "officialAnswer": "Repartió el territorio entre las tribus de Israel conforme a las instrucciones recibidas.",
+    "citation": "Josué 13–21",
+    "bibleHint": "Josué 13–21",
+    "correctOption": "La repartió entre las tribus según las instrucciones de Dios.",
+    "distractors": [
+      "La entregó únicamente a los guerreros destacados en batalla.",
+      "La dejó en manos de los ancianos sin dividir por tribus.",
+      "La asignó por sorteo solo entre las tribus más antiguas."
+    ]
+  },
+  {
+    "id": "josue-32",
+    "characterId": "josue",
+    "order": 32,
+    "question": "¿Qué territorio recibió Caleb como herencia?",
+    "officialAnswer": "Recibió Hebrón y sus alrededores porque había seguido fielmente a Jehová.",
+    "citation": "Josué 14:6-15",
+    "bibleHint": "Josué 14",
+    "correctOption": "Hebrón y sus alrededores, por su fidelidad a Jehová.",
+    "distractors": [
+      "Jericó y sus palmerales, por ser el jefe más anciano.",
+      "Siquem y sus colinas, por haber servido junto al arca.",
+      "Gilgal y su llanura, por haber dirigido la vanguardia."
+    ]
+  },
+  {
+    "id": "josue-33",
+    "characterId": "josue",
+    "order": 33,
+    "question": "¿Qué ciudades de refugio fueron establecidas durante el liderazgo de Josué?",
+    "officialAnswer": "Cedes, Siquem, Quiriat-arba (Hebrón), Beser, Ramot y Golán.",
+    "citation": "Josué 20:1-9",
+    "bibleHint": "Josué 20",
+    "correctOption": "Cedes, Siquem, Quiriat-arba (Hebrón), Beser, Ramot y Golán.",
+    "distractors": [
+      "Jericó, Hai, Gabaón, Bet-el (Luz), Gilgal y Silo.",
+      "Gaza, Asdod, Ascalón, Ecrón, Gat y Libna.",
+      "Dan, Beerseba, Megido, Hazor, Dor y Gézer."
+    ]
+  },
+  {
+    "id": "josue-34",
+    "characterId": "josue",
+    "order": 34,
+    "question": "¿Qué instrucciones dio Josué a las tribus de Rubén, Gad y la media tribu de Manasés antes de regresar a sus territorios?",
+    "officialAnswer": "Les pidió que permanecieran fieles a Dios, obedecieran sus mandamientos y amaran a Jehová.",
+    "citation": "Josué 22:1-8",
+    "bibleHint": "Josué 22",
+    "correctOption": "Permanecer fieles a Dios, obedecerlo y amar a Jehová.",
+    "distractors": [
+      "Construir una gran muralla para protegerse de los moabitas.",
+      "Enviar la mitad de sus rebaños cada año hacia el santuario.",
+      "No cruzar nunca más el río Jordán para entrar en Canaán."
+    ]
+  },
+  {
+    "id": "josue-35",
+    "characterId": "josue",
+    "order": 35,
+    "question": "¿Qué conflicto surgió cuando estas tribus construyeron un altar junto al Jordán?",
+    "officialAnswer": "Las demás tribus pensaron que estaban estableciendo otro lugar de sacrificios, pero los constructores explicaron que era un testimonio de unidad entre las tribus.",
+    "citation": "Josué 22:10-34",
+    "bibleHint": "Josué 22",
+    "correctOption": "Temieron otro altar de sacrificios, pero era señal de unidad.",
+    "distractors": [
+      "Sospecharon un pacto con Moab, pero era un muro de defensa.",
+      "Creyeron que honraban a dioses ajenos, pero era una tumba.",
+      "Pensaron que reclamaban el paso, pero era un hito de frontera."
+    ]
+  },
+  {
+    "id": "josue-36",
+    "characterId": "josue",
+    "order": 36,
+    "question": "¿Qué exhortación dirigió Josué al pueblo antes de morir?",
+    "officialAnswer": "Les pidió permanecer fieles a Dios, guardar sus mandamientos y no mezclarse con las naciones paganas.",
+    "citation": "Josué 23",
+    "bibleHint": "Josué 23",
+    "correctOption": "Ser fieles a Dios, obedecerlo y no unirse a pueblos paganos.",
+    "distractors": [
+      "Elegir de inmediato un rey fuerte para gobernar las tribus.",
+      "Extender las fronteras de Israel hasta las tierras de Egipto.",
+      "Edificar un templo de piedra en la cima del monte Ebal."
+    ]
+  },
+  {
+    "id": "josue-37",
+    "characterId": "josue",
+    "order": 37,
+    "question": "¿Qué declaración de compromiso hizo Josué respecto a su familia?",
+    "officialAnswer": "«Yo y mi casa serviremos a Jehová».",
+    "citation": "Josué 24:15",
+    "bibleHint": "Josué 24",
+    "correctOption": "«Yo y mi casa serviremos a Jehová».",
+    "distractors": [
+      "«Yo y mis hijos guardaremos la ley».",
+      "«Mi casa ofrecerá siempre sacrificios».",
+      "«Yo y los míos cuidaremos el santuario»."
+    ]
+  },
+  {
+    "id": "josue-38",
+    "characterId": "josue",
+    "order": 38,
+    "question": "¿Qué pacto renovó Josué con el pueblo en Siquem?",
+    "officialAnswer": "El compromiso de servir exclusivamente a Jehová y abandonar los dioses ajenos.",
+    "citation": "Josué 24:14-25",
+    "bibleHint": "Josué 24",
+    "correctOption": "Servir solo a Jehová y dejar los dioses ajenos.",
+    "distractors": [
+      "Pagar un diezmo doble y guardar el año sabático.",
+      "Unir los ejércitos para conquistar toda Fenicia.",
+      "Reconstruir Jericó como capital de las tribus."
+    ]
+  },
+  {
+    "id": "josue-39",
+    "characterId": "josue",
+    "order": 39,
+    "question": "¿Qué hizo Josué con una gran piedra después de renovar el pacto?",
+    "officialAnswer": "La levantó como testimonio del compromiso del pueblo con Dios.",
+    "citation": "Josué 24:26-27",
+    "bibleHint": "Josué 24",
+    "correctOption": "La levantó como testimonio del pacto con Dios.",
+    "distractors": [
+      "La partió en doce trozos para dar uno por tribu.",
+      "La selló sobre la entrada de su futuro sepulcro.",
+      "La arrojó al río Jordán como señal de despedida."
+    ]
+  },
+  {
+    "id": "josue-40",
+    "characterId": "josue",
+    "order": 40,
+    "question": "¿A qué edad murió Josué?",
+    "officialAnswer": "A los 110 años.",
+    "citation": "Josué 24:29",
+    "bibleHint": "Josué 24",
+    "correctOption": "A los 110 años.",
+    "distractors": [
+      "A los 120 años.",
+      "A los 100 años.",
+      "A los 95 años."
+    ]
+  },
+  {
+    "id": "josue-41",
+    "characterId": "josue",
+    "order": 41,
+    "question": "¿Dónde fue sepultado Josué?",
+    "officialAnswer": "En Timnat-sera, en la región montañosa de Efraín.",
+    "citation": "Josué 24:30",
+    "bibleHint": "Josué 24",
+    "correctOption": "En Timnat-sera, en los montes de Efraín.",
+    "distractors": [
+      "En el monte Nebo, en la tierra de Moab.",
+      "En la cueva de Macpela, cerca de Hebrón.",
+      "En el valle de Siquem, junto al gran roble."
+    ]
+  },
+  {
+    "id": "josue-42",
+    "characterId": "josue",
+    "order": 42,
+    "question": "¿Qué sucedió con Israel después de la muerte de Josué?",
+    "officialAnswer": "El pueblo sirvió a Jehová durante los días de Josué y de los ancianos que sobrevivieron a él y conocían las obras de Dios.",
+    "citation": "Josué 24:31",
+    "bibleHint": "Josué 24",
+    "correctOption": "Sirvió a Jehová mientras vivieron los ancianos que lo conocieron.",
+    "distractors": [
+      "Se dividió de inmediato en dos reinos rivales tras el entierro.",
+      "Abandonó el culto a Jehová antes de terminar el duelo nacional.",
+      "Nombró a Caleb como primer rey hereditario sobre todo el pueblo."
+    ]
+  }
+]
